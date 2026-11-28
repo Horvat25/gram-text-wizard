@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-27T19:04:52.178Z",
+  "gerado_em": "2026-11-28T17:39:42.789Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -665,7 +665,11 @@
     },
     {
       "d": "2026-11-27",
-      "views": 11
+      "views": 24
+    },
+    {
+      "d": "2026-11-28",
+      "views": 9
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1194,6 +1198,11 @@
       "d": "2026-11-27",
       "valor": 0,
       "moeda": "USD"
+    },
+    {
+      "d": "2026-11-28",
+      "valor": 0,
+      "moeda": "USD"
     }
   ],
   "ganhos_metrica": "content_monetization_earnings",
@@ -1224,9 +1233,9 @@
       "segundos": 41.083,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 240,
+      "views": 243,
       "alcance": null,
-      "tempo_medio_ms": 7957,
+      "tempo_medio_ms": 7865,
       "interacoes": 0
     },
     {
@@ -1250,9 +1259,9 @@
       "segundos": 21.21,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 1,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 149,
+      "tempo_medio_ms": 11226,
       "interacoes": 0
     },
     {
@@ -1276,9 +1285,9 @@
       "segundos": 19.38,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 3,
+      "views": 4,
       "alcance": null,
-      "tempo_medio_ms": 14672,
+      "tempo_medio_ms": 10554,
       "interacoes": 0
     },
     {
@@ -1302,9 +1311,9 @@
       "segundos": 18.38,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 1,
+      "views": 2,
       "alcance": null,
-      "tempo_medio_ms": 5283,
+      "tempo_medio_ms": 2955,
       "interacoes": 0
     },
     {
@@ -1315,9 +1324,9 @@
       "segundos": 15.5,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 1,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 521,
       "interacoes": 0
     },
     {
@@ -1341,9 +1350,9 @@
       "segundos": 15.041,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 2,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 15852,
       "interacoes": 0
     },
     {
@@ -1367,7 +1376,7 @@
       "segundos": 18.21,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 1,
       "alcance": null,
       "tempo_medio_ms": 0,
       "interacoes": 0
@@ -1393,9 +1402,9 @@
       "segundos": 17.88,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 1,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 5249,
       "interacoes": 0
     },
     {
@@ -1510,9 +1519,9 @@
       "segundos": 18.88,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 1,
+      "views": 2,
       "alcance": null,
-      "tempo_medio_ms": 7000,
+      "tempo_medio_ms": 6954,
       "interacoes": 0
     },
     {
@@ -1627,9 +1636,9 @@
       "segundos": 42.291,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 317,
+      "views": 318,
       "alcance": null,
-      "tempo_medio_ms": 8994,
+      "tempo_medio_ms": 8964,
       "interacoes": 0
     },
     {
@@ -1664,11 +1673,11 @@
       "titulo": "Uma nave chegou pra ver o ESTRAGO no asteroide que a gente empurrou (amanhã tem foto ao vivo) ☄️",
       "link": "https://www.facebook.com/reel/1511604417747646/",
       "segundos": 42.25,
-      "curtidas": 8,
+      "curtidas": 9,
       "comentarios": 0,
-      "views": 498,
+      "views": 502,
       "alcance": null,
-      "tempo_medio_ms": 10182,
+      "tempo_medio_ms": 10146,
       "interacoes": 0
     },
     {
@@ -1822,9 +1831,9 @@
       "segundos": 12.125,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 2,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 4223,
+      "tempo_medio_ms": 3126,
       "interacoes": 0
     },
     {
@@ -1835,9 +1844,9 @@
       "segundos": 42,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 18,
+      "views": 19,
       "alcance": null,
-      "tempo_medio_ms": 38274,
+      "tempo_medio_ms": 35746,
       "interacoes": 0
     },
     {
