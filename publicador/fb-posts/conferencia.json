@@ -1,5 +1,5 @@
 {
-  "em": "2026-11-27T23:23:31.380Z",
+  "em": "2026-11-28T16:48:12.318Z",
   "agendados": [
     {
       "id": "962589380261249_122162731767153806",
@@ -15,34 +15,34 @@
       "id": "962589380261249_122162731443153806",
       "quando": "2026-11-28T18:30:00.000Z",
       "inicio": "Você talvez tenha aprendido que a Via Láctea vai b"
-    },
+    }
+  ],
+  "ultimos_publicados": [
     {
       "id": "962589380261249_122162731323153806",
-      "quando": "2026-11-28T15:30:00.000Z",
+      "quando": "2026-11-28T15:30:00+0000",
       "inicio": "Uma galáxia com outra pendurada no braço.\n\nÉ a Gal"
     },
     {
       "id": "962589380261249_122162731275153806",
-      "quando": "2026-11-28T14:00:00.000Z",
+      "quando": "2026-11-28T14:00:03+0000",
       "inicio": "Quanto uma balança marcaria pra uma pessoa de 70 q"
     },
     {
       "id": "962589380261249_122162730987153806",
-      "quando": "2026-11-28T12:30:00.000Z",
+      "quando": "2026-11-28T12:30:01+0000",
       "inicio": "Esse risco escuro atravessando Marte é um cânion. "
     },
     {
       "id": "962589380261249_122162730885153806",
-      "quando": "2026-11-28T10:00:00.000Z",
+      "quando": "2026-11-28T10:00:03+0000",
       "inicio": "Guia do céu pro fim de semana, calculado pra São P"
     },
     {
       "id": "962589380261249_122162730867153806",
-      "quando": "2026-11-28T00:00:00.000Z",
+      "quando": "2026-11-28T00:00:00+0000",
       "inicio": "Marte é vermelho pelo mesmo motivo que um portão v"
-    }
-  ],
-  "ultimos_publicados": [
+    },
     {
       "id": "962589380261249_122162730825153806",
       "quando": "2026-11-27T22:30:01+0000",
@@ -77,31 +77,6 @@
       "id": "962589380261249_122162629215153806",
       "quando": "2026-11-27T02:30:01+0000",
       "inicio": "Netuno foi achado NO PAPEL antes do telescópio 📜\n"
-    },
-    {
-      "id": "962589380261249_122162629101153806",
-      "quando": "2026-11-27T01:45:00+0000",
-      "inicio": "A Lua está FUGINDO da Terra 🌙\n\nEscola de Astronom"
-    },
-    {
-      "id": "962589380261249_122162629011153806",
-      "quando": "2026-11-27T01:00:02+0000",
-      "inicio": "A nave mais distante AINDA NÃO SAIU do Sistema Sol"
-    },
-    {
-      "id": "962589380261249_122162628933153806",
-      "quando": "2026-11-27T00:15:00+0000",
-      "inicio": "A cauda do cometa NÃO fica pra trás ☄️\n\nEscola de "
-    },
-    {
-      "id": "962589380261249_122162122413153806",
-      "quando": "2026-11-27T00:00:01+0000",
-      "inicio": "Esse grupo de galáxias está sorrindo pra você. E o"
-    },
-    {
-      "id": "962589380261249_122162628867153806",
-      "quando": "2026-11-26T23:30:00+0000",
-      "inicio": "A atmosfera do Sol é MAIS QUENTE que a superfície "
     }
   ]
 }
