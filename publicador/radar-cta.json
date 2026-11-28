@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-27T18:47:10.096Z",
+ "gerado_em": "2026-11-28T17:27:55.130Z",
  "contas_lidas": 7,
  "contas_invalidas": [
   "canaldoschwarza: Invalid user id",
@@ -14,7 +14,7 @@
    "usuario": "spacetoday",
    "grupo": "astronomia-grande",
    "ok": true,
-   "seguidores": 2568846,
+   "seguidores": 2568898,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -44,14 +44,14 @@
    "usuario": "olhardigital",
    "grupo": "ciencia-tech",
    "ok": true,
-   "seguidores": 593077,
+   "seguidores": 593232,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0.02,
    "palavras": {
     "DETALHES": 1
    },
-   "comentarios_por_curtida_com_pedido": 0.076,
-   "comentarios_por_curtida_sem_pedido": 0.04,
+   "comentarios_por_curtida_com_pedido": 0.079,
+   "comentarios_por_curtida_sem_pedido": 0.041,
    "melhores_pedidos": [
     {
      "quando": "2026-11-27",
@@ -59,8 +59,8 @@
      "pede": true,
      "palavra": "DETALHES",
      "trecho": "A invasão foi descoberta há cerca de um mês, durante trabalhos de atualização, segundo dois relatos. A identificação do problema provocou a ",
-     "comentarios": 41,
-     "curtidas": 540,
+     "comentarios": 85,
+     "curtidas": 1074,
      "link": "https://www.instagram.com/p/DgQKDfxll_4/"
     }
    ]
@@ -159,7 +159,7 @@
    "usuario": "intrinseca",
    "grupo": "livros",
    "ok": true,
-   "seguidores": 1058722,
+   "seguidores": 1058837,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0.02,
    "palavras": {
@@ -175,7 +175,7 @@
      "palavra": "REM",
      "trecho": "O Goodreads é uma plataforma on-line feita especialmente para os leitores avaliarem e comentarem suas leituras. Uma vez por ano, os usuários",
      "comentarios": 114,
-     "curtidas": 4964,
+     "curtidas": 4965,
      "link": "https://www.instagram.com/p/DfpHUjCFOsi/"
     }
    ]
@@ -218,51 +218,43 @@
   },
   {
    "hashtag": "astronomia",
-   "ok": true,
-   "posts": 10,
-   "pct_pedindo": 0.1,
-   "palavras": {
-    "EU": 1
-   },
-   "comentarios_por_curtida_com_pedido": 0.031,
-   "comentarios_por_curtida_sem_pedido": 0.014,
-   "melhores_pedidos": [
-    {
-     "pede": true,
-     "palavra": "EU",
-     "trecho": "Às vezes, a gente se preocupa tanto com o amanhã que acaba esquecendo de admirar o que está diante dos nossos olhos.",
-     "comentarios": 317,
-     "curtidas": 10141,
-     "link": "https://www.instagram.com/p/Df3PpEToL6b/"
-    }
-   ]
+   "ok": false,
+   "erro": "Please reduce the amount of data you're asking for, then retry your request"
   },
   {
    "hashtag": "livros",
    "ok": true,
    "posts": 10,
-   "pct_pedindo": 0.2,
+   "pct_pedindo": 0.3,
    "palavras": {
-    "LIVRO": 1
+    "LIVRO": 2
    },
-   "comentarios_por_curtida_com_pedido": 0.444,
-   "comentarios_por_curtida_sem_pedido": 0.027,
+   "comentarios_por_curtida_com_pedido": 0.386,
+   "comentarios_por_curtida_sem_pedido": 0.023,
    "melhores_pedidos": [
     {
      "pede": true,
      "palavra": null,
      "trecho": "",
-     "comentarios": 8474,
-     "curtidas": 20411,
+     "comentarios": 8730,
+     "curtidas": 21158,
      "link": "https://www.instagram.com/p/DgFRvwhGGVV/"
     },
     {
      "pede": true,
      "palavra": "LIVRO",
      "trecho": "Comenta LIVRO que eu te envio no DM.",
-     "comentarios": 345,
-     "curtidas": 729,
+     "comentarios": 362,
+     "curtidas": 752,
      "link": "https://www.instagram.com/p/DgDzTmVo5m9/"
+    },
+    {
+     "pede": true,
+     "palavra": "LIVRO",
+     "trecho": "Comenta LIVRO pra receber o link ou clica no link da Bio. Te espero lá 💕",
+     "comentarios": 159,
+     "curtidas": 603,
+     "link": "https://www.instagram.com/p/DgLD2PlGs3B/"
     }
    ]
   }
