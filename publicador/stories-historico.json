@@ -1463,7 +1463,7 @@
    "_erro": "(#10) Not enough viewers for the media to show insights"
   }
  },
- "gerado_em": "2026-11-29T07:21:08.261Z",
+ "gerado_em": "2026-11-29T20:28:09.856Z",
  "seguidores": {
   "2026-09-23T17": {
    "seguidores": 1201,
@@ -2220,6 +2220,10 @@
   "2026-11-29T07": {
    "seguidores": 1320,
    "publicacoes": 1214
+  },
+  "2026-11-29T20": {
+   "seguidores": 1320,
+   "publicacoes": 1214
   }
  },
  "ganhos_por_dia": {
@@ -2316,6 +2320,7 @@
   "2026-11-24": 6,
   "2026-11-25": 3,
   "2026-11-26": 3,
-  "2026-11-27": 1
+  "2026-11-27": 1,
+  "2026-11-28": 0
  }
 }
