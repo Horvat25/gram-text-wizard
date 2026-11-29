@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-11-28T17:39:42.789Z",
+  "gerado_em": "2026-11-29T17:58:25.896Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 154,
-    "curtidas": 154
+    "seguidores": 156,
+    "curtidas": 156
   },
   "pagina_diaria": [
     {
@@ -669,7 +669,11 @@
     },
     {
       "d": "2026-11-28",
-      "views": 9
+      "views": 19
+    },
+    {
+      "d": "2026-11-29",
+      "views": 2
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1203,6 +1207,11 @@
       "d": "2026-11-28",
       "valor": 0,
       "moeda": "USD"
+    },
+    {
+      "d": "2026-11-29",
+      "valor": 0,
+      "moeda": "USD"
     }
   ],
   "ganhos_metrica": "content_monetization_earnings",
@@ -1220,9 +1229,9 @@
       "segundos": 35.291,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 223,
+      "views": 224,
       "alcance": null,
-      "tempo_medio_ms": 8477,
+      "tempo_medio_ms": 8447,
       "interacoes": 0
     },
     {
@@ -1246,9 +1255,9 @@
       "segundos": 39.708,
       "curtidas": 7,
       "comentarios": 0,
-      "views": 324,
+      "views": 325,
       "alcance": null,
-      "tempo_medio_ms": 8975,
+      "tempo_medio_ms": 8987,
       "interacoes": 0
     },
     {
@@ -1285,9 +1294,9 @@
       "segundos": 19.38,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 4,
+      "views": 5,
       "alcance": null,
-      "tempo_medio_ms": 10554,
+      "tempo_medio_ms": 7923,
       "interacoes": 0
     },
     {
@@ -1324,9 +1333,9 @@
       "segundos": 15.5,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 1,
+      "views": 2,
       "alcance": null,
-      "tempo_medio_ms": 521,
+      "tempo_medio_ms": 2077,
       "interacoes": 0
     },
     {
@@ -1378,7 +1387,7 @@
       "comentarios": 0,
       "views": 1,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 21,
       "interacoes": 0
     },
     {
@@ -1545,9 +1554,9 @@
       "segundos": 17.67,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 1,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 1092,
       "interacoes": 0
     },
     {
@@ -1610,9 +1619,9 @@
       "segundos": 41.958,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 257,
+      "views": 258,
       "alcance": null,
-      "tempo_medio_ms": 3529,
+      "tempo_medio_ms": 3519,
       "interacoes": 0
     },
     {
@@ -1623,9 +1632,9 @@
       "segundos": 40.333,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 247,
+      "views": 248,
       "alcance": null,
-      "tempo_medio_ms": 4823,
+      "tempo_medio_ms": 4803,
       "interacoes": 0
     },
     {
@@ -1636,9 +1645,9 @@
       "segundos": 42.291,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 318,
+      "views": 319,
       "alcance": null,
-      "tempo_medio_ms": 8964,
+      "tempo_medio_ms": 8932,
       "interacoes": 0
     },
     {
