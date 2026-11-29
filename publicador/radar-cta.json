@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-28T17:27:55.130Z",
+ "gerado_em": "2026-11-29T17:32:56.274Z",
  "contas_lidas": 7,
  "contas_invalidas": [
   "canaldoschwarza: Invalid user id",
@@ -14,7 +14,7 @@
    "usuario": "spacetoday",
    "grupo": "astronomia-grande",
    "ok": true,
-   "seguidores": 2568898,
+   "seguidores": 2568995,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -26,7 +26,7 @@
    "usuario": "cienciatododia",
    "grupo": "ciencia-grande",
    "ok": true,
-   "seguidores": 17709,
+   "seguidores": 17714,
    "posts_lidos": 0,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -44,14 +44,14 @@
    "usuario": "olhardigital",
    "grupo": "ciencia-tech",
    "ok": true,
-   "seguidores": 593232,
+   "seguidores": 593369,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0.02,
    "palavras": {
     "DETALHES": 1
    },
-   "comentarios_por_curtida_com_pedido": 0.079,
-   "comentarios_por_curtida_sem_pedido": 0.041,
+   "comentarios_por_curtida_com_pedido": 0.076,
+   "comentarios_por_curtida_sem_pedido": 0.044,
    "melhores_pedidos": [
     {
      "quando": "2026-11-27",
@@ -59,8 +59,8 @@
      "pede": true,
      "palavra": "DETALHES",
      "trecho": "A invasão foi descoberta há cerca de um mês, durante trabalhos de atualização, segundo dois relatos. A identificação do problema provocou a ",
-     "comentarios": 85,
-     "curtidas": 1074,
+     "comentarios": 86,
+     "curtidas": 1128,
      "link": "https://www.instagram.com/p/DgQKDfxll_4/"
     }
    ]
@@ -100,7 +100,7 @@
    "usuario": "achadinhos.shopee",
    "grupo": "achadinhos",
    "ok": true,
-   "seguidores": 400,
+   "seguidores": 401,
    "posts_lidos": 11,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -159,14 +159,14 @@
    "usuario": "intrinseca",
    "grupo": "livros",
    "ok": true,
-   "seguidores": 1058837,
+   "seguidores": 1058917,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0.02,
    "palavras": {
     "REM": 1
    },
    "comentarios_por_curtida_com_pedido": 0.023,
-   "comentarios_por_curtida_sem_pedido": 0.027,
+   "comentarios_por_curtida_sem_pedido": 0.026,
    "melhores_pedidos": [
     {
      "quando": "2026-11-12",
@@ -175,7 +175,7 @@
      "palavra": "REM",
      "trecho": "O Goodreads é uma plataforma on-line feita especialmente para os leitores avaliarem e comentarem suas leituras. Uma vez por ano, os usuários",
      "comentarios": 114,
-     "curtidas": 4965,
+     "curtidas": 4968,
      "link": "https://www.instagram.com/p/DfpHUjCFOsi/"
     }
    ]
@@ -218,43 +218,76 @@
   },
   {
    "hashtag": "astronomia",
-   "ok": false,
-   "erro": "Please reduce the amount of data you're asking for, then retry your request"
+   "ok": true,
+   "posts": 10,
+   "pct_pedindo": 0.1,
+   "palavras": {
+    "EU": 1
+   },
+   "comentarios_por_curtida_com_pedido": 0.031,
+   "comentarios_por_curtida_sem_pedido": 0.013,
+   "melhores_pedidos": [
+    {
+     "pede": true,
+     "palavra": "EU",
+     "trecho": "Às vezes, a gente se preocupa tanto com o amanhã que acaba esquecendo de admirar o que está diante dos nossos olhos.",
+     "comentarios": 321,
+     "curtidas": 10326,
+     "link": "https://www.instagram.com/p/Df3PpEToL6b/"
+    }
+   ]
   },
   {
    "hashtag": "livros",
    "ok": true,
    "posts": 10,
-   "pct_pedindo": 0.3,
+   "pct_pedindo": 0.5,
    "palavras": {
-    "LIVRO": 2
+    "LIVRO": 2,
+    "AQUI": 1
    },
-   "comentarios_por_curtida_com_pedido": 0.386,
-   "comentarios_por_curtida_sem_pedido": 0.023,
+   "comentarios_por_curtida_com_pedido": 0.391,
+   "comentarios_por_curtida_sem_pedido": 0.026,
    "melhores_pedidos": [
     {
      "pede": true,
      "palavra": null,
      "trecho": "",
-     "comentarios": 8730,
-     "curtidas": 21158,
+     "comentarios": 8969,
+     "curtidas": 21684,
      "link": "https://www.instagram.com/p/DgFRvwhGGVV/"
+    },
+    {
+     "pede": true,
+     "palavra": null,
+     "trecho": "Quanto mais você comentar, tem mais chances de ganhar! ",
+     "comentarios": 554,
+     "curtidas": null,
+     "link": "https://www.instagram.com/p/DgVHx5GRBin/"
     },
     {
      "pede": true,
      "palavra": "LIVRO",
      "trecho": "Comenta LIVRO que eu te envio no DM.",
-     "comentarios": 362,
-     "curtidas": 752,
+     "comentarios": 385,
+     "curtidas": 782,
      "link": "https://www.instagram.com/p/DgDzTmVo5m9/"
     },
     {
      "pede": true,
      "palavra": "LIVRO",
      "trecho": "Comenta LIVRO pra receber o link ou clica no link da Bio. Te espero lá 💕",
-     "comentarios": 159,
-     "curtidas": 603,
+     "comentarios": 185,
+     "curtidas": 695,
      "link": "https://www.instagram.com/p/DgLD2PlGs3B/"
+    },
+    {
+     "pede": true,
+     "palavra": "AQUI",
+     "trecho": "Qual dessas obras você aposta que vai ter a questão mais difícil neste domingo? Comenta aqui embaixo! 👇",
+     "comentarios": 6,
+     "curtidas": null,
+     "link": "https://www.instagram.com/p/DgU0SdVkcyp/"
     }
    ]
   }
