@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-29T17:58:25.896Z",
+  "gerado_em": "2026-11-30T14:47:41.919Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -673,7 +673,11 @@
     },
     {
       "d": "2026-11-29",
-      "views": 2
+      "views": 18
+    },
+    {
+      "d": "2026-11-30",
+      "views": 6
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1212,6 +1216,11 @@
       "d": "2026-11-29",
       "valor": 0,
       "moeda": "USD"
+    },
+    {
+      "d": "2026-11-30",
+      "valor": 0,
+      "moeda": "USD"
     }
   ],
   "ganhos_metrica": "content_monetization_earnings",
@@ -1242,9 +1251,9 @@
       "segundos": 41.083,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 243,
+      "views": 244,
       "alcance": null,
-      "tempo_medio_ms": 7865,
+      "tempo_medio_ms": 7851,
       "interacoes": 0
     },
     {
@@ -1292,11 +1301,11 @@
       "titulo": "Netuno foi achado NO PAPEL antes do telescópio 📜",
       "link": "https://www.facebook.com/reel/4631244610355621/",
       "segundos": 19.38,
-      "curtidas": 0,
+      "curtidas": 1,
       "comentarios": 0,
-      "views": 5,
+      "views": 7,
       "alcance": null,
-      "tempo_medio_ms": 7923,
+      "tempo_medio_ms": 11461,
       "interacoes": 0
     },
     {
@@ -1307,9 +1316,9 @@
       "segundos": 17.42,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 1,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 2387,
       "interacoes": 0
     },
     {
@@ -1320,9 +1329,9 @@
       "segundos": 18.38,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 2,
+      "views": 4,
       "alcance": null,
-      "tempo_medio_ms": 2955,
+      "tempo_medio_ms": 8621,
       "interacoes": 0
     },
     {
@@ -1333,9 +1342,9 @@
       "segundos": 15.5,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 2,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 2077,
+      "tempo_medio_ms": 1963,
       "interacoes": 0
     },
     {
@@ -1372,9 +1381,9 @@
       "segundos": 17.5,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 1,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 3521,
       "interacoes": 0
     },
     {
@@ -1398,9 +1407,9 @@
       "segundos": 17.333,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 1,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 887,
+      "tempo_medio_ms": 9959,
       "interacoes": 0
     },
     {
@@ -1424,9 +1433,9 @@
       "segundos": 16.125,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 2,
+      "views": 4,
       "alcance": null,
-      "tempo_medio_ms": 586,
+      "tempo_medio_ms": 6119,
       "interacoes": 0
     },
     {
@@ -1476,9 +1485,9 @@
       "segundos": 18.75,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 2,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 21426,
       "interacoes": 0
     },
     {
@@ -1580,9 +1589,9 @@
       "segundos": 17.38,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 303,
+      "views": 305,
       "alcance": null,
-      "tempo_medio_ms": 4600,
+      "tempo_medio_ms": 4583,
       "interacoes": 0
     },
     {
@@ -1723,9 +1732,9 @@
       "segundos": 44,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 382,
+      "views": 383,
       "alcance": null,
-      "tempo_medio_ms": 7650,
+      "tempo_medio_ms": 7631,
       "interacoes": 1
     },
     {
@@ -1853,9 +1862,9 @@
       "segundos": 42,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 19,
+      "views": 20,
       "alcance": null,
-      "tempo_medio_ms": 35746,
+      "tempo_medio_ms": 33744,
       "interacoes": 0
     },
     {
@@ -2152,9 +2161,9 @@
       "segundos": 36.38,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 359,
+      "views": 360,
       "alcance": null,
-      "tempo_medio_ms": 6876,
+      "tempo_medio_ms": 6857,
       "interacoes": 0
     },
     {
@@ -2269,9 +2278,9 @@
       "segundos": 39.791,
       "curtidas": 24,
       "comentarios": 0,
-      "views": 2583,
+      "views": 2584,
       "alcance": null,
-      "tempo_medio_ms": 13069,
+      "tempo_medio_ms": 13067,
       "interacoes": 1
     },
     {
@@ -2620,9 +2629,9 @@
       "segundos": 43.868,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 1393,
+      "views": 1395,
       "alcance": null,
-      "tempo_medio_ms": 6310,
+      "tempo_medio_ms": 6306,
       "interacoes": 0
     },
     {
