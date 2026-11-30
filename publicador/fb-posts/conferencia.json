@@ -1,13 +1,43 @@
 {
-  "em": "2026-11-28T22:44:05.848Z",
+  "em": "2026-11-30T15:29:12.591Z",
   "agendados": [
     {
-      "id": "962589380261249_122162731767153806",
-      "quando": "2026-11-29T00:00:00.000Z",
-      "inicio": "Na madrugada de domingo pra segunda, a Lua vai pas"
+      "id": "962589380261249_122163229977153806",
+      "quando": "2026-12-01T18:30:00.000Z",
+      "inicio": "Quantos aniversários uma pessoa de 30 anos já teri"
+    },
+    {
+      "id": "962589380261249_122163229959153806",
+      "quando": "2026-12-01T15:30:00.000Z",
+      "inicio": "Quando você olha pro céu, nada do que você vê está"
+    },
+    {
+      "id": "962589380261249_122163229803153806",
+      "quando": "2026-12-01T12:30:00.000Z",
+      "inicio": "Repara no sul da foto: aquela massa branca embaixo"
+    },
+    {
+      "id": "962589380261249_122163229767153806",
+      "quando": "2026-12-01T10:00:00.000Z",
+      "inicio": "O que tem no céu em dezembro, calculado pro Brasil"
+    },
+    {
+      "id": "962589380261249_122163229731153806",
+      "quando": "2026-12-01T00:00:00.000Z",
+      "inicio": "Uma curiosidade que quase ninguém sabe: o nascer d"
+    },
+    {
+      "id": "962589380261249_122163229695153806",
+      "quando": "2026-11-30T22:30:00.000Z",
+      "inicio": "Essa nuvem colorida é o que sobrou de uma estrela "
     }
   ],
   "ultimos_publicados": [
+    {
+      "id": "962589380261249_122162731767153806",
+      "quando": "2026-11-29T00:00:03+0000",
+      "inicio": "Na madrugada de domingo pra segunda, a Lua vai pas"
+    },
     {
       "id": "962589380261249_122162731479153806",
       "quando": "2026-11-28T22:30:02+0000",
@@ -62,11 +92,6 @@
       "id": "962589380261249_122162730627153806",
       "quando": "2026-11-27T14:00:00+0000",
       "inicio": "Num céu bem escuro, longe de qualquer cidade, dá p"
-    },
-    {
-      "id": "962589380261249_122162730579153806",
-      "quando": "2026-11-27T12:30:00+0000",
-      "inicio": "Mercúrio não tem essas cores. Essa é uma foto \"pin"
     }
   ]
 }
