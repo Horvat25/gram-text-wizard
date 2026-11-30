@@ -1001,5 +1001,18 @@
       "id": "962589380261249_122163229767153806"
     },
     "state": "AGENDADO"
+  },
+  "01dez-bolinha-azul-apollo17": {
+    "quando": "2026-12-01T12:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122163229803153806",
+    "foto_id": "122163229803153806",
+    "readback": {
+      "created_time": "2026-11-30T15:29:03+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122163229803153806&set=p.122163229803153806&type=3",
+      "id": "122163229803153806"
+    },
+    "state": "AGENDADO"
   }
 }
