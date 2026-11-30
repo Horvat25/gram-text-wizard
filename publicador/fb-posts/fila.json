@@ -535,5 +535,23 @@
     "quando": "2026-11-28T19:00:00.000Z",
     "tipo": "story",
     "imagem": "publicador/fb-posts/stories/story-aula-2026-11-28.jpg"
+  },
+  {
+    "slug": "fb-story-aula-2026-11-30",
+    "quando": "2026-11-30T19:00:00.000Z",
+    "tipo": "story",
+    "imagem": "publicador/fb-posts/stories/story-aula-2026-11-30.jpg"
+  },
+  {
+    "slug": "fb-story-noticia-2026-12-01",
+    "quando": "2026-12-01T11:05:00.000Z",
+    "tipo": "story",
+    "imagem": "publicador/fb-posts/stories/story-noticia-2026-12-01.jpg"
+  },
+  {
+    "slug": "fb-story-aula-2026-12-01",
+    "quando": "2026-12-01T19:00:00.000Z",
+    "tipo": "story",
+    "imagem": "publicador/fb-posts/stories/story-aula-2026-12-01.jpg"
   }
 ]

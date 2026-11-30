@@ -7911,5 +7911,45 @@
     "slug": "nw-hera-cratera-de-lado-a-lado-no-dimorfo",
     "status": "agendado",
     "comentario": "☄️ Você acha que daria pra desviar um asteroide grande desse jeito? 👇"
+  },
+  {
+    "quando": "2026-11-30T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/53078e28-5589-4e82-be3b-550b526fa7e9.png",
+    "legenda": "",
+    "slug": "story-aula-2026-11-30",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-11-30T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/ef5ba905-46cd-4005-9028-fa7dc9c11bcd.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-11-30",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-01T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/159d6751-95f9-42bd-87d4-c0aceb01a77d.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-01",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-01T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/a13ab504-cdbb-4914-ac3a-fcb1c2c26183.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-01",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-01T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/4833758d-130a-4dc0-a27b-054e72a150b7.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-01",
+    "status": "agendado"
   }
 ]
