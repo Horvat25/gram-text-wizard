@@ -960,5 +960,18 @@
     "quando": "2026-11-28T19:00:00.000Z",
     "tipo": "story",
     "state": "PERDIDO"
+  },
+  "30nov-nebulosa-do-caranguejo": {
+    "quando": "2026-11-30T22:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122163229695153806",
+    "foto_id": "122163229695153806",
+    "readback": {
+      "created_time": "2026-11-30T15:28:51+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122163229695153806&set=p.122163229695153806&type=3",
+      "id": "122163229695153806"
+    },
+    "state": "AGENDADO"
   }
 }
