@@ -553,5 +553,43 @@
     "quando": "2026-12-01T19:00:00.000Z",
     "tipo": "story",
     "imagem": "publicador/fb-posts/stories/story-aula-2026-12-01.jpg"
+  },
+  {
+    "slug": "30nov-nebulosa-do-caranguejo",
+    "quando": "2026-11-30T22:30:00Z",
+    "tipo": "foto",
+    "texto": "Essa nuvem colorida é o que sobrou de uma estrela que explodiu, e a explosão foi vista daqui da Terra no ano de 1054.\n\nAstrônomos chineses anotaram uma \"estrela convidada\" que apareceu de repente no céu. Segundo os registros, ela ficou visível até de dia por umas três semanas.\n\nHoje, quase mil anos depois, o lugar onde ela estava virou a Nebulosa do Caranguejo: uma nuvem de gás com uns 11 anos-luz de largura, a uns 6.500 anos-luz daqui, que continua se espalhando.\n\nE no meio dela sobrou o caroço da estrela: um pulsar, uma bola do tamanho de uma cidade que gira cerca de 30 vezes por segundo.\n\nA nebulosa fica na constelação do Touro, que nestas noites de verão aparece no céu do Brasil. Mas só dá pra ver com telescópio. 🌌\n\n📷 NASA, ESA, J. Hester e A. Loll (Arizona State University) — telescópio Hubble",
+    "imagem": "publicador/fb-posts/img/caranguejo-hubble.jpg"
+  },
+  {
+    "slug": "30nov-nascer-do-sol-mais-cedo",
+    "quando": "2026-12-01T00:00:00Z",
+    "tipo": "texto",
+    "texto": "Uma curiosidade que quase ninguém sabe: o nascer do Sol mais cedo do ano já passou.\n\nEm São Paulo, nesta última semana de novembro, o Sol nasceu às 5h11. Daqui até o fim do ano ele já começa a nascer um pouquinho mais tarde, mesmo com os dias ainda crescendo.\n\nE o pôr do Sol mais tarde do ano ainda nem chegou: vai ser lá por meados de janeiro, perto das 18h58.\n\nMas o dia mais longo não é 21 de dezembro? É. O que acontece é que o \"meio-dia do Sol\" não cai sempre na mesma hora do relógio. Como a órbita da Terra não é um círculo perfeito e o eixo dela é inclinado, o Sol adianta e atrasa alguns minutos ao longo do ano. Por isso o nascer mais cedo e o pôr mais tarde não acontecem no mesmo dia.\n\nQuem acorda cedo já ganhou o melhor do verão. Quem gosta de fim de tarde, ainda vai ganhar. ☀️"
+  },
+  {
+    "slug": "01dez-dezembro-no-ceu",
+    "quando": "2026-12-01T10:00:00Z",
+    "tipo": "texto",
+    "texto": "O que tem no céu em dezembro, calculado pro Brasil:\n\n🌑 Dia 8: Lua nova. As noites ficam escuras, ótimas pra ver estrelas longe da cidade.\n\n☄️ Madrugada de 13 pra 14: pico da chuva de meteoros Geminídeas, uma das mais fortes do ano. Como a Lua vai estar fininha e se põe cedo, o céu fica escuro. Olha pro nordeste depois da meia-noite, longe das luzes.\n\n☀️ Dia 21, às 17h50: solstício de verão. É o dia mais longo do ano no hemisfério sul.\n\n🌕 Noite do dia 23: Lua cheia, ainda mais perto da Terra que a superlua de novembro. Na véspera de Natal ela continua quase cheia, grandona no céu.\n\n🪐 E o mês inteiro: Saturno alto logo que escurece, Júpiter e Marte subindo perto da meia-noite, e Vênus, o astro mais brilhante, no leste antes do Sol nascer."
+  },
+  {
+    "slug": "01dez-bolinha-azul-apollo17",
+    "quando": "2026-12-01T12:30:00Z",
+    "tipo": "foto",
+    "texto": "Repara no sul da foto: aquela massa branca embaixo é a Antártida.\n\nEssa é uma das fotos mais famosas da história. Ela foi feita em 7 de dezembro de 1972 pela tripulação da Apollo 17, a última missão a levar gente até a Lua, a uns 29 mil quilômetros da Terra.\n\nDá pra ver a África inteira, a Península Arábica no alto e Madagascar à direita. E o detalhe que deixa a foto especial: o Sol estava atrás da nave, então a Terra aparece inteirinha iluminada, sem nenhum pedaço de noite.\n\nNa semana que vem, essa foto faz 54 anos. E desde 1972 nenhum ser humano voltou a se afastar tanto da Terra a ponto de vê-la redonda assim pela janela, até a missão Artemis II, em 2026. 🌍\n\n📷 NASA (tripulação da Apollo 17)",
+    "imagem": "publicador/fb-posts/img/bolinha-azul-apollo17.jpg"
+  },
+  {
+    "slug": "01dez-quanto-a-luz-demora",
+    "quando": "2026-12-01T15:30:00Z",
+    "tipo": "texto",
+    "texto": "Quando você olha pro céu, nada do que você vê está \"ao vivo\". A luz leva tempo pra chegar, e quanto mais longe, mais atrasada é a imagem.\n\nHoje, com as distâncias de agora:\n\n🌕 Lua: 1,3 segundo.\n☀️ Sol: 8 minutos e pouco.\n🔴 Marte: quase 10 minutos.\n🟠 Júpiter: uns 42 minutos.\n🪐 Saturno: 1 hora e 14 minutos.\n🛰️ A sonda Voyager 1, a mais distante: um dia inteiro.\n\nE as estrelas? A mais perto do Sol, Próxima Centauri, mostra como ela era há 4 anos e 3 meses. As estrelas que você vê a olho nu estão, a maioria, a dezenas ou centenas de anos-luz.\n\nOu seja: olhar pro céu à noite é olhar um álbum de fotos antigas, cada uma tirada numa época diferente. ✨"
+  },
+  {
+    "slug": "01dez-aniversarios-nos-planetas",
+    "quando": "2026-12-01T18:30:00Z",
+    "tipo": "texto",
+    "texto": "Quantos aniversários uma pessoa de 30 anos já teria comemorado em cada planeta:\n\n🟠 Mercúrio: 124. Lá o ano dura só 88 dias.\n🟡 Vênus: 48. O ano de lá tem 225 dias.\n🔴 Marte: 15. Um ano marciano dura quase dois dos nossos.\n🟤 Júpiter: 2. A volta dele em torno do Sol leva quase 12 anos.\n🪐 Saturno: 1. São 29 anos e meio por volta.\n🔵 Urano: nenhum. O ano de lá dura 84 anos.\n🔵 Netuno: nenhum, e longe disso: um ano de Netuno leva 165 anos. Desde que ele foi descoberto, em 1846, só deu uma volta completa.\n\nO \"ano\" é só o tempo que um planeta leva pra dar uma volta no Sol. Quanto mais longe ele está, maior o caminho e mais devagar ele anda."
   }
 ]
