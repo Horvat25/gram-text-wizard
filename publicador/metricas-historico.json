@@ -1,29 +1,25 @@
 {
- "gerado_em": "2026-11-29T17:29:01.458Z",
+ "gerado_em": "2026-11-30T21:55:18.200Z",
  "conta": {
   "username": "neuralupdate",
   "seguidores": 1320,
-  "publicacoes": 1214
+  "publicacoes": 1217
  },
- "total_listado": 1166,
- "com_tempo_assistido": 576,
+ "total_listado": 1169,
+ "com_tempo_assistido": 579,
  "sem_insights": 0,
  "conta_insights": {
   "series": {
    "seguidores_por_dia": [
     {
-     "de": "2026-10-31",
-     "ate": "2026-11-28",
+     "de": "2026-11-01",
+     "ate": "2026-11-29",
      "data": [
       {
        "id": "17841478894893058/insights/follower_count/day",
        "name": "follower_count",
        "period": "day",
        "values": [
-        {
-         "value": 8,
-         "end_time": "2026-11-01T07:00:00+0000"
-        },
         {
          "value": 12,
          "end_time": "2026-11-02T08:00:00+0000"
@@ -131,6 +127,10 @@
         {
          "value": 0,
          "end_time": "2026-11-28T08:00:00+0000"
+        },
+        {
+         "value": 1,
+         "end_time": "2026-11-29T08:00:00+0000"
         }
        ],
        "title": "Número de seguidores",
@@ -322,7 +322,7 @@
     },
     {
      "de": "2026-11-09",
-     "ate": "2026-11-29",
+     "ate": "2026-11-30",
      "data": [
       {
        "id": "17841478894893058/insights/follows_and_unfollows/day",
@@ -341,13 +341,13 @@
             "dimension_values": [
              "FOLLOWER"
             ],
-            "value": 47
+            "value": 48
            },
            {
             "dimension_values": [
              "NON_FOLLOWER"
             ],
-            "value": 14
+            "value": 15
            }
           ]
          }
@@ -590,7 +590,7 @@
     },
     {
      "de": "2026-11-09",
-     "ate": "2026-11-29",
+     "ate": "2026-11-30",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -599,7 +599,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 8961
+        "value": 9048
        }
       },
       {
@@ -609,7 +609,7 @@
        "title": "Visualizações",
        "description": "O número de vezes que seu conteúdo foi reproduzido ou exibido. O conteúdo inclui reels, posts e stories.",
        "total_value": {
-        "value": 17370
+        "value": 17631
        }
       },
       {
@@ -619,7 +619,7 @@
        "title": "Contas com engajamento",
        "description": "O número de contas que interagiram com seu conteúdo, inclusive em anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. As interações podem ser ações como curtir, salvar, comentar, compartilhar ou responder. Essas métricas são estimadas e estão em desenvolvimento.",
        "total_value": {
-        "value": 347
+        "value": 353
        }
       },
       {
@@ -629,7 +629,7 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 721
+        "value": 731
        }
       }
      ]
@@ -693,15 +693,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
-            ],
-            "value": 404
-           },
-           {
-            "dimension_values": [
              "NON_FOLLOWER"
             ],
             "value": 24395
+           },
+           {
+            "dimension_values": [
+             "FOLLOWER"
+            ],
+            "value": 404
            }
           ]
          }
@@ -767,15 +767,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 20920
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 654
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 20920
            }
           ]
          }
@@ -823,7 +823,7 @@
     },
     {
      "de": "2026-11-09",
-     "ate": "2026-11-29",
+     "ate": "2026-11-30",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -832,7 +832,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 8961,
+        "value": 9048,
         "breakdowns": [
          {
           "dimension_keys": [
@@ -841,15 +841,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
+             "NON_FOLLOWER"
             ],
-            "value": 269
+            "value": 8757
            },
            {
             "dimension_values": [
-             "NON_FOLLOWER"
+             "FOLLOWER"
             ],
-            "value": 8671
+            "value": 273
            }
           ]
          }
@@ -900,7 +900,7 @@
             "dimension_values": [
              "35-44"
             ],
-            "value": 386
+            "value": 387
            },
            {
             "dimension_values": [
@@ -912,7 +912,7 @@
             "dimension_values": [
              "55-64"
             ],
-            "value": 176
+            "value": 175
            },
            {
             "dimension_values": [
@@ -947,7 +947,7 @@
             "dimension_values": [
              "F"
             ],
-            "value": 113
+            "value": 114
            },
            {
             "dimension_values": [
@@ -959,7 +959,7 @@
             "dimension_values": [
              "U"
             ],
-            "value": 164
+            "value": 163
            }
           ]
          }
@@ -1113,7 +1113,7 @@
             "dimension_values": [
              "São Paulo, São Paulo (state)"
             ],
-            "value": 99
+            "value": 101
            },
            {
             "dimension_values": [
@@ -1143,7 +1143,7 @@
             "dimension_values": [
              "Contagem, Minas Gerais"
             ],
-            "value": 7
+            "value": 8
            },
            {
             "dimension_values": [
@@ -1184,6 +1184,12 @@
            {
             "dimension_values": [
              "Águas Lindas de Goiás, Goiás"
+            ],
+            "value": 6
+           },
+           {
+            "dimension_values": [
+             "Gama, Federal District"
             ],
             "value": 6
            },
@@ -1239,7 +1245,7 @@
             "dimension_values": [
              "São Bernardo do Campo, São Paulo (state)"
             ],
-            "value": 9
+            "value": 8
            },
            {
             "dimension_values": [
@@ -1321,12 +1327,6 @@
            },
            {
             "dimension_values": [
-             "Caucaia, Ceará"
-            ],
-            "value": 5
-           },
-           {
-            "dimension_values": [
              "Cuiabá, Mato Grosso"
             ],
             "value": 6
@@ -1335,7 +1335,7 @@
             "dimension_values": [
              "Belo Horizonte, Minas Gerais"
             ],
-            "value": 31
+            "value": 30
            },
            {
             "dimension_values": [
@@ -1347,7 +1347,7 @@
             "dimension_values": [
              "Taguatinga, Federal District"
             ],
-            "value": 14
+            "value": 12
            },
            {
             "dimension_values": [
@@ -2629,13 +2629,37 @@
   "erros": [
    {
     "pedido": "seguidores_por_dia",
-    "janela": "2026-11-29",
-    "erro": "(#100) since param is not valid. Metrics data is available for the last 2 years"
+    "janela": "2026-11-30",
+    "erro": "(#100) The parameter since cannot be a timestamp greater than the value provided in the parameter until."
    }
   ]
  },
  "comentarios": {
   "porMidia": {
+   "18651387016049607": [
+    {
+     "texto": "🌎 Você acreditava que dava pra ver a Muralha do espaço? Conta de qual cidade você é 👇",
+     "curtidas": 0,
+     "quando": "2026-11-30T21:11:11+0000",
+     "respostas": []
+    }
+   ],
+   "18134683000796374": [
+    {
+     "texto": "☄️ Se você pudesse mandar uma sonda bater em qualquer coisa do Sistema Solar, qual seria? 👇",
+     "curtidas": 0,
+     "quando": "2026-11-30T17:11:47+0000",
+     "respostas": []
+    }
+   ],
+   "18177262282457130": [
+    {
+     "texto": "☄️ Você acha que daria pra desviar um asteroide grande desse jeito? 👇",
+     "curtidas": 0,
+     "quando": "2026-11-30T16:26:19+0000",
+     "respostas": []
+    }
+   ],
    "18144301378625237": [
     {
      "texto": "Ficou alguma dúvida? Pergunta aqui que a gente responde 👇",
@@ -6363,6 +6387,72 @@
  "nota": "ig_reels_avg_watch_time vem em milissegundos. Dividir pela duração do Reel dá a retenção média.",
  "itens": [
   {
+   "id": "18651387016049607",
+   "quando": "2026-11-30T21:11:03+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgYVsRxTrzL/",
+   "titulo": "A Muralha da China NÃO dá pra ver do espaço (mas o Brasil à noite dá) 🌎",
+   "legenda": "A Muralha da China NÃO dá pra ver do espaço (mas o Brasil à noite dá) 🌎\n\nA Muralha da China tem uns 6 metros de largura e a cor do terreno em volta. A Estação Espacial Internacional passa a uns 400 km de altura: é como tentar enxergar uma rua de São Paulo estando no Rio de Janeiro (~360 km em linha reta). O primeiro astronauta chinês, Yang Liwei, disse em 2003 que não viu a Muralha. A primeira foto confirmada dela, da ISS, foi feita por Leroy Chiao em 24/11/2004 com uma lente de 400 mm. Já à noite, as luzes das cidades aparecem fácil: São Paulo, Rio e Brasília nas fotos da tripulação da ISS.\n\n📤 Manda pra alguém que ia gostar de saber disso.\n\n📚 Fonte: NASA — legenda da foto ISS010-E-08497 (Leroy Chiao, lente de 400 mm, 24/11/2004); NASA Earth Observatory, \"Great Wall of China\" (o muro é difícil de ver a olho nu da órbita baixa); depoimento de Yang Liwei (Shenzhou 5, 2003), agência Xinhua.\n\n#muralhadachina #espaco #curiosidades #neuralupdate",
+   "curtidas_campo": 1,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 15,
+   "reach": 6,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 11441,
+   "ig_reels_video_view_total_time": 68650,
+   "reels_skip_rate": 33.3,
+   "reposts": 0
+  },
+  {
+   "id": "18134683000796374",
+   "quando": "2026-11-30T17:11:42+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgX6Th3qktU/",
+   "titulo": "A NASA ACERTOU um cometa de propósito (e só achou a cratera 6 anos depois) ☄️",
+   "legenda": "A NASA ACERTOU um cometa de propósito (e só achou a cratera 6 anos depois) ☄️\n\nEm 04/07/2005, a missão Deep Impact, da NASA, soltou um bloco de metal de 372 kg contra o cometa Tempel 1 (cerca de 7,6 × 4,9 km). A batida foi a uns 10,3 km/s, mais de 37 mil km/h. A nuvem de poeira foi tão grande que a nave não conseguiu ver a cratera. Em 14/02/2011, a sonda Stardust (missão NExT) passou pelo cometa e achou a marca: uma cratera de uns 150 metros, com um montinho no meio.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA/JPL — Deep Impact (impacto em 04/07/2005; impactor de 372 kg a 10,3 km/s); NASA/JPL — Stardust-NExT, sobrevoo de 14/02/2011 (cratera de ~150 m).\n\n#cometa #nasa #aula #neuralupdate",
+   "curtidas_campo": 5,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 144,
+   "reach": 121,
+   "likes": 5,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 6,
+   "ig_reels_avg_watch_time": 9300,
+   "ig_reels_video_view_total_time": 1190447,
+   "reels_skip_rate": 55.4,
+   "reposts": 0
+  },
+  {
+   "id": "18177262282457130",
+   "quando": "2026-11-30T16:26:11+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgX1GD4RiCN/",
+   "titulo": "O asteroide que a gente ACERTOU ficou com uma cratera de lado a lado (e agora gira desgovernado) ☄️",
+   "legenda": "O asteroide que a gente ACERTOU ficou com uma cratera de lado a lado (e agora gira desgovernado) ☄️\n\nEm 25/11/2026, a ESA divulgou as primeiras fotos de perto de Dimorfo feitas pela sonda Hera. O asteroide (151 m) foi atingido de propósito pela nave DART, da NASA, em 26/09/2022. Segundo a ESA, o lado atingido ficou achatado por uma cratera do tamanho de um estádio, que atravessa o asteroide de um lado ao outro; o resto da superfície parece igual às fotos de 2022. A batida deixou Dimorfo girando de forma caótica, e a Hera achou centenas de pedras de poucos metros em órbita dos dois asteroides. A Hera voa a uns 25–30 km deles.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: ESA — \"Hera reveals stadium-sized asteroid crater from spacecraft impact\" (25/11/2026), com Patrick Michel (CNRS/Observatoire de la Côte d'Azur) e Michael Kueppers (ESA).\n\n#asteroide #esa #astronomia #neuralupdate",
+   "curtidas_campo": 0,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 38,
+   "reach": 28,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 12069,
+   "ig_reels_video_view_total_time": 350018,
+   "reels_skip_rate": 50,
+   "reposts": 0
+  },
+  {
    "id": "18144301378625237",
    "quando": "2026-11-27T00:11:44+0000",
    "tipo": "FEED",
@@ -6372,8 +6462,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 47,
-   "reach": 19,
+   "views": 51,
+   "reach": 21,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6391,8 +6481,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 48,
-   "reach": 19,
+   "views": 52,
+   "reach": 21,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6410,16 +6500,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 51,
-   "reach": 44,
+   "views": 57,
+   "reach": 47,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 6969,
-   "ig_reels_video_view_total_time": 320605,
-   "reels_skip_rate": 50,
+   "ig_reels_avg_watch_time": 7840,
+   "ig_reels_video_view_total_time": 399858,
+   "reels_skip_rate": 48,
    "reposts": 0
   },
   {
@@ -6432,8 +6522,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 47,
-   "reach": 16,
+   "views": 50,
+   "reach": 17,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6451,16 +6541,16 @@
    "curtidas_campo": 5,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 157,
-   "reach": 138,
+   "views": 160,
+   "reach": 139,
    "likes": 5,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 11254,
-   "ig_reels_video_view_total_time": 1620579,
-   "reels_skip_rate": 53.5,
+   "ig_reels_avg_watch_time": 11117,
+   "ig_reels_video_view_total_time": 1623087,
+   "reels_skip_rate": 54.1,
    "reposts": 0
   },
   {
@@ -6473,8 +6563,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 62,
-   "reach": 28,
+   "views": 64,
+   "reach": 29,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6492,7 +6582,7 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 50,
+   "views": 53,
    "reach": 22,
    "likes": 0,
    "comments": 1,
@@ -6511,7 +6601,7 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 23,
+   "views": 24,
    "reach": 11,
    "likes": 0,
    "comments": 1,
@@ -6552,8 +6642,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 38,
-   "reach": 16,
+   "views": 49,
+   "reach": 21,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6590,8 +6680,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 19,
-   "reach": 10,
+   "views": 20,
+   "reach": 11,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6672,8 +6762,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 39,
-   "reach": 20,
+   "views": 40,
+   "reach": 21,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6710,8 +6800,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 32,
-   "reach": 17,
+   "views": 34,
+   "reach": 18,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -6770,8 +6860,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 37,
-   "reach": 18,
+   "views": 38,
+   "reach": 19,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6808,16 +6898,16 @@
    "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 154,
-   "reach": 118,
+   "views": 156,
+   "reach": 120,
    "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 11818,
-   "ig_reels_video_view_total_time": 1477327,
-   "reels_skip_rate": 59.2,
+   "ig_reels_avg_watch_time": 11661,
+   "ig_reels_video_view_total_time": 1481010,
+   "reels_skip_rate": 59.8,
    "reposts": 1
   },
   {
@@ -6830,8 +6920,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 19,
-   "reach": 10,
+   "views": 20,
+   "reach": 11,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6849,16 +6939,16 @@
    "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 99,
-   "reach": 83,
+   "views": 100,
+   "reach": 84,
    "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 8531,
-   "ig_reels_video_view_total_time": 733725,
-   "reels_skip_rate": 58.1,
+   "ig_reels_avg_watch_time": 8458,
+   "ig_reels_video_view_total_time": 735903,
+   "reels_skip_rate": 58.6,
    "reposts": 0
   },
   {
@@ -7007,16 +7097,16 @@
    "curtidas_campo": 8,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 229,
-   "reach": 182,
+   "views": 230,
+   "reach": 183,
    "likes": 8,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 10256,
-   "ig_reels_video_view_total_time": 2030875,
-   "reels_skip_rate": 59.9,
+   "ig_reels_avg_watch_time": 10218,
+   "ig_reels_video_view_total_time": 2033515,
+   "reels_skip_rate": 60.1,
    "reposts": 0
   },
   {
@@ -7070,8 +7160,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 51,
-   "reach": 25,
+   "views": 55,
+   "reach": 28,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7247,16 +7337,16 @@
    "curtidas_campo": 66,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 2006,
-   "reach": 1723,
+   "views": 2010,
+   "reach": 1727,
    "likes": 66,
    "comments": 1,
    "shares": 0,
    "saved": 2,
    "total_interactions": 69,
-   "ig_reels_avg_watch_time": 19007,
-   "ig_reels_video_view_total_time": 33738547,
-   "reels_skip_rate": 35.1,
+   "ig_reels_avg_watch_time": 18969,
+   "ig_reels_video_view_total_time": 33746152,
+   "reels_skip_rate": 35.2,
    "reposts": 0
   },
   {
@@ -7348,8 +7438,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 26,
-   "reach": 10,
+   "views": 27,
+   "reach": 11,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7763,15 +7853,15 @@
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 314,
-   "reach": 263,
+   "reach": 264,
    "likes": 15,
    "comments": 1,
    "shares": 1,
    "saved": 2,
    "total_interactions": 19,
-   "ig_reels_avg_watch_time": 15639,
-   "ig_reels_video_view_total_time": 4175836,
-   "reels_skip_rate": 41.2,
+   "ig_reels_avg_watch_time": 15584,
+   "ig_reels_video_view_total_time": 4176526,
+   "reels_skip_rate": 41.6,
    "reposts": 0
   },
   {
@@ -7850,16 +7940,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 162,
-   "reach": 127,
+   "views": 163,
+   "reach": 128,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 8802,
-   "ig_reels_video_view_total_time": 1197117,
-   "reels_skip_rate": 64.7,
+   "ig_reels_avg_watch_time": 8765,
+   "ig_reels_video_view_total_time": 1200886,
+   "reels_skip_rate": 64.2,
    "reposts": 0
   },
   {
@@ -8774,15 +8864,15 @@
    "curtidas_campo": 27,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1208,
-   "reach": 1071,
+   "views": 1210,
+   "reach": 1073,
    "likes": 27,
    "comments": 1,
    "shares": 0,
    "saved": 4,
    "total_interactions": 32,
-   "ig_reels_avg_watch_time": 32433,
-   "ig_reels_video_view_total_time": 35352699,
+   "ig_reels_avg_watch_time": 32437,
+   "ig_reels_video_view_total_time": 35422027,
    "reels_skip_rate": 26.5,
    "reposts": 0
   },
@@ -8906,16 +8996,16 @@
    "curtidas_campo": 74,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1541,
-   "reach": 1154,
+   "views": 1544,
+   "reach": 1155,
    "likes": 74,
    "comments": 1,
    "shares": 9,
    "saved": 5,
    "total_interactions": 90,
-   "ig_reels_avg_watch_time": 12982,
-   "ig_reels_video_view_total_time": 15656304,
-   "reels_skip_rate": 48.6,
+   "ig_reels_avg_watch_time": 12973,
+   "ig_reels_video_view_total_time": 15659540,
+   "reels_skip_rate": 48.7,
    "reposts": 1
   },
   {
@@ -9111,8 +9201,8 @@
    "shares": 1,
    "saved": 2,
    "total_interactions": 19,
-   "ig_reels_avg_watch_time": 13333,
-   "ig_reels_video_view_total_time": 15973534,
+   "ig_reels_avg_watch_time": 13350,
+   "ig_reels_video_view_total_time": 16007663,
    "reels_skip_rate": 32.4,
    "reposts": 1
   },
@@ -9126,16 +9216,16 @@
    "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 216,
-   "reach": 179,
+   "views": 217,
+   "reach": 180,
    "likes": 4,
    "comments": 1,
    "shares": 2,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 10697,
-   "ig_reels_video_view_total_time": 2011126,
-   "reels_skip_rate": 57.5,
+   "ig_reels_avg_watch_time": 10683,
+   "ig_reels_video_view_total_time": 2019234,
+   "reels_skip_rate": 57.2,
    "reposts": 0
   },
   {
@@ -10380,15 +10470,15 @@
    "curtidas_campo": 35,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 895,
-   "reach": 764,
+   "views": 896,
+   "reach": 765,
    "likes": 35,
    "comments": 1,
    "shares": 21,
    "saved": 3,
    "total_interactions": 61,
-   "ig_reels_avg_watch_time": 15255,
-   "ig_reels_video_view_total_time": 11670666,
+   "ig_reels_avg_watch_time": 15250,
+   "ig_reels_video_view_total_time": 11681638,
    "reels_skip_rate": 37.9,
    "reposts": 1
   },
@@ -13840,18 +13930,18 @@
    "link": "https://www.instagram.com/reel/DcY-mrtAiSC/",
    "titulo": "Antimatéria deveria existir na mesma quantidade que a matéria, e não existe. AULA da escola Universo do Zero. No começo, cada partícula nasc",
    "legenda": "Antimatéria deveria existir na mesma quantidade que a matéria, e não existe. AULA da escola Universo do Zero. No começo, cada partícula nascia junto com sua antipartícula, e as duas se aniquilavam ao se encontrar. Sobrou uma pequena diferença a favor da matéria, e tudo que existe hoje é esse resto.\n\n📩 Manda pra quem acha que antimatéria é invenção de ficção científica.\n\n📚 Gosta desses assuntos? O primeiro mês do Kindle Unlimited é grátis (depois vira assinatura paga, e dá pra cancelar antes de acabar o mês) — link na bio.\n\n🎥 As aulas e os documentários completos ficam no nosso canal do YouTube: Neural Update.\n\n#antimatéria #cosmologia #neuralupdate",
-   "curtidas_campo": 78,
+   "curtidas_campo": 79,
    "comentarios_campo": 4,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1254,
-   "reach": 975,
-   "likes": 78,
+   "views": 1256,
+   "reach": 977,
+   "likes": 79,
    "comments": 4,
    "shares": 7,
    "saved": 8,
-   "total_interactions": 102,
-   "ig_reels_avg_watch_time": 16517,
-   "ig_reels_video_view_total_time": 16930158,
+   "total_interactions": 103,
+   "ig_reels_avg_watch_time": 16550,
+   "ig_reels_video_view_total_time": 16980686,
    "reels_skip_rate": 37.6,
    "reposts": 5
   },
