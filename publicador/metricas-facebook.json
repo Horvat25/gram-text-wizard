@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-11-30T14:47:41.919Z",
+  "gerado_em": "2026-11-30T22:43:43.202Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 156,
-    "curtidas": 156
+    "seguidores": 160,
+    "curtidas": 160
   },
   "pagina_diaria": [
     {
@@ -677,7 +677,7 @@
     },
     {
       "d": "2026-11-30",
-      "views": 6
+      "views": 858
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1219,7 +1219,7 @@
     },
     {
       "d": "2026-11-30",
-      "valor": 0,
+      "valor": 0.01,
       "moeda": "USD"
     }
   ],
@@ -1230,6 +1230,45 @@
   },
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
+    {
+      "id": "1333821252182564",
+      "quando": "2026-11-30T21:11:13+0000",
+      "titulo": "A Muralha da China NÃO dá pra ver do espaço (mas o Brasil à noite dá) 🌎",
+      "link": "https://www.facebook.com/reel/1333821252182564/",
+      "segundos": 39.333,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 154,
+      "alcance": null,
+      "tempo_medio_ms": 10168,
+      "interacoes": 1
+    },
+    {
+      "id": "1460595626061740",
+      "quando": "2026-11-30T17:11:49+0000",
+      "titulo": "A NASA ACERTOU um cometa de propósito (e só achou a cratera 6 anos depois) ☄️",
+      "link": "https://www.facebook.com/reel/1460595626061740/",
+      "segundos": 41.25,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 233,
+      "alcance": null,
+      "tempo_medio_ms": 7803,
+      "interacoes": 0
+    },
+    {
+      "id": "2057008704953150",
+      "quando": "2026-11-30T16:26:21+0000",
+      "titulo": "O asteroide que a gente ACERTOU ficou com uma cratera de lado a lado (e agora gira desgovernado) ☄️",
+      "link": "https://www.facebook.com/reel/2057008704953150/",
+      "segundos": 42.5,
+      "curtidas": 12,
+      "comentarios": 0,
+      "views": 473,
+      "alcance": null,
+      "tempo_medio_ms": 11624,
+      "interacoes": 0
+    },
     {
       "id": "4514661188789459",
       "quando": "2026-11-26T21:11:02+0000",
@@ -2631,7 +2670,7 @@
       "comentarios": 0,
       "views": 1395,
       "alcance": null,
-      "tempo_medio_ms": 6306,
+      "tempo_medio_ms": 6301,
       "interacoes": 0
     },
     {
@@ -2915,9 +2954,9 @@
       "segundos": 35.416,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 4,
+      "views": 5,
       "alcance": null,
-      "tempo_medio_ms": 25445,
+      "tempo_medio_ms": 20370,
       "interacoes": 0
     },
     {
@@ -3784,45 +3823,6 @@
       "titulo": "A Mancha Vermelha de Júpiter é uma tempestade, e cabem duas Terras lado a lado dentro dela. 🪐",
       "link": "https://www.facebook.com/reel/3114474072240811/",
       "segundos": 36.125,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 0,
-      "alcance": null,
-      "tempo_medio_ms": 0,
-      "interacoes": 0
-    },
-    {
-      "id": "1092927986961291",
-      "quando": "2026-10-10T11:12:01+0000",
-      "titulo": "Quatro pessoas acabaram de voltar de 237 dias no espaço. 🚀",
-      "link": "https://www.facebook.com/reel/1092927986961291/",
-      "segundos": 40.166,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 0,
-      "alcance": null,
-      "tempo_medio_ms": 0,
-      "interacoes": 0
-    },
-    {
-      "id": "1085504747736713",
-      "quando": "2026-10-09T21:11:09+0000",
-      "titulo": "Amanhã à noite a Lua some do céu. 🌑",
-      "link": "https://www.facebook.com/reel/1085504747736713/",
-      "segundos": 36.92,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 422,
-      "interacoes": 0
-    },
-    {
-      "id": "1651399969934423",
-      "quando": "2026-10-09T17:11:49+0000",
-      "titulo": "Entre Marte e Júpiter tinha espaço pra um planeta. Por que ele nunca nasceu? 🪨",
-      "link": "https://www.facebook.com/reel/1651399969934423/",
-      "segundos": 40.625,
       "curtidas": 0,
       "comentarios": 0,
       "views": 0,
