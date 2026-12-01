@@ -1,28 +1,42 @@
 {
-  "em": "2026-12-01T06:43:51.731Z",
-  "agendados": [
+  "em": "2026-12-01T23:49:24.068Z",
+  "agendados": [],
+  "ultimos_publicados": [
+    {
+      "id": "962589380261249_122163402303153806",
+      "quando": "2026-12-01T21:11:50+0000",
+      "inicio": "O dia mais LONGO do ano vem aí, e no Sul ele tem q"
+    },
     {
       "id": "962589380261249_122163229977153806",
-      "quando": "2026-12-01T18:30:00.000Z",
+      "quando": "2026-12-01T18:30:00+0000",
       "inicio": "Quantos aniversários uma pessoa de 30 anos já teri"
     },
     {
+      "id": "962589380261249_122163368025153806",
+      "quando": "2026-12-01T17:11:56+0000",
+      "inicio": "A NASA pegou poeira de cometa com uma ESPUMA quase"
+    },
+    {
       "id": "962589380261249_122163229959153806",
-      "quando": "2026-12-01T15:30:00.000Z",
+      "quando": "2026-12-01T15:30:01+0000",
       "inicio": "Quando você olha pro céu, nada do que você vê está"
     },
     {
       "id": "962589380261249_122163229803153806",
-      "quando": "2026-12-01T12:30:00.000Z",
+      "quando": "2026-12-01T12:30:01+0000",
       "inicio": "Repara no sul da foto: aquela massa branca embaixo"
     },
     {
+      "id": "962589380261249_122163336333153806",
+      "quando": "2026-12-01T11:12:07+0000",
+      "inicio": "Um buraco negro de 360 MILHÕES de sóis já existia "
+    },
+    {
       "id": "962589380261249_122163229767153806",
-      "quando": "2026-12-01T10:00:00.000Z",
+      "quando": "2026-12-01T10:00:01+0000",
       "inicio": "O que tem no céu em dezembro, calculado pro Brasil"
-    }
-  ],
-  "ultimos_publicados": [
+    },
     {
       "id": "962589380261249_122163229731153806",
       "quando": "2026-12-01T00:00:02+0000",
@@ -47,41 +61,6 @@
       "id": "962589380261249_122163234711153806",
       "quando": "2026-11-30T16:26:56+0000",
       "inicio": "O asteroide que a gente ACERTOU ficou com uma crat"
-    },
-    {
-      "id": "962589380261249_122162731767153806",
-      "quando": "2026-11-29T00:00:03+0000",
-      "inicio": "Na madrugada de domingo pra segunda, a Lua vai pas"
-    },
-    {
-      "id": "962589380261249_122162731479153806",
-      "quando": "2026-11-28T22:30:02+0000",
-      "inicio": "Repara na barra reta no meio dessa galáxia, de ond"
-    },
-    {
-      "id": "962589380261249_122162731443153806",
-      "quando": "2026-11-28T18:30:01+0000",
-      "inicio": "Você talvez tenha aprendido que a Via Láctea vai b"
-    },
-    {
-      "id": "962589380261249_122162731323153806",
-      "quando": "2026-11-28T15:30:00+0000",
-      "inicio": "Uma galáxia com outra pendurada no braço.\n\nÉ a Gal"
-    },
-    {
-      "id": "962589380261249_122162731275153806",
-      "quando": "2026-11-28T14:00:03+0000",
-      "inicio": "Quanto uma balança marcaria pra uma pessoa de 70 q"
-    },
-    {
-      "id": "962589380261249_122162730987153806",
-      "quando": "2026-11-28T12:30:01+0000",
-      "inicio": "Esse risco escuro atravessando Marte é um cânion. "
-    },
-    {
-      "id": "962589380261249_122162730885153806",
-      "quando": "2026-11-28T10:00:03+0000",
-      "inicio": "Guia do céu pro fim de semana, calculado pra São P"
     }
   ]
 }
