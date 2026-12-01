@@ -1,5 +1,5 @@
 {
-  "em": "2026-11-30T15:29:12.591Z",
+  "em": "2026-12-01T06:43:51.731Z",
   "agendados": [
     {
       "id": "962589380261249_122163229977153806",
@@ -20,19 +20,34 @@
       "id": "962589380261249_122163229767153806",
       "quando": "2026-12-01T10:00:00.000Z",
       "inicio": "O que tem no céu em dezembro, calculado pro Brasil"
-    },
+    }
+  ],
+  "ultimos_publicados": [
     {
       "id": "962589380261249_122163229731153806",
-      "quando": "2026-12-01T00:00:00.000Z",
+      "quando": "2026-12-01T00:00:02+0000",
       "inicio": "Uma curiosidade que quase ninguém sabe: o nascer d"
     },
     {
       "id": "962589380261249_122163229695153806",
-      "quando": "2026-11-30T22:30:00.000Z",
+      "quando": "2026-11-30T22:30:00+0000",
       "inicio": "Essa nuvem colorida é o que sobrou de uma estrela "
-    }
-  ],
-  "ultimos_publicados": [
+    },
+    {
+      "id": "962589380261249_122163264855153806",
+      "quando": "2026-11-30T21:11:42+0000",
+      "inicio": "A Muralha da China NÃO dá pra ver do espaço (mas o"
+    },
+    {
+      "id": "962589380261249_122163240003153806",
+      "quando": "2026-11-30T17:12:16+0000",
+      "inicio": "A NASA ACERTOU um cometa de propósito (e só achou "
+    },
+    {
+      "id": "962589380261249_122163234711153806",
+      "quando": "2026-11-30T16:26:56+0000",
+      "inicio": "O asteroide que a gente ACERTOU ficou com uma crat"
+    },
     {
       "id": "962589380261249_122162731767153806",
       "quando": "2026-11-29T00:00:03+0000",
@@ -67,31 +82,6 @@
       "id": "962589380261249_122162730885153806",
       "quando": "2026-11-28T10:00:03+0000",
       "inicio": "Guia do céu pro fim de semana, calculado pra São P"
-    },
-    {
-      "id": "962589380261249_122162730867153806",
-      "quando": "2026-11-28T00:00:00+0000",
-      "inicio": "Marte é vermelho pelo mesmo motivo que um portão v"
-    },
-    {
-      "id": "962589380261249_122162730825153806",
-      "quando": "2026-11-27T22:30:01+0000",
-      "inicio": "Essa é a Galáxia do Sombrero, fotografada pelo tel"
-    },
-    {
-      "id": "962589380261249_122162730711153806",
-      "quando": "2026-11-27T18:30:00+0000",
-      "inicio": "Um jeito simples de saber se aquele ponto brilhant"
-    },
-    {
-      "id": "962589380261249_122162730669153806",
-      "quando": "2026-11-27T15:30:01+0000",
-      "inicio": "Netuno tem anéis. Fazia mais de 30 anos que ningué"
-    },
-    {
-      "id": "962589380261249_122162730627153806",
-      "quando": "2026-11-27T14:00:00+0000",
-      "inicio": "Num céu bem escuro, longe de qualquer cidade, dá p"
     }
   ]
 }
