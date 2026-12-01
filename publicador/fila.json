@@ -8046,5 +8046,53 @@
     "slug": "pl117-huygens-o-pouso-mais-distante-da-terra",
     "status": "agendado",
     "comentario": "🪐 Se você pudesse andar nesse chão de gelo, ia querer? 👇"
+  },
+  {
+    "quando": "2026-12-02T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/75109ea6-92c3-499a-bf12-834a80e922d5.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-02",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-02T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/6fbaf81b-1449-4a68-8c88-460ca2f7f769.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-02",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-02T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/db74655e-9d4e-4762-99c7-ac400ade4039.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-02",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-03T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/c0f78107-b3f8-43c2-b9aa-09a220b4db26.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-03",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-03T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/babb038d-81a9-4c0e-ada2-5a98d7d57bc6.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-03",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-03T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/35a93a47-5633-46f4-909c-8c6087e5ff9a.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-03",
+    "status": "agendado"
   }
 ]

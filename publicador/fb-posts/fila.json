@@ -591,5 +591,29 @@
     "quando": "2026-12-01T18:30:00Z",
     "tipo": "texto",
     "texto": "Quantos aniversários uma pessoa de 30 anos já teria comemorado em cada planeta:\n\n🟠 Mercúrio: 124. Lá o ano dura só 88 dias.\n🟡 Vênus: 48. O ano de lá tem 225 dias.\n🔴 Marte: 15. Um ano marciano dura quase dois dos nossos.\n🟤 Júpiter: 2. A volta dele em torno do Sol leva quase 12 anos.\n🪐 Saturno: 1. São 29 anos e meio por volta.\n🔵 Urano: nenhum. O ano de lá dura 84 anos.\n🔵 Netuno: nenhum, e longe disso: um ano de Netuno leva 165 anos. Desde que ele foi descoberto, em 1846, só deu uma volta completa.\n\nO \"ano\" é só o tempo que um planeta leva pra dar uma volta no Sol. Quanto mais longe ele está, maior o caminho e mais devagar ele anda."
+  },
+  {
+    "slug": "fb-story-noticia-2026-12-02",
+    "quando": "2026-12-02T11:05:00.000Z",
+    "tipo": "story",
+    "imagem": "publicador/fb-posts/stories/story-noticia-2026-12-02.jpg"
+  },
+  {
+    "slug": "fb-story-aula-2026-12-02",
+    "quando": "2026-12-02T19:00:00.000Z",
+    "tipo": "story",
+    "imagem": "publicador/fb-posts/stories/story-aula-2026-12-02.jpg"
+  },
+  {
+    "slug": "fb-story-noticia-2026-12-03",
+    "quando": "2026-12-03T11:05:00.000Z",
+    "tipo": "story",
+    "imagem": "publicador/fb-posts/stories/story-noticia-2026-12-03.jpg"
+  },
+  {
+    "slug": "fb-story-aula-2026-12-03",
+    "quando": "2026-12-03T19:00:00.000Z",
+    "tipo": "story",
+    "imagem": "publicador/fb-posts/stories/story-aula-2026-12-03.jpg"
   }
 ]
