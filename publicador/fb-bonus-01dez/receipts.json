@@ -729,6 +729,28 @@
   "fbd-iss-campo-futebol": {
     "quando": "2026-12-03T01:25:00.000Z",
     "video_id": "888604737664841",
-    "state": "SUBIU"
+    "state": "AGENDADO",
+    "readback": {
+      "status": {
+        "video_status": "processing",
+        "processing_progress": 0,
+        "uploading_phase": {
+          "status": "complete",
+          "bytes_transferred": 4785891
+        },
+        "processing_phase": {
+          "status": "in_progress"
+        },
+        "publishing_phase": {
+          "status": "not_started"
+        },
+        "copyright_check_status": {
+          "status": "in_progress"
+        }
+      },
+      "published": false,
+      "scheduled_publish_time": "2026-12-03T01:25:00+0000",
+      "id": "888604737664841"
+    }
   }
 }
