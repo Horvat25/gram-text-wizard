@@ -510,5 +510,10 @@
       "scheduled_publish_time": "2026-12-02T19:40:00+0000",
       "id": "2647116192405906"
     }
+  },
+  "fbd-big-bang-nao-explodiu": {
+    "quando": "2026-12-02T20:15:00.000Z",
+    "video_id": "2689362744911032",
+    "state": "SUBINDO"
   }
 }
