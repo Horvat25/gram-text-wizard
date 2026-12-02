@@ -1246,5 +1246,19 @@
       "id": "122163434883153806"
     },
     "state": "AGENDADO"
+  },
+  "04dez-lua-mostra-sempre-o-mesmo-lado": {
+    "quando": "2026-12-04T18:30:00Z",
+    "tipo": "texto",
+    "tentativas": 1,
+    "id": "962589380261249_122163434943153806",
+    "readback": {
+      "is_published": false,
+      "scheduled_publish_time": 1796409000,
+      "permalink_url": "https://www.facebook.com/122161167519153806/posts/122163434943153806",
+      "created_time": "2026-12-04T18:30:00+0000",
+      "id": "962589380261249_122163434943153806"
+    },
+    "state": "AGENDADO"
   }
 }
