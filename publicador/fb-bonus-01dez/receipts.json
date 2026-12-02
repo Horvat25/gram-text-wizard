@@ -133,5 +133,10 @@
       "scheduled_publish_time": "2026-12-02T10:10:00+0000",
       "id": "1110994418659974"
     }
+  },
+  "fbd-paradoxo-de-fermi": {
+    "quando": "2026-12-02T11:20:00.000Z",
+    "video_id": "1175091931712984",
+    "state": "SUBINDO"
   }
 }
