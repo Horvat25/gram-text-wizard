@@ -313,5 +313,21 @@
     "origem": "postada_agora",
     "verificada": true,
     "em": "2026-12-02T21:14:53.991Z"
+  },
+  {
+    "id_comentario": "18080398073696350",
+    "chave": "r:18104323058400957",
+    "id_resposta": "18112827152577507",
+    "em": "2026-12-02T23:18:16.595Z",
+    "origem": "postada_agora",
+    "verificada": true
+  },
+  {
+    "id_comentario": "18102907246933354",
+    "chave": "r:17991372927074053",
+    "id_resposta": "18026616503723215",
+    "em": "2026-12-02T23:23:58.717Z",
+    "origem": "postada_agora",
+    "verificada": true
   }
 ]
