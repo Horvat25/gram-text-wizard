@@ -187,5 +187,10 @@
       "scheduled_publish_time": "2026-12-02T12:00:00+0000",
       "id": "1655799896024018"
     }
+  },
+  "fbd-parker-sol": {
+    "quando": "2026-12-02T12:40:00.000Z",
+    "video_id": "1690448895754728",
+    "state": "SUBINDO"
   }
 }
