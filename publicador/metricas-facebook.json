@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-01T14:05:31.917Z",
+  "gerado_em": "2026-12-02T07:02:37.135Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 161,
-    "curtidas": 161
+    "seguidores": 160,
+    "curtidas": 160
   },
   "pagina_diaria": [
     {
@@ -677,11 +677,11 @@
     },
     {
       "d": "2026-11-30",
-      "views": 1048
+      "views": 1049
     },
     {
       "d": "2026-12-01",
-      "views": 207
+      "views": 1300
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1228,7 +1228,7 @@
     },
     {
       "d": "2026-12-01",
-      "valor": 0,
+      "valor": 0.01,
       "moeda": "USD"
     }
   ],
@@ -1240,6 +1240,71 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1696367245219957",
+      "quando": "2026-12-02T00:30:47+0000",
+      "titulo": "Nessa lua, um PULO te leva pro espaço 🔴",
+      "link": "https://www.facebook.com/reel/1696367245219957/",
+      "segundos": 18.17,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 284,
+      "alcance": null,
+      "tempo_medio_ms": 5546,
+      "interacoes": 0
+    },
+    {
+      "id": "1024601380687024",
+      "quando": "2026-12-02T00:30:36+0000",
+      "titulo": "Pousaram uma nave que NÃO era pra pousar ☄️",
+      "link": "https://www.facebook.com/reel/1024601380687024/",
+      "segundos": 18.125,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 266,
+      "alcance": null,
+      "tempo_medio_ms": 5973,
+      "interacoes": 0
+    },
+    {
+      "id": "2257834438489904",
+      "quando": "2026-12-02T00:30:25+0000",
+      "titulo": "Essa lua tem uma cratera de quase METADE dela 🪐",
+      "link": "https://www.facebook.com/reel/2257834438489904/",
+      "segundos": 17.17,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 0,
+      "alcance": null,
+      "tempo_medio_ms": 0,
+      "interacoes": 0
+    },
+    {
+      "id": "1707036694164213",
+      "quando": "2026-12-01T21:11:19+0000",
+      "titulo": "O dia mais LONGO do ano vem aí, e no Sul ele tem quase 2 HORAS a mais que em Manaus ☀️",
+      "link": "https://www.facebook.com/reel/1707036694164213/",
+      "segundos": 39.208,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 234,
+      "alcance": null,
+      "tempo_medio_ms": 6223,
+      "interacoes": 0
+    },
+    {
+      "id": "1521087309906488",
+      "quando": "2026-12-01T17:11:20+0000",
+      "titulo": "A NASA pegou poeira de cometa com uma ESPUMA quase feita de ar (e trouxe pra Terra) ☄️",
+      "link": "https://www.facebook.com/reel/1521087309906488/",
+      "segundos": 40.375,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 243,
+      "alcance": null,
+      "tempo_medio_ms": 7799,
+      "interacoes": 0
+    },
+    {
       "id": "1503794825030185",
       "quando": "2026-12-01T11:11:36+0000",
       "titulo": "Um buraco negro de 360 MILHÕES de sóis já existia quando o universo era um bebê 🕳️",
@@ -1247,9 +1312,9 @@
       "segundos": 40.583,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 181,
+      "views": 226,
       "alcance": null,
-      "tempo_medio_ms": 6111,
+      "tempo_medio_ms": 7346,
       "interacoes": 0
     },
     {
@@ -1260,9 +1325,9 @@
       "segundos": 39.333,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 293,
+      "views": 297,
       "alcance": null,
-      "tempo_medio_ms": 10075,
+      "tempo_medio_ms": 10013,
       "interacoes": 1
     },
     {
@@ -1273,9 +1338,9 @@
       "segundos": 41.25,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 235,
+      "views": 238,
       "alcance": null,
-      "tempo_medio_ms": 7771,
+      "tempo_medio_ms": 7850,
       "interacoes": 0
     },
     {
@@ -1286,9 +1351,9 @@
       "segundos": 42.5,
       "curtidas": 12,
       "comentarios": 0,
-      "views": 530,
+      "views": 533,
       "alcance": null,
-      "tempo_medio_ms": 12028,
+      "tempo_medio_ms": 11968,
       "interacoes": 0
     },
     {
@@ -1312,9 +1377,9 @@
       "segundos": 41.083,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 244,
+      "views": 245,
       "alcance": null,
-      "tempo_medio_ms": 7851,
+      "tempo_medio_ms": 7818,
       "interacoes": 0
     },
     {
@@ -1377,9 +1442,9 @@
       "segundos": 17.42,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 1,
+      "views": 2,
       "alcance": null,
-      "tempo_medio_ms": 2387,
+      "tempo_medio_ms": 1792,
       "interacoes": 0
     },
     {
@@ -1416,9 +1481,9 @@
       "segundos": 16.75,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 1,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 1901,
       "interacoes": 0
     },
     {
@@ -1728,9 +1793,9 @@
       "segundos": 33.958,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 245,
+      "views": 246,
       "alcance": null,
-      "tempo_medio_ms": 6195,
+      "tempo_medio_ms": 6171,
       "interacoes": 0
     },
     {
@@ -1819,9 +1884,9 @@
       "segundos": 41.291,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 1097,
+      "views": 1098,
       "alcance": null,
-      "tempo_medio_ms": 16986,
+      "tempo_medio_ms": 16970,
       "interacoes": 0
     },
     {
@@ -2636,7 +2701,7 @@
       "titulo": "Buracos negros podem se partir em dois. Até agora, a física dizia que isso era proibido: um buraco negro nunca",
       "link": "https://www.facebook.com/reel/1671092501068991/",
       "segundos": 48.3,
-      "curtidas": 34,
+      "curtidas": 33,
       "comentarios": 1,
       "views": 2783,
       "alcance": null,
@@ -2690,9 +2755,9 @@
       "segundos": 43.868,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 1395,
+      "views": 1396,
       "alcance": null,
-      "tempo_medio_ms": 6301,
+      "tempo_medio_ms": 6296,
       "interacoes": 0
     },
     {
@@ -2701,7 +2766,7 @@
       "titulo": "Escola de Astronomia Neural Update · Sistema Solar. Plutão e a lua dele vivem se encarando, sem nunca virar a ",
       "link": "https://www.facebook.com/reel/1151516210667823/",
       "segundos": 36.666,
-      "curtidas": 85,
+      "curtidas": 84,
       "comentarios": 0,
       "views": 9088,
       "alcance": null,
@@ -2729,9 +2794,9 @@
       "segundos": 33.635,
       "curtidas": 6,
       "comentarios": 1,
-      "views": 1161,
+      "views": 1162,
       "alcance": null,
-      "tempo_medio_ms": 6187,
+      "tempo_medio_ms": 6182,
       "interacoes": 2
     },
     {
@@ -3772,71 +3837,6 @@
       "views": 1,
       "alcance": null,
       "tempo_medio_ms": 34199,
-      "interacoes": 0
-    },
-    {
-      "id": "1121227310354512",
-      "quando": "2026-10-12T11:11:16+0000",
-      "titulo": "Um clarão de rádio de um milésimo de segundo viajou por bilhões de anos pra chegar aqui. 📡",
-      "link": "https://www.facebook.com/reel/1121227310354512/",
-      "segundos": 36.083,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 0,
-      "alcance": null,
-      "tempo_medio_ms": 0,
-      "interacoes": 0
-    },
-    {
-      "id": "39915216951398859",
-      "quando": "2026-10-11T21:10:58+0000",
-      "titulo": "Amanhã, logo depois do pôr do sol, olha pro oeste. 🌙",
-      "link": "https://www.facebook.com/reel/39915216951398859/",
-      "segundos": 31.17,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 0,
-      "alcance": null,
-      "tempo_medio_ms": 0,
-      "interacoes": 0
-    },
-    {
-      "id": "1650054790122041",
-      "quando": "2026-10-11T17:11:28+0000",
-      "titulo": "Marte já teve ar mais grosso, água e clima mais quente. 🔴",
-      "link": "https://www.facebook.com/reel/1650054790122041/",
-      "segundos": 34.333,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 0,
-      "alcance": null,
-      "tempo_medio_ms": 0,
-      "interacoes": 0
-    },
-    {
-      "id": "1081646171244923",
-      "quando": "2026-10-11T11:12:04+0000",
-      "titulo": "Tem um tipo de astro que não é estrela e também não é planeta. 🟤",
-      "link": "https://www.facebook.com/reel/1081646171244923/",
-      "segundos": 41.25,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 0,
-      "alcance": null,
-      "tempo_medio_ms": 0,
-      "interacoes": 0
-    },
-    {
-      "id": "1684930486296793",
-      "quando": "2026-10-10T21:10:56+0000",
-      "titulo": "Em janeiro a Terra está mais perto do Sol do que em julho. E mesmo assim, aqui no Brasil é verão, enquanto na ",
-      "link": "https://www.facebook.com/reel/1684930486296793/",
-      "segundos": 34.42,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 0,
-      "alcance": null,
-      "tempo_medio_ms": 0,
       "interacoes": 0
     }
   ],
