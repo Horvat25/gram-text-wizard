@@ -1138,5 +1138,19 @@
       "id": "962589380261249_122163424131153806"
     },
     "state": "AGENDADO"
+  },
+  "03dez-verao-nao-e-distancia": {
+    "quando": "2026-12-03T10:00:00Z",
+    "tipo": "texto",
+    "tentativas": 1,
+    "id": "962589380261249_122163424215153806",
+    "readback": {
+      "is_published": false,
+      "scheduled_publish_time": 1796292000,
+      "permalink_url": "https://www.facebook.com/122161167519153806/posts/122163424215153806",
+      "created_time": "2026-12-03T10:00:00+0000",
+      "id": "962589380261249_122163424215153806"
+    },
+    "state": "AGENDADO"
   }
 }
