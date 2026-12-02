@@ -25,5 +25,10 @@
       "scheduled_publish_time": "2026-12-02T00:55:00+0000",
       "id": "2257834438489904"
     }
+  },
+  "fbd-eros-pousou": {
+    "quando": "2026-12-02T01:35:00.000Z",
+    "video_id": "1024601380687024",
+    "state": "SUBINDO"
   }
 }
