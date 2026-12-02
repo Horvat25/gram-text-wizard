@@ -66,7 +66,7 @@ jobs:
             git reset --hard -q origin/main
             cp /tmp/pub.json publicador/respostas-publicadas.json
             if [ -f /tmp/pend.json ]; then cp /tmp/pend.json publicador/respostas-pendentes.json; else git rm -q --ignore-unmatch publicador/respostas-pendentes.json; fi
-            git add -A publicador/respostas-publicadas.json publicador/respostas-pendentes.json
+            git add publicador/respostas-publicadas.json; if [ -f publicador/respostas-pendentes.json ]; then git add publicador/respostas-pendentes.json; fi  # 02/12: com a fila vazia o arquivo some e o add antigo dava exit 128 (loop desde 26/11)
             if git diff --cached --quiet; then echo "nada a guardar"; exit 0; fi
             git commit -q -m "respostas: estado da rodada em $(date -u +%Y-%m-%dT%H:%MZ)"
             if git push -q origin HEAD:main; then echo "salvo (tentativa $tentativa)"; exit 0; fi
