@@ -1084,5 +1084,18 @@
       "id": "962589380261249_122163423789153806"
     },
     "state": "AGENDADO"
+  },
+  "02dez-lencois-vistos-do-espaco": {
+    "quando": "2026-12-02T14:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122163423831153806",
+    "foto_id": "122163423831153806",
+    "readback": {
+      "created_time": "2026-12-02T01:38:44+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122163423831153806&set=p.122163423831153806&type=3",
+      "id": "122163423831153806"
+    },
+    "state": "AGENDADO"
   }
 }
