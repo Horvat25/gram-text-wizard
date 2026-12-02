@@ -321,5 +321,10 @@
       "scheduled_publish_time": "2026-12-02T15:20:00+0000",
       "id": "1465997844958657"
     }
+  },
+  "fbd-jano-epimeteu": {
+    "quando": "2026-12-02T15:55:00.000Z",
+    "video_id": "1152002771016141",
+    "state": "SUBINDO"
   }
 }
