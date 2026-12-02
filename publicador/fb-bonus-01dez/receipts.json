@@ -191,6 +191,27 @@
   "fbd-parker-sol": {
     "quando": "2026-12-02T12:40:00.000Z",
     "video_id": "1690448895754728",
-    "state": "SUBIU"
+    "state": "AGENDADO",
+    "readback": {
+      "status": {
+        "video_status": "upload_complete",
+        "uploading_phase": {
+          "status": "complete",
+          "bytes_transferred": 6596601
+        },
+        "processing_phase": {
+          "status": "not_started"
+        },
+        "publishing_phase": {
+          "status": "not_started"
+        },
+        "copyright_check_status": {
+          "status": "in_progress"
+        }
+      },
+      "published": false,
+      "scheduled_publish_time": "2026-12-02T12:40:00+0000",
+      "id": "1690448895754728"
+    }
   }
 }
