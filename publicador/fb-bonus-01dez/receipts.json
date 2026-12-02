@@ -79,5 +79,10 @@
       "scheduled_publish_time": "2026-12-02T02:15:00+0000",
       "id": "1696367245219957"
     }
+  },
+  "fbd-tempo-nao-passa-igual": {
+    "quando": "2026-12-02T09:30:00.000Z",
+    "video_id": "1120703254116768",
+    "state": "SUBINDO"
   }
 }
