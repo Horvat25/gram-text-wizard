@@ -120,7 +120,7 @@ async function main() {
     const lista = await paginas(await get(`/${FB_PAGE_ID}/${rota}`, { fields: campos, limit: '50' }, FB_TOKEN), 4, FB_TOKEN);
     if (lista.erro) { erros.push(`fb ${rota}: ${lista.erro}`); continue; }
     for (const it of lista.itens) {
-      const cs = await paginas(await get(`/${it.id}/comments`, { fields: 'id,message,from,created_time,like_count,comment_count,comments.limit(25){from}', limit: '100' }, FB_TOKEN), 6, FB_TOKEN);
+      const cs = await paginas(await get(`/${it.id}/comments`, { fields: 'id,message,from,created_time,like_count,comment_count,comments.limit(50){id,from,message,created_time}', limit: '100' }, FB_TOKEN), 6, FB_TOKEN);
       if (cs.erro) { erros.push(`fb comentarios: ${cs.erro}`); continue; }
       fb_itens++;
       for (const c of cs.itens) {
@@ -128,8 +128,12 @@ async function main() {
         const idDe = c.from?.id || null;
         fb_brutos++; // 02/12: sem pages_read_user_content o 'from' vem vazio; agora conta e guarda mesmo sem nome
         if (String(idDe) === String(FB_PAGE_ID) || nome === 'neural update') continue;
-        const respondido = (c.comments?.data || []).some(r => String(r.from?.id) === String(FB_PAGE_ID));
-        comentarios.push({ rede: 'fb', id: c.id, midia: it.id, tipo: rota, video: null, link: it.permalink_url || null, em: c.created_time, quem: c.from?.name || '(sem nome)', texto: c.message || '', curtidas: c.like_count || 0, respondido });
+        const fio = (c.comments?.data || []).map(r => ({ id: r.id, quem: r.from?.name || '(sem nome)', texto: r.message || '', em: r.created_time, nosso: String(r.from?.id) === String(FB_PAGE_ID) }));
+        const respondido = fio.some(r => r.nosso);
+        // RÉPLICA (02/12): alguém escreveu no fio DEPOIS da nossa primeira resposta (igual ao IG).
+        const nossa = fio.filter(r => r.nosso).sort((a, b) => (a.em < b.em ? -1 : 1))[0] || null;
+        const replicas = nossa ? fio.filter(r => !r.nosso && r.em > nossa.em) : [];
+        comentarios.push({ rede: 'fb', id: c.id, midia: it.id, tipo: rota, video: null, link: it.permalink_url || null, em: c.created_time, quem: c.from?.name || '(sem nome)', texto: c.message || '', curtidas: c.like_count || 0, respondido, fio, nossa, replicas });
       }
     }
   }
