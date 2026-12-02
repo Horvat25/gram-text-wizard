@@ -1314,5 +1314,19 @@
       "id": "122163435297153806"
     },
     "state": "AGENDADO"
+  },
+  "05dez-cores-das-estrelas-de-orion": {
+    "quando": "2026-12-05T22:30:00Z",
+    "tipo": "texto",
+    "tentativas": 1,
+    "id": "962589380261249_122163435363153806",
+    "readback": {
+      "is_published": false,
+      "scheduled_publish_time": 1796509800,
+      "permalink_url": "https://www.facebook.com/122161167519153806/posts/122163435363153806",
+      "created_time": "2026-12-05T22:30:00+0000",
+      "id": "962589380261249_122163435363153806"
+    },
+    "state": "AGENDADO"
   }
 }
