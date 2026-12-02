@@ -1260,5 +1260,19 @@
       "id": "962589380261249_122163434943153806"
     },
     "state": "AGENDADO"
+  },
+  "04dez-marte-e-jupiter-de-madrugada": {
+    "quando": "2026-12-04T22:30:00Z",
+    "tipo": "texto",
+    "tentativas": 1,
+    "id": "962589380261249_122163434973153806",
+    "readback": {
+      "is_published": false,
+      "scheduled_publish_time": 1796423400,
+      "permalink_url": "https://www.facebook.com/122161167519153806/posts/122163434973153806",
+      "created_time": "2026-12-04T22:30:00+0000",
+      "id": "962589380261249_122163434973153806"
+    },
+    "state": "AGENDADO"
   }
 }
