@@ -456,5 +456,10 @@
       "scheduled_publish_time": "2026-12-02T18:30:00+0000",
       "id": "30363354456605747"
     }
+  },
+  "fbd-planetas-mesmo-plano": {
+    "quando": "2026-12-02T19:05:00.000Z",
+    "video_id": "29233963062939263",
+    "state": "SUBINDO"
   }
 }
