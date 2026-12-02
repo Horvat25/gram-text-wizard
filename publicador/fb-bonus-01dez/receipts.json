@@ -564,5 +564,10 @@
       "scheduled_publish_time": "2026-12-02T21:20:00+0000",
       "id": "1138100352187112"
     }
+  },
+  "fbd-sol-mancha": {
+    "quando": "2026-12-02T21:55:00.000Z",
+    "video_id": "1187364720514965",
+    "state": "SUBINDO"
   }
 }
