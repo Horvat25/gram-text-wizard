@@ -106,5 +106,10 @@
       "scheduled_publish_time": "2026-12-02T09:30:00+0000",
       "id": "1120703254116768"
     }
+  },
+  "fbd-estrelas-seguem-regra": {
+    "quando": "2026-12-02T10:10:00.000Z",
+    "video_id": "1110994418659974",
+    "state": "SUBINDO"
   }
 }
