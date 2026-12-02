@@ -1233,5 +1233,18 @@
       "id": "962589380261249_122163434835153806"
     },
     "state": "AGENDADO"
+  },
+  "04dez-cabeca-de-cavalo": {
+    "quando": "2026-12-04T14:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122163434883153806",
+    "foto_id": "122163434883153806",
+    "readback": {
+      "created_time": "2026-12-02T03:01:20+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122163434883153806&set=p.122163434883153806&type=3",
+      "id": "122163434883153806"
+    },
+    "state": "AGENDADO"
   }
 }
