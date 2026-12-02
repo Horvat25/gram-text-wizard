@@ -8496,5 +8496,149 @@
     "status": "agendado",
     "origem": "carrossel/de-facebook.js",
     "comentario": "Antes de ler, você sabia que a Lua está caindo o tempo todo? SIM ou NÃO 👇"
+  },
+  {
+    "quando": "2026-12-04T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/66be1690-1e1d-44d1-a8e3-681ce0c5ccf0.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-04",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-04T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/ae5a01aa-2782-40bc-8763-792a8ad6e262.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-04",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-04T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/b1da47e4-0607-4216-9a4d-fef641f2135a.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-04",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-05T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/ea51fb0b-78ec-4d55-9db2-a17aefc137bb.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-05",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-05T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/bbe73576-00e1-4ade-b02d-65ad2124f300.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-05",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-05T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/0530f068-1a46-465a-aabe-9353e2df2b6f.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-05",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-06T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/ec4ddc55-d749-4306-b139-5a88af25544a.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-06",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-06T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/3ddc3c4d-f254-49a3-9fd3-47260391277e.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-06",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-06T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/6904f66d-1593-4133-bc41-9767cd9b9504.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-06",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-04T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/fd4d0b8e-9b30-4d81-9e0b-d3a0101cacbb.mp4",
+    "legenda": "Uma nave da NASA passou RASPANDO no Sol pela 30ª vez (a 692 mil km/h) ☀️\n\nA sonda Parker Solar Probe, da NASA, fez a 30ª passagem mais perto do Sol por volta das 22h de 01/12/2026 (horário de Brasília), mergulhando na coroa solar a cerca de 6,1 milhões de km da superfície e a uns 692 mil km/h (430 mil mph), a maior velocidade já alcançada por um objeto feito pelo ser humano. Lançada em agosto de 2018, ela dá uma volta no Sol a cada 88 dias e mede de perto o vento solar e a coroa. Nessa velocidade, uma volta inteira na Terra (cerca de 40 mil km) levaria uns 3 minutos e meio.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: EarthSky — \"Sun news\" (01/12/2026: 30ª passagem da Parker, ~01 UTC de 02/12, 430 mil mph); NASA — Parker Solar Probe.\n\n#sol #nasa #astronomia #neuralupdate",
+    "slug": "nw-parker-passou-raspando-no-sol-pela-30a-vez",
+    "status": "agendado",
+    "comentario": "☀️ Se desse pra mandar uma pergunta pra essa nave, qual seria? 👇"
+  },
+  {
+    "quando": "2026-12-04T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/44b7f2a0-9131-4b2d-98bb-1bedc492f986.mp4",
+    "legenda": "A sonda que MERGULHOU em Júpiter (e sumiu sem tocar em nada) 🪐\n\nEm 07/12/1995, a sonda de entrada da missão Galileo, da NASA, mergulhou na atmosfera de Júpiter a uns 170 mil km/h (47 km/s). O escudo de calor enfrentou temperaturas de até cerca de 15.500 °C, mais que o dobro da superfície do Sol. Depois abriu o paraquedas e desceu pelas nuvens mandando dados por cerca de 58 minutos, até uns 150 km abaixo do topo das nuvens, onde a pressão chegava a uns 23 atmosferas e a temperatura a uns 150 °C. Júpiter não tem superfície sólida: a sonda nunca tocou um chão. Foi a primeira sonda a entrar na atmosfera de um planeta gigante.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA — Galileo Probe (missão Galileo, entrada em Júpiter em 07/12/1995; NASA Ames).\n\n#jupiter #nasa #aula #neuralupdate",
+    "slug": "pl118-galileo-a-sonda-que-mergulhou-em-jupiter",
+    "status": "agendado",
+    "comentario": "🪐 Você sabia que Júpiter não tem chão? O que mais te surpreendeu? 👇"
+  },
+  {
+    "quando": "2026-12-04T21:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/c74c1332-8a05-4270-b951-39185551809c.mp4",
+    "legenda": "A estrela mais PERTO do céu do Brasil está mostrando 2022 (não é ao vivo) ✨\n\nAlfa Centauri é a estrela mais próxima do Sol que dá pra ver a olho nu, a cerca de 4,37 anos-luz. A luz dela leva uns 4 anos e 4 meses pra chegar aqui: o brilho que vemos no fim de 2026 saiu de lá por volta de meados de 2022, e a luz que sai da Terra agora só chega lá em 2031. Do Brasil, ela fica perto do Cruzeiro do Sul; nas madrugadas do começo de dezembro, em São Paulo, nasce perto da meia-noite e às 4h está a uns 22° de altura no sudeste, logo abaixo da Cruz. A Próxima Centauri, do mesmo sistema, é um pouco mais perto (4,24 anos-luz), mas é fraca demais pra ver sem telescópio.\n\n📤 Manda pra alguém que ia gostar de saber disso.\n\n📚 Fonte: NASA — Alpha Centauri (4,37 anos-luz); posições calculadas (astronomy-engine) para São Paulo em 05/12/2026.\n\n#estrelas #astronomia #universo #neuralupdate",
+    "slug": "viral-a-estrela-mais-perto-mostra-2022",
+    "status": "agendado",
+    "comentario": "✨ Madrugada de sábado, lá pelas 4h, olha pro sudeste logo abaixo do Cruzeiro do Sul: essa é Alfa Centauri. O que você fazia em 2022? 👇"
+  },
+  {
+    "quando": "2026-12-05T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/b2b994a9-af9c-4b52-afed-c738b5254f50.mp4",
+    "legenda": "Uma estrela soltou um laço de gás GIGANTE (chega até onde fica Saturno) 💫\n\nMira, a estrela \"maravilhosa\" da constelação da Baleia, a cerca de 330 anos-luz, soltou uma erupção recorde: um laço de gás que se estende até a distância de Saturno ao Sol, e a estrela mudou muito em menos de dez anos (estudo publicado na Astronomy & Astrophysics, noticiado em 24/11/2026). Mira é uma gigante vermelha que varia de brilho em ciclos de cerca de 11 meses e já arrasta pelo espaço uma cauda de gás de 13 anos-luz, descoberta pelo telescópio GALEX da NASA. Nas noites de dezembro, a Baleia fica alta no céu do Brasil, perto do Sete-Estrelo (posição calculada para São Paulo, 05/12, 21h).\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: Sci.News — \"Mira Unleashes Record-Breaking Eruption\" (24/11/2026, Astronomy & Astrophysics); NASA/JPL — \"Mira Tail There All Along\" (PIA09961, GALEX).\n\n#estrelas #astronomia #universo #neuralupdate",
+    "slug": "nw-mira-a-estrela-maravilhosa-soltou-um-laco-gigante",
+    "status": "agendado",
+    "comentario": "💫 Você já tinha ouvido falar da Mira, a estrela maravilhosa? 👇"
+  },
+  {
+    "quando": "2026-12-05T21:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/02403e52-2f59-4e19-9935-46c43b170d23.mp4",
+    "legenda": "O Sol nasce mais de 1 HORA antes em Recife do que em Macapá (mesmo relógio) ☀️🇧🇷\n\nHorários calculados (astronomy-engine) para sábado, 05/12/2026, no horário de Brasília: o Sol nasce às 4h53 em Recife e às 6h11 em Macapá, 1h18 depois, porque as duas cidades usam o mesmo fuso mas Recife fica bem mais a leste. No fim do dia, o Sol se põe às 19h15 em Porto Alegre e às 18h18 em Macapá. Em dezembro, perto do solstício, o dia em Porto Alegre dura 13h59, quase duas horas a mais que os 12h07 de Macapá, que fica na linha do Equador. Outras capitais em 05/12: João Pessoa 4h54, Salvador 4h59, Rio 4h59, São Paulo 5h11, Brasília 5h31, Belém 5h58.\n\n📤 Manda pra alguém que ia gostar de saber disso.\n\n📚 Fonte: nascer e pôr do Sol calculados com astronomy-engine para 05/12/2026 (horário de Brasília, UTC−3).\n\n#sol #brasil #curiosidades #neuralupdate",
+    "slug": "viral-o-sol-nasce-mais-de-1-hora-antes-em-recife",
+    "status": "agendado",
+    "comentario": "☀️ Que horas o Sol nasceu na sua cidade? Fala o nome dela aqui 👇"
+  },
+  {
+    "quando": "2026-12-06T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/0efd4aa5-ebc8-40ac-ab85-d29b16a9417c.mp4",
+    "legenda": "Uma das MELHORES chuvas de meteoros do ano já começou (e o pico é sem Lua) ☄️\n\nAs Geminídeas, uma das chuvas de meteoros mais fortes do ano, já estão ativas. Segundo a NASA, o pico é na noite de 13 para 14/12/2026, e a Lua crescente se põe cedo, deixando o céu escuro. Os meteoros parecem sair da constelação de Gêmeos, perto da estrela Pólux, e vêm dos detritos do asteroide 3200 Faetonte. Em São Paulo, a partir das 23h30 de 13/12, Gêmeos está baixo no nordeste, abaixo e à direita das Três Marias (posição calculada); de madrugada ele sobe e a chuva melhora. Do hemisfério sul aparecem menos meteoros que no norte, mas vale olhar longe da luz da cidade.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: NASA — \"What's Up: December 2026 Skywatching Tips\" (01/12/2026); NASA/JPL (asteroide 3200 Faetonte, radar de Arecibo, PIA22185).\n\n#chuvademeteoros #astronomia #ceu #neuralupdate",
+    "slug": "nw-geminideas-a-chuva-de-meteoros-mais-forte-do-ano-comecou",
+    "status": "agendado",
+    "comentario": "☄️ Domingo que vem (13/12), a partir das 23h30, olha pro nordeste. Vai ficar acordado? SIM ou NÃO 👇"
+  },
+  {
+    "quando": "2026-12-06T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/4438735a-d326-4011-a16a-d6735da2c513.mp4",
+    "legenda": "A ÚLTIMA vez que alguém pisou na Lua (faz 54 anos nesta madrugada) 🌕\n\nA Apollo 17 decolou em 07/12/1972 às 0h33 da Flórida (2h33 de Brasília), a primeira decolagem noturna de um voo tripulado americano. No caminho, a tripulação fotografou a Terra inteira iluminada, a imagem conhecida como \"Bola de Gude Azul\". Eugene Cernan e Harrison Schmitt ficaram cerca de três dias no vale Taurus-Littrow, rodaram com o jipe lunar e trouxeram 110,5 kg de amostras. Schmitt, geólogo, foi o único cientista de profissão a pisar na Lua. A última caminhada terminou em 14/12/1972, e desde então nenhum ser humano voltou à superfície lunar.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA — Apollo 17 (missão, datas, amostras, tripulação).\n\n#lua #nasa #aula #neuralupdate",
+    "slug": "pl120-apollo-17-a-ultima-vez-que-alguem-pisou-na-lua",
+    "status": "agendado",
+    "comentario": "🌕 Mais de meio século sem ninguém pisar na Lua. Você iria, se tivesse a chance? 👇"
+  },
+  {
+    "quando": "2026-12-06T21:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/1a1bbe97-6e61-4dcc-83b7-9c6e7cf4d10a.mp4",
+    "legenda": "Num céu escuro dá pra ver 2.500 ESTRELAS de uma vez (na cidade, umas 15) ✨\n\nNum céu bem escuro e sem Lua, uma pessoa consegue ver por volta de 2.500 estrelas ao mesmo tempo. No centro de uma cidade grande, a luz artificial apaga quase tudo e sobram umas 15; no subúrbio, umas 250 (estimativas de EarthSky e Space.com). As estrelas mais brilhantes continuam visíveis: em 06/12/2026, às 22h, em São Paulo, as Três Marias e Sirius estão no leste (posição calculada). Para ver o resto do céu, só indo para um lugar escuro.\n\n📤 Manda pra alguém que ia gostar de saber disso.\n\n📚 Fonte: EarthSky — \"How many stars could you see on a clear, moonless night?\"; Space.com — \"Stargazing in the city\"; posições calculadas (astronomy-engine) para São Paulo.\n\n#estrelas #ceu #astronomia #neuralupdate",
+    "slug": "viral-quantas-estrelas-da-pra-ver-da-sua-janela",
+    "status": "agendado",
+    "comentario": "✨ Da sua janela, hoje: MAIS ou MENOS de dez estrelas? Responde com uma palavra 👇"
   }
 ]
