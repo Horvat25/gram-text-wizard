@@ -114,8 +114,8 @@ async function main() {
     const t = await get(`/${FB_PAGE_ID}`, { fields: 'access_token' }, IG_TOKEN);
     if (t.access_token) FB_TOKEN = t.access_token; else erros.push('token da Pagina: ' + (t.error?.message || 'nao veio').slice(0, 100));
   } catch (e) { erros.push('token da Pagina: ' + (e.message || e)); }
-  let fb_itens = 0;
-  for (const rota of ['posts', 'videos']) {
+  let fb_itens = 0, fb_brutos = 0;
+  for (const rota of ['posts', 'videos', 'video_reels']) {
     const campos = rota === 'posts' ? 'id,created_time,message,permalink_url' : 'id,created_time,description,permalink_url';
     const lista = await paginas(await get(`/${FB_PAGE_ID}/${rota}`, { fields: campos, limit: '50' }, FB_TOKEN), 4, FB_TOKEN);
     if (lista.erro) { erros.push(`fb ${rota}: ${lista.erro}`); continue; }
@@ -126,15 +126,16 @@ async function main() {
       for (const c of cs.itens) {
         const nome = (c.from?.name || '').toLowerCase();
         const idDe = c.from?.id || null;
-        if (!c.from || String(idDe) === String(FB_PAGE_ID) || nome === 'neural update') continue;
+        fb_brutos++; // 02/12: sem pages_read_user_content o 'from' vem vazio; agora conta e guarda mesmo sem nome
+        if (String(idDe) === String(FB_PAGE_ID) || nome === 'neural update') continue;
         const respondido = (c.comments?.data || []).some(r => String(r.from?.id) === String(FB_PAGE_ID));
-        comentarios.push({ rede: 'fb', id: c.id, midia: it.id, tipo: rota, video: null, link: it.permalink_url || null, em: c.created_time, quem: c.from.name, texto: c.message || '', curtidas: c.like_count || 0, respondido });
+        comentarios.push({ rede: 'fb', id: c.id, midia: it.id, tipo: rota, video: null, link: it.permalink_url || null, em: c.created_time, quem: c.from?.name || '(sem nome)', texto: c.message || '', curtidas: c.like_count || 0, respondido });
       }
     }
   }
 
   const resumo = {
-    gerado_em: new Date().toISOString(), ig_midias_lidas: ig_midias, fb_itens_lidos: fb_itens,
+    gerado_em: new Date().toISOString(), ig_midias_lidas: ig_midias, fb_itens_lidos: fb_itens, fb_comentarios_brutos: fb_brutos,
     comentarios_total: comentarios.length, sem_resposta: comentarios.filter(c => !c.respondido).length,
     por_rede: { ig: comentarios.filter(c => c.rede === 'ig').length, fb: comentarios.filter(c => c.rede === 'fb').length },
     erros: [...new Set(erros)].slice(0, 6),
