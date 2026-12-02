@@ -1,29 +1,25 @@
 {
- "gerado_em": "2026-11-30T21:55:18.200Z",
+ "gerado_em": "2026-12-02T06:28:52.813Z",
  "conta": {
   "username": "neuralupdate",
-  "seguidores": 1320,
-  "publicacoes": 1217
+  "seguidores": 1318,
+  "publicacoes": 1220
  },
- "total_listado": 1169,
- "com_tempo_assistido": 579,
+ "total_listado": 1172,
+ "com_tempo_assistido": 582,
  "sem_insights": 0,
  "conta_insights": {
   "series": {
    "seguidores_por_dia": [
     {
-     "de": "2026-11-01",
-     "ate": "2026-11-29",
+     "de": "2026-11-03",
+     "ate": "2026-12-01",
      "data": [
       {
        "id": "17841478894893058/insights/follower_count/day",
        "name": "follower_count",
        "period": "day",
        "values": [
-        {
-         "value": 12,
-         "end_time": "2026-11-02T08:00:00+0000"
-        },
         {
          "value": 2,
          "end_time": "2026-11-03T08:00:00+0000"
@@ -131,6 +127,10 @@
         {
          "value": 1,
          "end_time": "2026-11-29T08:00:00+0000"
+        },
+        {
+         "value": 1,
+         "end_time": "2026-11-30T08:00:00+0000"
         }
        ],
        "title": "Número de seguidores",
@@ -322,7 +322,7 @@
     },
     {
      "de": "2026-11-09",
-     "ate": "2026-11-30",
+     "ate": "2026-12-02",
      "data": [
       {
        "id": "17841478894893058/insights/follows_and_unfollows/day",
@@ -341,13 +341,13 @@
             "dimension_values": [
              "FOLLOWER"
             ],
-            "value": 48
+            "value": 49
            },
            {
             "dimension_values": [
              "NON_FOLLOWER"
             ],
-            "value": 15
+            "value": 17
            }
           ]
          }
@@ -590,7 +590,7 @@
     },
     {
      "de": "2026-11-09",
-     "ate": "2026-11-30",
+     "ate": "2026-12-02",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -599,7 +599,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 9048
+        "value": 9438
        }
       },
       {
@@ -609,7 +609,7 @@
        "title": "Visualizações",
        "description": "O número de vezes que seu conteúdo foi reproduzido ou exibido. O conteúdo inclui reels, posts e stories.",
        "total_value": {
-        "value": 17631
+        "value": 18354
        }
       },
       {
@@ -619,7 +619,7 @@
        "title": "Contas com engajamento",
        "description": "O número de contas que interagiram com seu conteúdo, inclusive em anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. As interações podem ser ações como curtir, salvar, comentar, compartilhar ou responder. Essas métricas são estimadas e estão em desenvolvimento.",
        "total_value": {
-        "value": 353
+        "value": 360
        }
       },
       {
@@ -629,7 +629,7 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 731
+        "value": 743
        }
       }
      ]
@@ -693,15 +693,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 24395
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 404
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 24395
            }
           ]
          }
@@ -767,15 +767,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
-            ],
-            "value": 654
-           },
-           {
-            "dimension_values": [
              "NON_FOLLOWER"
             ],
             "value": 20920
+           },
+           {
+            "dimension_values": [
+             "FOLLOWER"
+            ],
+            "value": 654
            }
           ]
          }
@@ -804,15 +804,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
-            ],
-            "value": 404
-           },
-           {
-            "dimension_values": [
              "NON_FOLLOWER"
             ],
             "value": 18410
+           },
+           {
+            "dimension_values": [
+             "FOLLOWER"
+            ],
+            "value": 404
            }
           ]
          }
@@ -823,7 +823,7 @@
     },
     {
      "de": "2026-11-09",
-     "ate": "2026-11-30",
+     "ate": "2026-12-02",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -832,7 +832,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 9048,
+        "value": 9438,
         "breakdowns": [
          {
           "dimension_keys": [
@@ -843,13 +843,13 @@
             "dimension_values": [
              "NON_FOLLOWER"
             ],
-            "value": 8757
+            "value": 9126
            },
            {
             "dimension_values": [
              "FOLLOWER"
             ],
-            "value": 273
+            "value": 280
            }
           ]
          }
@@ -906,7 +906,7 @@
             "dimension_values": [
              "45-54"
             ],
-            "value": 299
+            "value": 297
            },
            {
             "dimension_values": [
@@ -953,13 +953,13 @@
             "dimension_values": [
              "M"
             ],
-            "value": 1043
+            "value": 1042
            },
            {
             "dimension_values": [
              "U"
             ],
-            "value": 163
+            "value": 162
            }
           ]
          }
@@ -1042,7 +1042,7 @@
             "dimension_values": [
              "BR"
             ],
-            "value": 1278
+            "value": 1276
            },
            {
             "dimension_values": [
@@ -1105,6 +1105,12 @@
           "results": [
            {
             "dimension_values": [
+             "São Caetano do Sul, São Paulo (state)"
+            ],
+            "value": 5
+           },
+           {
+            "dimension_values": [
              "Ribeirão Prêto, São Paulo (state)"
             ],
             "value": 8
@@ -1147,12 +1153,6 @@
            },
            {
             "dimension_values": [
-             "Osasco, São Paulo (state)"
-            ],
-            "value": 5
-           },
-           {
-            "dimension_values": [
              "Maceió, Alagoas"
             ],
             "value": 10
@@ -1192,6 +1192,12 @@
              "Gama, Federal District"
             ],
             "value": 6
+           },
+           {
+            "dimension_values": [
+             "São Sebastião, Federal District"
+            ],
+            "value": 5
            },
            {
             "dimension_values": [
@@ -1273,12 +1279,6 @@
            },
            {
             "dimension_values": [
-             "Carapicuíba, São Paulo (state)"
-            ],
-            "value": 5
-           },
-           {
-            "dimension_values": [
              "Goiânia, Goiás"
             ],
             "value": 10
@@ -1317,7 +1317,7 @@
             "dimension_values": [
              "Florianópolis, Santa Catarina"
             ],
-            "value": 8
+            "value": 7
            },
            {
             "dimension_values": [
@@ -1371,7 +1371,7 @@
             "dimension_values": [
              "Campinas, São Paulo (state)"
             ],
-            "value": 8
+            "value": 7
            }
           ]
          }
@@ -1408,37 +1408,37 @@
             "dimension_values": [
              "18-24"
             ],
-            "value": 39
+            "value": 44
            },
            {
             "dimension_values": [
              "25-34"
             ],
-            "value": 179
+            "value": 165
            },
            {
             "dimension_values": [
              "35-44"
             ],
-            "value": 175
+            "value": 173
            },
            {
             "dimension_values": [
              "45-54"
             ],
-            "value": 112
+            "value": 120
            },
            {
             "dimension_values": [
              "55-64"
             ],
-            "value": 43
+            "value": 47
            },
            {
             "dimension_values": [
              "65+"
             ],
-            "value": 33
+            "value": 34
            }
           ]
          }
@@ -1467,19 +1467,19 @@
             "dimension_values": [
              "F"
             ],
-            "value": 44
+            "value": 57
            },
            {
             "dimension_values": [
              "M"
             ],
-            "value": 459
+            "value": 453
            },
            {
             "dimension_values": [
              "U"
             ],
-            "value": 79
+            "value": 74
            }
           ]
          }
@@ -1506,12 +1506,6 @@
           "results": [
            {
             "dimension_values": [
-             "NO"
-            ],
-            "value": 0
-           },
-           {
-            "dimension_values": [
              "BE"
             ],
             "value": 0
@@ -1520,7 +1514,7 @@
             "dimension_values": [
              "PT"
             ],
-            "value": 6
+            "value": 5
            },
            {
             "dimension_values": [
@@ -1548,25 +1542,19 @@
            },
            {
             "dimension_values": [
-             "DO"
-            ],
-            "value": 0
-           },
-           {
-            "dimension_values": [
              "IT"
             ],
             "value": 0
            },
            {
             "dimension_values": [
-             "FR"
+             "DO"
             ],
-            "value": 1
+            "value": 0
            },
            {
             "dimension_values": [
-             "MZ"
+             "FR"
             ],
             "value": 0
            },
@@ -1580,13 +1568,13 @@
             "dimension_values": [
              "ES"
             ],
-            "value": 2
+            "value": 1
            },
            {
             "dimension_values": [
              "BR"
             ],
-            "value": 569
+            "value": 573
            },
            {
             "dimension_values": [
@@ -1614,12 +1602,6 @@
            },
            {
             "dimension_values": [
-             "NL"
-            ],
-            "value": 0
-           },
-           {
-            "dimension_values": [
              "TR"
             ],
             "value": 1
@@ -1629,6 +1611,12 @@
              "US"
             ],
             "value": 2
+           },
+           {
+            "dimension_values": [
+             "GF"
+            ],
+            "value": 1
            }
           ]
          }
@@ -1663,41 +1651,65 @@
             "dimension_values": [
              "São Paulo, São Paulo (state)"
             ],
-            "value": 44
+            "value": 49
            },
            {
             "dimension_values": [
-             "São Luís, Maranhão"
-            ],
-            "value": 5
-           },
-           {
-            "dimension_values": [
-             "Olinda, Pernambuco"
-            ],
-            "value": 2
-           },
-           {
-            "dimension_values": [
-             "Rio de Janeiro, Rio de Janeiro (state)"
-            ],
-            "value": 13
-           },
-           {
-            "dimension_values": [
-             "Cachoeiro de Itapemirim, Espírito Santo"
-            ],
-            "value": 2
-           },
-           {
-            "dimension_values": [
-             "Camboriú, Santa Catarina"
+             "Atibaia, São Paulo (state)"
             ],
             "value": 3
            },
            {
             "dimension_values": [
+             "Boa Vista, Roraima"
+            ],
+            "value": 4
+           },
+           {
+            "dimension_values": [
+             "São Luís, Maranhão"
+            ],
+            "value": 7
+           },
+           {
+            "dimension_values": [
+             "Rio de Janeiro, Rio de Janeiro (state)"
+            ],
+            "value": 10
+           },
+           {
+            "dimension_values": [
+             "Mogi das Cruzes, São Paulo (state)"
+            ],
+            "value": 2
+           },
+           {
+            "dimension_values": [
+             "Contagem, Minas Gerais"
+            ],
+            "value": 2
+           },
+           {
+            "dimension_values": [
+             "Juazeiro do Norte, Ceará"
+            ],
+            "value": 4
+           },
+           {
+            "dimension_values": [
              "Osasco, São Paulo (state)"
+            ],
+            "value": 4
+           },
+           {
+            "dimension_values": [
+             "Maceió, Alagoas"
+            ],
+            "value": 5
+           },
+           {
+            "dimension_values": [
+             "Maracanaú, Ceará"
             ],
             "value": 3
            },
@@ -1705,7 +1717,19 @@
             "dimension_values": [
              "Uberlândia, Minas Gerais"
             ],
-            "value": 6
+            "value": 4
+           },
+           {
+            "dimension_values": [
+             "Araucária, Paraná"
+            ],
+            "value": 2
+           },
+           {
+            "dimension_values": [
+             "Porto Alegre, Rio Grande do Sul"
+            ],
+            "value": 3
            },
            {
             "dimension_values": [
@@ -1715,13 +1739,13 @@
            },
            {
             "dimension_values": [
-             "Porto Alegre, Rio Grande do Sul"
+             "Londrina, Paraná"
             ],
-            "value": 4
+            "value": 3
            },
            {
             "dimension_values": [
-             "Duque de Caxias, Rio de Janeiro (state)"
+             "João Pessoa, Paraíba"
             ],
             "value": 3
            },
@@ -1733,67 +1757,55 @@
            },
            {
             "dimension_values": [
-             "João Pessoa, Paraíba"
-            ],
-            "value": 5
-           },
-           {
-            "dimension_values": [
-             "Teresina, Piauí"
-            ],
-            "value": 6
-           },
-           {
-            "dimension_values": [
-             "Castanhal, Pará"
-            ],
-            "value": 4
-           },
-           {
-            "dimension_values": [
-             "Recife, Pernambuco"
-            ],
-            "value": 11
-           },
-           {
-            "dimension_values": [
-             "Brasília, Federal District"
-            ],
-            "value": 4
-           },
-           {
-            "dimension_values": [
-             "Caruaru, Pernambuco"
-            ],
-            "value": 4
-           },
-           {
-            "dimension_values": [
-             "Pacatuba, Ceará"
+             "Porto, Porto District"
             ],
             "value": 3
            },
            {
             "dimension_values": [
-             "Sete Lagoas, Minas Gerais"
+             "Teresina, Piauí"
             ],
-            "value": 2
+            "value": 7
            },
            {
             "dimension_values": [
-             "Novo Hamburgo, Rio Grande do Sul"
+             "Recife, Pernambuco"
             ],
-            "value": 2
+            "value": 7
            },
            {
             "dimension_values": [
-             "São Bernardo do Campo, São Paulo (state)"
+             "Brasília, Federal District"
             ],
-            "value": 2
+            "value": 3
+           },
+           {
+            "dimension_values": [
+             "Caruaru, Pernambuco"
+            ],
+            "value": 3
+           },
+           {
+            "dimension_values": [
+             "Guarulhos, São Paulo (state)"
+            ],
+            "value": 3
            },
            {
             "dimension_values": [
              "Niterói, Rio de Janeiro (state)"
+            ],
+            "value": 3
+           },
+           {
+            "dimension_values": [
+             "Paulista, Pernambuco"
+            ],
+            "value": 3
+           },
+           {
+            "dimension_values": [
+             "Piracicaba, São Paulo (state)"
             ],
             "value": 4
            },
@@ -1801,47 +1813,47 @@
             "dimension_values": [
              "Natal, Rio Grande do Norte"
             ],
-            "value": 5
-           },
-           {
-            "dimension_values": [
-             "Piracicaba, São Paulo (state)"
-            ],
-            "value": 6
+            "value": 4
            },
            {
             "dimension_values": [
              "Belford Roxo, Rio de Janeiro (state)"
             ],
-            "value": 3
-           },
-           {
-            "dimension_values": [
-             "Betim, Minas Gerais"
-            ],
-            "value": 3
+            "value": 4
            },
            {
             "dimension_values": [
              "Salvador, Bahia"
             ],
-            "value": 8
+            "value": 7
            },
            {
             "dimension_values": [
-             "São José, Santa Catarina"
+             "Petrolina, Pernambuco"
             ],
-            "value": 3
+            "value": 2
            },
            {
             "dimension_values": [
-             "Fortaleza, Ceará"
+             "Balsas, Maranhão"
             ],
-            "value": 14
+            "value": 2
+           },
+           {
+            "dimension_values": [
+             "Jaboatão dos Guararapes, Pernambuco"
+            ],
+            "value": 5
            },
            {
             "dimension_values": [
              "Goiânia, Goiás"
+            ],
+            "value": 12
+           },
+           {
+            "dimension_values": [
+             "Fortaleza, Ceará"
             ],
             "value": 15
            },
@@ -1849,25 +1861,7 @@
             "dimension_values": [
              "Manaus, Amazonas"
             ],
-            "value": 17
-           },
-           {
-            "dimension_values": [
-             "Arapongas, Paraná"
-            ],
-            "value": 2
-           },
-           {
-            "dimension_values": [
-             "Aracaju, Sergipe"
-            ],
-            "value": 3
-           },
-           {
-            "dimension_values": [
-             "Igarassu, Pernambuco"
-            ],
-            "value": 3
+            "value": 13
            },
            {
             "dimension_values": [
@@ -1877,49 +1871,43 @@
            },
            {
             "dimension_values": [
-             "Canoas, Rio Grande do Sul"
-            ],
-            "value": 2
-           },
-           {
-            "dimension_values": [
-             "Belo Horizonte, Minas Gerais"
-            ],
-            "value": 15
-           },
-           {
-            "dimension_values": [
-             "Taguatinga, Federal District"
-            ],
-            "value": 3
-           },
-           {
-            "dimension_values": [
-             "Curitiba, Paraná"
+             "Joinville, Santa Catarina"
             ],
             "value": 4
            },
            {
             "dimension_values": [
-             "Belém, Pará"
+             "Balneário Camboriú, Santa Catarina"
             ],
-            "value": 8
+            "value": 3
            },
            {
             "dimension_values": [
-             "Campinas, São Paulo (state)"
+             "Belo Horizonte, Minas Gerais"
+            ],
+            "value": 14
+           },
+           {
+            "dimension_values": [
+             "Curitiba, Paraná"
+            ],
+            "value": 3
+           },
+           {
+            "dimension_values": [
+             "Santo André, São Paulo (state)"
+            ],
+            "value": 3
+           },
+           {
+            "dimension_values": [
+             "Belém, Pará"
             ],
             "value": 3
            },
            {
             "dimension_values": [
              "Sumaré, São Paulo (state)"
-            ],
-            "value": 2
-           },
-           {
-            "dimension_values": [
-             "Dourados, Mato Grosso do Sul"
             ],
             "value": 2
            }
@@ -1952,43 +1940,43 @@
             "dimension_values": [
              "13-17"
             ],
-            "value": 6
+            "value": 5
            },
            {
             "dimension_values": [
              "18-24"
             ],
-            "value": 1416
+            "value": 1223
            },
            {
             "dimension_values": [
              "25-34"
             ],
-            "value": 5805
+            "value": 5199
            },
            {
             "dimension_values": [
              "35-44"
             ],
-            "value": 6037
+            "value": 5553
            },
            {
             "dimension_values": [
              "45-54"
             ],
-            "value": 3702
+            "value": 3510
            },
            {
             "dimension_values": [
              "55-64"
             ],
-            "value": 1572
+            "value": 1526
            },
            {
             "dimension_values": [
              "65+"
             ],
-            "value": 778
+            "value": 741
            }
           ]
          }
@@ -2017,19 +2005,19 @@
             "dimension_values": [
              "F"
             ],
-            "value": 1580
+            "value": 1522
            },
            {
             "dimension_values": [
              "M"
             ],
-            "value": 14818
+            "value": 13528
            },
            {
             "dimension_values": [
              "U"
             ],
-            "value": 2918
+            "value": 2707
            }
           ]
          }
@@ -2058,55 +2046,49 @@
             "dimension_values": [
              "DE"
             ],
-            "value": 23
+            "value": 31
            },
            {
             "dimension_values": [
              "RU"
             ],
-            "value": 8
+            "value": 7
            },
            {
             "dimension_values": [
              "BE"
             ],
-            "value": 9
+            "value": 8
            },
            {
             "dimension_values": [
              "PT"
             ],
-            "value": 305
+            "value": 275
            },
            {
             "dimension_values": [
              "JP"
             ],
-            "value": 29
+            "value": 22
            },
            {
             "dimension_values": [
              "LU"
             ],
-            "value": 4
+            "value": 3
            },
            {
             "dimension_values": [
              "PY"
             ],
-            "value": 21
+            "value": 14
            },
            {
             "dimension_values": [
              "FR"
             ],
-            "value": 34
-           },
-           {
-            "dimension_values": [
-             "BO"
-            ],
-            "value": 2
+            "value": 30
            },
            {
             "dimension_values": [
@@ -2118,17 +2100,11 @@
             "dimension_values": [
              "BR"
             ],
-            "value": 18317
+            "value": 16739
            },
            {
             "dimension_values": [
              "SE"
-            ],
-            "value": 2
-           },
-           {
-            "dimension_values": [
-             "DZ"
             ],
             "value": 2
            },
@@ -2142,31 +2118,37 @@
             "dimension_values": [
              "GB"
             ],
-            "value": 24
+            "value": 25
            },
            {
             "dimension_values": [
              "IE"
             ],
-            "value": 27
-           },
-           {
-            "dimension_values": [
-             "EC"
-            ],
-            "value": 3
+            "value": 24
            },
            {
             "dimension_values": [
              "CA"
             ],
-            "value": 22
+            "value": 18
            },
            {
             "dimension_values": [
              "US"
             ],
-            "value": 104
+            "value": 95
+           },
+           {
+            "dimension_values": [
+             "GF"
+            ],
+            "value": 2
+           },
+           {
+            "dimension_values": [
+             "IL"
+            ],
+            "value": 2
            },
            {
             "dimension_values": [
@@ -2178,25 +2160,31 @@
             "dimension_values": [
              "UY"
             ],
-            "value": 9
+            "value": 11
+           },
+           {
+            "dimension_values": [
+             "UZ"
+            ],
+            "value": 2
            },
            {
             "dimension_values": [
              "CH"
             ],
-            "value": 19
+            "value": 13
            },
            {
             "dimension_values": [
              "IN"
             ],
-            "value": 38
+            "value": 40
            },
            {
             "dimension_values": [
              "KR"
             ],
-            "value": 4
+            "value": 5
            },
            {
             "dimension_values": [
@@ -2208,25 +2196,25 @@
             "dimension_values": [
              "IR"
             ],
-            "value": 4
+            "value": 3
            },
            {
             "dimension_values": [
              "CL"
             ],
-            "value": 6
+            "value": 8
            },
            {
             "dimension_values": [
              "GR"
             ],
-            "value": 4
+            "value": 3
            },
            {
             "dimension_values": [
              "CN"
             ],
-            "value": 9
+            "value": 10
            },
            {
             "dimension_values": [
@@ -2238,31 +2226,31 @@
             "dimension_values": [
              "IT"
             ],
-            "value": 40
+            "value": 33
            },
            {
             "dimension_values": [
              "CO"
             ],
-            "value": 6
+            "value": 5
            },
            {
             "dimension_values": [
              "MZ"
             ],
-            "value": 9
+            "value": 10
            },
            {
             "dimension_values": [
              "AO"
             ],
-            "value": 12
+            "value": 10
            },
            {
             "dimension_values": [
              "ES"
             ],
-            "value": 31
+            "value": 37
            },
            {
             "dimension_values": [
@@ -2274,13 +2262,13 @@
             "dimension_values": [
              "AR"
             ],
-            "value": 31
+            "value": 24
            },
            {
             "dimension_values": [
              "AT"
             ],
-            "value": 2
+            "value": 3
            },
            {
             "dimension_values": [
@@ -2290,39 +2278,39 @@
            },
            {
             "dimension_values": [
+             "AU"
+            ],
+            "value": 3
+           },
+           {
+            "dimension_values": [
              "PE"
             ],
-            "value": 5
+            "value": 3
            },
            {
             "dimension_values": [
              "CZ"
             ],
-            "value": 3
-           },
-           {
-            "dimension_values": [
-             "PH"
-            ],
-            "value": 3
+            "value": 2
            },
            {
             "dimension_values": [
              "PL"
             ],
-            "value": 4
+            "value": 3
            },
            {
             "dimension_values": [
              "NL"
             ],
-            "value": 8
+            "value": 6
            },
            {
             "dimension_values": [
              "TR"
             ],
-            "value": 29
+            "value": 33
            }
           ]
          }
@@ -2351,271 +2339,271 @@
             "dimension_values": [
              "Ribeirão Prêto, São Paulo (state)"
             ],
-            "value": 80
+            "value": 71
            },
            {
             "dimension_values": [
              "São Paulo, São Paulo (state)"
             ],
-            "value": 1304
+            "value": 1160
            },
            {
             "dimension_values": [
              "Boa Vista, Roraima"
             ],
-            "value": 61
-           },
-           {
-            "dimension_values": [
-             "Anápolis, Goiás"
-            ],
-            "value": 65
+            "value": 62
            },
            {
             "dimension_values": [
              "São Luís, Maranhão"
             ],
-            "value": 132
+            "value": 119
            },
            {
             "dimension_values": [
              "Rio de Janeiro, Rio de Janeiro (state)"
             ],
-            "value": 508
-           },
-           {
-            "dimension_values": [
-             "Mogi das Cruzes, São Paulo (state)"
-            ],
-            "value": 55
+            "value": 465
            },
            {
             "dimension_values": [
              "São José dos Campos, São Paulo (state)"
             ],
-            "value": 93
+            "value": 81
            },
            {
             "dimension_values": [
              "Contagem, Minas Gerais"
             ],
-            "value": 69
+            "value": 65
            },
            {
             "dimension_values": [
              "Osasco, São Paulo (state)"
             ],
-            "value": 77
+            "value": 81
            },
            {
             "dimension_values": [
              "Maceió, Alagoas"
             ],
-            "value": 85
+            "value": 93
            },
            {
             "dimension_values": [
              "Uberlândia, Minas Gerais"
             ],
-            "value": 97
+            "value": 82
            },
            {
             "dimension_values": [
              "Vila Velha, Espírito Santo"
             ],
-            "value": 62
+            "value": 57
            },
            {
             "dimension_values": [
              "Porto Alegre, Rio Grande do Sul"
             ],
-            "value": 154
+            "value": 148
            },
            {
             "dimension_values": [
              "Campo Grande, Mato Grosso do Sul"
             ],
-            "value": 132
+            "value": 105
            },
            {
             "dimension_values": [
              "Londrina, Paraná"
             ],
-            "value": 64
+            "value": 61
            },
            {
             "dimension_values": [
              "João Pessoa, Paraíba"
             ],
-            "value": 125
+            "value": 126
            },
            {
             "dimension_values": [
              "Teresina, Piauí"
             ],
-            "value": 117
+            "value": 128
+           },
+           {
+            "dimension_values": [
+             "Aparecida de Goiânia, Goiás"
+            ],
+            "value": 49
+           },
+           {
+            "dimension_values": [
+             "Feira de Santana, Bahia"
+            ],
+            "value": 51
            },
            {
             "dimension_values": [
              "Recife, Pernambuco"
             ],
-            "value": 163
-           },
-           {
-            "dimension_values": [
-             "Brasília, Federal District"
-            ],
-            "value": 67
+            "value": 158
            },
            {
             "dimension_values": [
              "Guarulhos, São Paulo (state)"
             ],
-            "value": 125
+            "value": 112
            },
            {
             "dimension_values": [
              "Sorocaba, São Paulo (state)"
             ],
-            "value": 77
-           },
-           {
-            "dimension_values": [
-             "Piracicaba, São Paulo (state)"
-            ],
-            "value": 64
+            "value": 76
            },
            {
             "dimension_values": [
              "São Bernardo do Campo, São Paulo (state)"
             ],
-            "value": 95
+            "value": 78
            },
            {
             "dimension_values": [
              "Natal, Rio Grande do Norte"
             ],
-            "value": 114
+            "value": 99
            },
            {
             "dimension_values": [
              "Pôrto Velho, Rondônia"
             ],
-            "value": 59
+            "value": 53
            },
            {
             "dimension_values": [
              "Salvador, Bahia"
             ],
-            "value": 218
-           },
-           {
-            "dimension_values": [
-             "Sinop, Mato Grosso"
-            ],
-            "value": 53
-           },
-           {
-            "dimension_values": [
-             "São José, Santa Catarina"
-            ],
-            "value": 55
+            "value": 197
            },
            {
             "dimension_values": [
              "Petrolina, Pernambuco"
             ],
-            "value": 61
+            "value": 59
+           },
+           {
+            "dimension_values": [
+             "Montes Claros, Minas Gerais"
+            ],
+            "value": 52
            },
            {
             "dimension_values": [
              "Jaboatão dos Guararapes, Pernambuco"
             ],
-            "value": 54
+            "value": 65
            },
            {
             "dimension_values": [
              "Goiânia, Goiás"
             ],
-            "value": 241
+            "value": 220
            },
            {
             "dimension_values": [
              "Fortaleza, Ceará"
             ],
-            "value": 343
+            "value": 330
            },
            {
             "dimension_values": [
              "Manaus, Amazonas"
             ],
-            "value": 265
+            "value": 240
            },
            {
             "dimension_values": [
              "Aracaju, Sergipe"
             ],
-            "value": 66
+            "value": 50
+           },
+           {
+            "dimension_values": [
+             "Maringá, Paraná"
+            ],
+            "value": 55
+           },
+           {
+            "dimension_values": [
+             "Campina Grande, Paraíba"
+            ],
+            "value": 48
            },
            {
             "dimension_values": [
              "Florianópolis, Santa Catarina"
             ],
-            "value": 94
+            "value": 82
            },
            {
             "dimension_values": [
              "Joinville, Santa Catarina"
             ],
-            "value": 80
+            "value": 76
            },
            {
             "dimension_values": [
              "Cuiabá, Mato Grosso"
             ],
-            "value": 76
+            "value": 64
+           },
+           {
+            "dimension_values": [
+             "Juiz de Fora, Minas Gerais"
+            ],
+            "value": 52
            },
            {
             "dimension_values": [
              "Belo Horizonte, Minas Gerais"
             ],
-            "value": 321
+            "value": 264
            },
            {
             "dimension_values": [
              "São José do Rio Prêto, São Paulo (state)"
             ],
-            "value": 59
+            "value": 50
            },
            {
             "dimension_values": [
              "Santo André, São Paulo (state)"
             ],
-            "value": 68
+            "value": 74
            },
            {
             "dimension_values": [
              "Taguatinga, Federal District"
             ],
-            "value": 116
+            "value": 114
            },
            {
             "dimension_values": [
              "Curitiba, Paraná"
             ],
-            "value": 254
+            "value": 204
            },
            {
             "dimension_values": [
              "Belém, Pará"
             ],
-            "value": 106
+            "value": 107
            },
            {
             "dimension_values": [
              "Campinas, São Paulo (state)"
             ],
-            "value": 133
+            "value": 116
            }
           ]
          }
@@ -2629,13 +2617,37 @@
   "erros": [
    {
     "pedido": "seguidores_por_dia",
-    "janela": "2026-11-30",
+    "janela": "2026-12-02",
     "erro": "(#100) The parameter since cannot be a timestamp greater than the value provided in the parameter until."
    }
   ]
  },
  "comentarios": {
   "porMidia": {
+   "17883990462544928": [
+    {
+     "texto": "☀️ Que horas o Sol se põe aí na sua cidade? Conta 👇",
+     "curtidas": 0,
+     "quando": "2026-12-01T21:11:17+0000",
+     "respostas": []
+    }
+   ],
+   "18131184722472858": [
+    {
+     "texto": "☄️ Você já tinha ouvido falar de aerogel? O que mais te surpreendeu? 👇",
+     "curtidas": 1,
+     "quando": "2026-12-01T17:11:18+0000",
+     "respostas": []
+    }
+   ],
+   "18104036678208552": [
+    {
+     "texto": "🕳️ Como um buraco negro ficou tão grande tão cedo? Deixa seu palpite 👇",
+     "curtidas": 0,
+     "quando": "2026-12-01T11:11:26+0000",
+     "respostas": []
+    }
+   ],
    "18651387016049607": [
     {
      "texto": "🌎 Você acreditava que dava pra ver a Muralha do espaço? Conta de qual cidade você é 👇",
@@ -6387,6 +6399,72 @@
  "nota": "ig_reels_avg_watch_time vem em milissegundos. Dividir pela duração do Reel dá a retenção média.",
  "itens": [
   {
+   "id": "17883990462544928",
+   "quando": "2026-12-01T21:11:12+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dga6gVXTOcs/",
+   "titulo": "O dia mais LONGO do ano vem aí, e no Sul ele tem quase 2 HORAS a mais que em Manaus ☀️",
+   "legenda": "O dia mais LONGO do ano vem aí, e no Sul ele tem quase 2 HORAS a mais que em Manaus ☀️\n\nO solstício de dezembro cai na segunda, 21/12/2026, às 17h50 (Brasília). Nesse dia, Porto Alegre tem 14h05 de Sol (nasce 5h20, se põe 19h25); São Paulo, 13h36 (5h16 às 18h52); e Manaus, perto do Equador, 12h18 — quase igual ao ano inteiro. A diferença vem da inclinação do eixo da Terra (23,4°): em dezembro o hemisfério sul fica virado pro Sol, e quanto mais longe do Equador, mais longo o caminho do Sol no céu. Em junho inverte: Porto Alegre fica com 10h13 de Sol.\n\n📤 Manda pra alguém que ia gostar de saber disso.\n\n📚 Cálculo (astronomy-engine): nascer e pôr do Sol em 21/12/2026 e 21/06/2026 para Porto Alegre, São Paulo e Manaus; solstício em 21/12/2026 20:50 UTC.\n\n#solsticio #verao #astronomia #neuralupdate",
+   "curtidas_campo": 0,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 120,
+   "reach": 107,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "ig_reels_avg_watch_time": 69026,
+   "ig_reels_video_view_total_time": 7316861,
+   "reels_skip_rate": 69.8,
+   "reposts": 0
+  },
+  {
+   "id": "18131184722472858",
+   "quando": "2026-12-01T17:11:11+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgafAXAzq4Y/",
+   "titulo": "A NASA pegou poeira de cometa com uma ESPUMA quase feita de ar (e trouxe pra Terra) ☄️",
+   "legenda": "A NASA pegou poeira de cometa com uma ESPUMA quase feita de ar (e trouxe pra Terra) ☄️\n\nEm 02/01/2004, a sonda Stardust, da NASA, passou a 236 km do cometa 81P/Wild 2 (uns 5 km de diâmetro) e abriu um coletor cheio de aerogel, um material com mais de 99% de ar. Os grãos chegavam a uns 6 km/s e o aerogel freava cada um sem destruir. Em 15/01/2006, a cápsula pousou no deserto de Utah, nos EUA. Em 2009, a NASA anunciou que achou glicina, um aminoácido (peça de proteína), nas amostras.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA/JPL — Stardust (sobrevoo de Wild 2 em 02/01/2004 a 236 km; cápsula em Utah em 15/01/2006); Elsila, Glavin & Dworkin, Meteoritics & Planetary Science (2009) — glicina de origem cometária.\n\n#cometa #nasa #aula #neuralupdate",
+   "curtidas_campo": 3,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 80,
+   "reach": 70,
+   "likes": 3,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 13405,
+   "ig_reels_video_view_total_time": 924977,
+   "reels_skip_rate": 40.6,
+   "reposts": 0
+  },
+  {
+   "id": "18104036678208552",
+   "quando": "2026-12-01T11:11:15+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgZ11sgAVD_/",
+   "titulo": "Um buraco negro de 360 MILHÕES de sóis já existia quando o universo era um bebê 🕳️",
+   "legenda": "Um buraco negro de 360 MILHÕES de sóis já existia quando o universo era um bebê 🕳️\n\nO telescópio espacial Euclid, da ESA, achou o quasar mais distante já visto: J1504+6252, apelidado de Dún Aonghasa (um forte de pedra na Irlanda). A luz saiu de lá há cerca de 13,1 bilhões de anos, quando o universo tinha só 630 milhões de anos, 5% da idade atual (redshift 8,13). O James Webb mediu o buraco negro que o alimenta: uns 360 milhões de vezes a massa do Sol. Ele come devagar, o que, segundo a ESA, põe pressão nas teorias de como os primeiros buracos negros cresceram tão rápido. O recorde anterior era do próprio Euclid, de julho, e foi batido por 40 milhões de anos.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: ESA — \"Euclid breaks own quasar record by 40 million years\" (24/11/2026); J. Wolf et al., \"Euclid: Discovery of a quasar at z = 8.13 hosting a 360-million solar-mass black hole\", Astronomy & Astrophysics (24/11/2026), DOI 10.1051/0004-6361/202662243.\n\n#buraconegro #quasar #astronomia #neuralupdate",
+   "curtidas_campo": 5,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 268,
+   "reach": 213,
+   "likes": 5,
+   "comments": 1,
+   "shares": 0,
+   "saved": 1,
+   "total_interactions": 7,
+   "ig_reels_avg_watch_time": 11787,
+   "ig_reels_video_view_total_time": 2722841,
+   "reels_skip_rate": 51.9,
+   "reposts": 0
+  },
+  {
    "id": "18651387016049607",
    "quando": "2026-11-30T21:11:03+0000",
    "tipo": "REELS",
@@ -6396,16 +6474,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 15,
-   "reach": 6,
+   "views": 26,
+   "reach": 18,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 11441,
-   "ig_reels_video_view_total_time": 68650,
-   "reels_skip_rate": 33.3,
+   "ig_reels_avg_watch_time": 10967,
+   "ig_reels_video_view_total_time": 208375,
+   "reels_skip_rate": 52.6,
    "reposts": 0
   },
   {
@@ -6418,16 +6496,16 @@
    "curtidas_campo": 5,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 144,
-   "reach": 121,
+   "views": 205,
+   "reach": 179,
    "likes": 5,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 9300,
-   "ig_reels_video_view_total_time": 1190447,
-   "reels_skip_rate": 55.4,
+   "ig_reels_avg_watch_time": 8710,
+   "ig_reels_video_view_total_time": 1646359,
+   "reels_skip_rate": 56.6,
    "reposts": 0
   },
   {
@@ -6440,16 +6518,16 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 38,
-   "reach": 28,
+   "views": 102,
+   "reach": 84,
    "likes": 0,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 12069,
-   "ig_reels_video_view_total_time": 350018,
-   "reels_skip_rate": 50,
+   "ig_reels_avg_watch_time": 10986,
+   "ig_reels_video_view_total_time": 988769,
+   "reels_skip_rate": 53.3,
    "reposts": 0
   },
   {
@@ -6462,8 +6540,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 51,
-   "reach": 21,
+   "views": 56,
+   "reach": 23,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6481,8 +6559,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 52,
-   "reach": 21,
+   "views": 54,
+   "reach": 22,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6500,16 +6578,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 57,
-   "reach": 47,
+   "views": 59,
+   "reach": 49,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 7840,
-   "ig_reels_video_view_total_time": 399858,
-   "reels_skip_rate": 48,
+   "ig_reels_avg_watch_time": 7577,
+   "ig_reels_video_view_total_time": 401588,
+   "reels_skip_rate": 50,
    "reposts": 0
   },
   {
@@ -6541,16 +6619,16 @@
    "curtidas_campo": 5,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 160,
-   "reach": 139,
+   "views": 162,
+   "reach": 141,
    "likes": 5,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 11117,
-   "ig_reels_video_view_total_time": 1623087,
-   "reels_skip_rate": 54.1,
+   "ig_reels_avg_watch_time": 10977,
+   "ig_reels_video_view_total_time": 1624621,
+   "reels_skip_rate": 54.7,
    "reposts": 0
   },
   {
@@ -6601,8 +6679,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 24,
-   "reach": 11,
+   "views": 26,
+   "reach": 12,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6620,16 +6698,16 @@
    "curtidas_campo": 5,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 164,
-   "reach": 143,
+   "views": 166,
+   "reach": 145,
    "likes": 5,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 14496,
-   "ig_reels_video_view_total_time": 2145536,
-   "reels_skip_rate": 56.8,
+   "ig_reels_avg_watch_time": 14396,
+   "ig_reels_video_view_total_time": 2159493,
+   "reels_skip_rate": 56.7,
    "reposts": 0
   },
   {
@@ -6642,8 +6720,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 49,
-   "reach": 21,
+   "views": 52,
+   "reach": 22,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6661,8 +6739,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 31,
-   "reach": 12,
+   "views": 32,
+   "reach": 13,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6699,16 +6777,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 122,
-   "reach": 107,
+   "views": 125,
+   "reach": 110,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 6630,
-   "ig_reels_video_view_total_time": 729367,
-   "reels_skip_rate": 72.7,
+   "ig_reels_avg_watch_time": 6483,
+   "ig_reels_video_view_total_time": 732691,
+   "reels_skip_rate": 73.5,
    "reposts": 0
   },
   {
@@ -6721,8 +6799,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 30,
-   "reach": 15,
+   "views": 32,
+   "reach": 16,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6740,16 +6818,16 @@
    "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 135,
-   "reach": 121,
+   "views": 137,
+   "reach": 123,
    "likes": 4,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 7454,
-   "ig_reels_video_view_total_time": 909475,
-   "reels_skip_rate": 44.3,
+   "ig_reels_avg_watch_time": 7360,
+   "ig_reels_video_view_total_time": 912714,
+   "reels_skip_rate": 45.2,
    "reposts": 0
   },
   {
@@ -6762,8 +6840,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 40,
-   "reach": 21,
+   "views": 42,
+   "reach": 22,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6819,16 +6897,16 @@
    "curtidas_campo": 7,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 142,
-   "reach": 118,
+   "views": 144,
+   "reach": 120,
    "likes": 7,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 10144,
-   "ig_reels_video_view_total_time": 1268014,
-   "reels_skip_rate": 57.6,
+   "ig_reels_avg_watch_time": 10299,
+   "ig_reels_video_view_total_time": 1308017,
+   "reels_skip_rate": 57.5,
    "reposts": 0
   },
   {
@@ -6860,8 +6938,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 38,
-   "reach": 19,
+   "views": 39,
+   "reach": 20,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6898,16 +6976,16 @@
    "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 156,
-   "reach": 120,
+   "views": 160,
+   "reach": 122,
    "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 11661,
-   "ig_reels_video_view_total_time": 1481010,
-   "reels_skip_rate": 59.8,
+   "ig_reels_avg_watch_time": 12095,
+   "ig_reels_video_view_total_time": 1560279,
+   "reels_skip_rate": 59.7,
    "reposts": 1
   },
   {
@@ -6920,8 +6998,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 20,
-   "reach": 11,
+   "views": 21,
+   "reach": 12,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6939,16 +7017,16 @@
    "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 100,
-   "reach": 84,
+   "views": 102,
+   "reach": 86,
    "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 8458,
-   "ig_reels_video_view_total_time": 735903,
-   "reels_skip_rate": 58.6,
+   "ig_reels_avg_watch_time": 8288,
+   "ig_reels_video_view_total_time": 737710,
+   "reels_skip_rate": 59.6,
    "reposts": 0
   },
   {
@@ -6961,7 +7039,7 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 27,
+   "views": 28,
    "reach": 11,
    "likes": 0,
    "comments": 1,
@@ -6980,8 +7058,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 27,
-   "reach": 16,
+   "views": 29,
+   "reach": 17,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7018,16 +7096,16 @@
    "curtidas_campo": 8,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 247,
-   "reach": 212,
+   "views": 250,
+   "reach": 215,
    "likes": 8,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 11270,
-   "ig_reels_video_view_total_time": 2502049,
-   "reels_skip_rate": 48.6,
+   "ig_reels_avg_watch_time": 11171,
+   "ig_reels_video_view_total_time": 2513627,
+   "reels_skip_rate": 48.4,
    "reposts": 0
   },
   {
@@ -7097,16 +7175,16 @@
    "curtidas_campo": 8,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 230,
-   "reach": 183,
+   "views": 232,
+   "reach": 185,
    "likes": 8,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 10218,
-   "ig_reels_video_view_total_time": 2033515,
-   "reels_skip_rate": 60.1,
+   "ig_reels_avg_watch_time": 10161,
+   "ig_reels_video_view_total_time": 2042434,
+   "reels_skip_rate": 60,
    "reposts": 0
   },
   {
@@ -7138,16 +7216,16 @@
    "curtidas_campo": 8,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 211,
-   "reach": 176,
+   "views": 212,
+   "reach": 177,
    "likes": 8,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 19080,
-   "ig_reels_video_view_total_time": 3644468,
-   "reels_skip_rate": 50,
+   "ig_reels_avg_watch_time": 18984,
+   "ig_reels_video_view_total_time": 3645025,
+   "reels_skip_rate": 50.3,
    "reposts": 0
   },
   {
@@ -7160,8 +7238,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 55,
-   "reach": 28,
+   "views": 59,
+   "reach": 29,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7198,8 +7276,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 31,
-   "reach": 14,
+   "views": 33,
+   "reach": 15,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7217,16 +7295,16 @@
    "curtidas_campo": 8,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 269,
-   "reach": 225,
+   "views": 270,
+   "reach": 226,
    "likes": 8,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 11648,
-   "ig_reels_video_view_total_time": 2772384,
-   "reels_skip_rate": 50.6,
+   "ig_reels_avg_watch_time": 11603,
+   "ig_reels_video_view_total_time": 2773248,
+   "reels_skip_rate": 50.8,
    "reposts": 0
   },
   {
@@ -7258,8 +7336,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 80,
-   "reach": 43,
+   "views": 82,
+   "reach": 44,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7296,16 +7374,16 @@
    "curtidas_campo": 5,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 156,
-   "reach": 132,
+   "views": 157,
+   "reach": 133,
    "likes": 5,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 7593,
-   "ig_reels_video_view_total_time": 1108708,
-   "reels_skip_rate": 62.1,
+   "ig_reels_avg_watch_time": 7880,
+   "ig_reels_video_view_total_time": 1158368,
+   "reels_skip_rate": 61.6,
    "reposts": 1
   },
   {
@@ -7337,15 +7415,15 @@
    "curtidas_campo": 66,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 2010,
-   "reach": 1727,
+   "views": 2013,
+   "reach": 1729,
    "likes": 66,
    "comments": 1,
    "shares": 0,
    "saved": 2,
    "total_interactions": 69,
-   "ig_reels_avg_watch_time": 18969,
-   "ig_reels_video_view_total_time": 33746152,
+   "ig_reels_avg_watch_time": 18979,
+   "ig_reels_video_view_total_time": 33803314,
    "reels_skip_rate": 35.2,
    "reposts": 0
   },
@@ -7397,8 +7475,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 39,
-   "reach": 15,
+   "views": 41,
+   "reach": 16,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7416,16 +7494,16 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 15,
-   "reach": 13,
+   "views": 16,
+   "reach": 14,
    "likes": 0,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 7247,
-   "ig_reels_video_view_total_time": 101459,
-   "reels_skip_rate": 71.4,
+   "ig_reels_avg_watch_time": 9377,
+   "ig_reels_video_view_total_time": 140669,
+   "reels_skip_rate": 66.7,
    "reposts": 0
   },
   {
@@ -7514,16 +7592,16 @@
    "curtidas_campo": 9,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 381,
-   "reach": 298,
+   "views": 382,
+   "reach": 299,
    "likes": 9,
    "comments": 1,
    "shares": 1,
    "saved": 1,
    "total_interactions": 12,
-   "ig_reels_avg_watch_time": 10289,
-   "ig_reels_video_view_total_time": 3261871,
-   "reels_skip_rate": 53,
+   "ig_reels_avg_watch_time": 10260,
+   "ig_reels_video_view_total_time": 3262891,
+   "reels_skip_rate": 53.2,
    "reposts": 0
   },
   {
@@ -7536,7 +7614,7 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 96,
+   "views": 100,
    "reach": 49,
    "likes": 0,
    "comments": 1,
@@ -7574,16 +7652,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 22,
-   "reach": 18,
+   "views": 23,
+   "reach": 19,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 9101,
-   "ig_reels_video_view_total_time": 172934,
-   "reels_skip_rate": 63.2,
+   "ig_reels_avg_watch_time": 8717,
+   "ig_reels_video_view_total_time": 174356,
+   "reels_skip_rate": 65,
    "reposts": 0
   },
   {
@@ -7596,15 +7674,15 @@
    "curtidas_campo": 24,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1388,
+   "views": 1389,
    "reach": 1200,
    "likes": 24,
    "comments": 1,
    "shares": 2,
    "saved": 1,
    "total_interactions": 28,
-   "ig_reels_avg_watch_time": 16486,
-   "ig_reels_video_view_total_time": 20344103,
+   "ig_reels_avg_watch_time": 16473,
+   "ig_reels_video_view_total_time": 20344538,
    "reels_skip_rate": 32.5,
    "reposts": 0
   },
@@ -7770,16 +7848,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 12,
-   "reach": 10,
+   "views": 13,
+   "reach": 11,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 1797,
-   "ig_reels_video_view_total_time": 21567,
-   "reels_skip_rate": 91.7,
+   "ig_reels_avg_watch_time": 2294,
+   "ig_reels_video_view_total_time": 29829,
+   "reels_skip_rate": 84.6,
    "reposts": 1
   },
   {
@@ -7830,16 +7908,16 @@
    "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 174,
-   "reach": 157,
+   "views": 175,
+   "reach": 158,
    "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 8080,
-   "ig_reels_video_view_total_time": 1284854,
-   "reels_skip_rate": 61,
+   "ig_reels_avg_watch_time": 8033,
+   "ig_reels_video_view_total_time": 1285421,
+   "reels_skip_rate": 61.3,
    "reposts": 1
   },
   {
@@ -7852,16 +7930,16 @@
    "curtidas_campo": 15,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 314,
-   "reach": 264,
+   "views": 315,
+   "reach": 268,
    "likes": 15,
    "comments": 1,
    "shares": 1,
    "saved": 2,
    "total_interactions": 19,
-   "ig_reels_avg_watch_time": 15584,
-   "ig_reels_video_view_total_time": 4176526,
-   "reels_skip_rate": 41.6,
+   "ig_reels_avg_watch_time": 15528,
+   "ig_reels_video_view_total_time": 4177266,
+   "reels_skip_rate": 41.8,
    "reposts": 0
   },
   {
@@ -7874,16 +7952,16 @@
    "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 170,
-   "reach": 137,
+   "views": 171,
+   "reach": 138,
    "likes": 4,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 7286,
-   "ig_reels_video_view_total_time": 1085639,
-   "reels_skip_rate": 58.8,
+   "ig_reels_avg_watch_time": 7241,
+   "ig_reels_video_view_total_time": 1086268,
+   "reels_skip_rate": 59.1,
    "reposts": 0
   },
   {
@@ -7896,16 +7974,16 @@
    "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 169,
-   "reach": 141,
+   "views": 170,
+   "reach": 142,
    "likes": 4,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 10082,
-   "ig_reels_video_view_total_time": 1522466,
-   "reels_skip_rate": 52.3,
+   "ig_reels_avg_watch_time": 10020,
+   "ig_reels_video_view_total_time": 1523054,
+   "reels_skip_rate": 52.6,
    "reposts": 0
   },
   {
@@ -7918,16 +7996,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 27,
-   "reach": 14,
+   "views": 28,
+   "reach": 15,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 9391,
-   "ig_reels_video_view_total_time": 206602,
-   "reels_skip_rate": 38.1,
+   "ig_reels_avg_watch_time": 9027,
+   "ig_reels_video_view_total_time": 207625,
+   "reels_skip_rate": 40.9,
    "reposts": 1
   },
   {
@@ -7940,16 +8018,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 163,
-   "reach": 128,
+   "views": 165,
+   "reach": 130,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 8765,
-   "ig_reels_video_view_total_time": 1200886,
-   "reels_skip_rate": 64.2,
+   "ig_reels_avg_watch_time": 8651,
+   "ig_reels_video_view_total_time": 1202605,
+   "reels_skip_rate": 64.7,
    "reposts": 0
   },
   {
@@ -7962,16 +8040,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 150,
-   "reach": 131,
+   "views": 151,
+   "reach": 132,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 7307,
-   "ig_reels_video_view_total_time": 1001074,
-   "reels_skip_rate": 53.3,
+   "ig_reels_avg_watch_time": 7259,
+   "ig_reels_video_view_total_time": 1001859,
+   "reels_skip_rate": 53.6,
    "reposts": 0
   },
   {
@@ -7984,16 +8062,16 @@
    "curtidas_campo": 8,
    "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 211,
-   "reach": 168,
+   "views": 212,
+   "reach": 169,
    "likes": 8,
    "comments": 3,
    "shares": 0,
    "saved": 1,
    "total_interactions": 13,
-   "ig_reels_avg_watch_time": 11333,
-   "ig_reels_video_view_total_time": 2074035,
-   "reels_skip_rate": 63.7,
+   "ig_reels_avg_watch_time": 11276,
+   "ig_reels_video_view_total_time": 2074833,
+   "reels_skip_rate": 63.9,
    "reposts": 1
   },
   {
@@ -8006,16 +8084,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 161,
-   "reach": 123,
+   "views": 162,
+   "reach": 124,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 9378,
-   "ig_reels_video_view_total_time": 1247404,
-   "reels_skip_rate": 59.8,
+   "ig_reels_avg_watch_time": 9322,
+   "ig_reels_video_view_total_time": 1249155,
+   "reels_skip_rate": 60.2,
    "reposts": 0
   },
   {
@@ -8028,16 +8106,16 @@
    "curtidas_campo": 5,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 201,
-   "reach": 177,
+   "views": 202,
+   "reach": 178,
    "likes": 5,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 9879,
-   "ig_reels_video_view_total_time": 1896795,
-   "reels_skip_rate": 58.1,
+   "ig_reels_avg_watch_time": 9830,
+   "ig_reels_video_view_total_time": 1897344,
+   "reels_skip_rate": 58.3,
    "reposts": 0
   },
   {
@@ -8050,16 +8128,16 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 125,
-   "reach": 107,
+   "views": 126,
+   "reach": 108,
    "likes": 0,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 4474,
-   "ig_reels_video_view_total_time": 505604,
-   "reels_skip_rate": 80.5,
+   "ig_reels_avg_watch_time": 4441,
+   "ig_reels_video_view_total_time": 506331,
+   "reels_skip_rate": 80.7,
    "reposts": 0
   },
   {
@@ -8072,16 +8150,16 @@
    "curtidas_campo": 9,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 265,
-   "reach": 214,
+   "views": 268,
+   "reach": 215,
    "likes": 9,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 10,
-   "ig_reels_avg_watch_time": 7472,
-   "ig_reels_video_view_total_time": 1711119,
-   "reels_skip_rate": 53.7,
+   "ig_reels_avg_watch_time": 7753,
+   "ig_reels_video_view_total_time": 1783379,
+   "reels_skip_rate": 53.5,
    "reposts": 0
   },
   {
@@ -8094,16 +8172,16 @@
    "curtidas_campo": 9,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 313,
-   "reach": 264,
+   "views": 314,
+   "reach": 268,
    "likes": 9,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 11,
-   "ig_reels_avg_watch_time": 12064,
-   "ig_reels_video_view_total_time": 3390081,
-   "reels_skip_rate": 48.7,
+   "ig_reels_avg_watch_time": 12026,
+   "ig_reels_video_view_total_time": 3391410,
+   "reels_skip_rate": 48.9,
    "reposts": 0
   },
   {
@@ -8116,16 +8194,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 135,
-   "reach": 111,
+   "views": 136,
+   "reach": 112,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 6540,
-   "ig_reels_video_view_total_time": 810973,
-   "reels_skip_rate": 60.2,
+   "ig_reels_avg_watch_time": 6513,
+   "ig_reels_video_view_total_time": 814160,
+   "reels_skip_rate": 59.7,
    "reposts": 1
   },
   {
@@ -8138,16 +8216,16 @@
    "curtidas_campo": 32,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1393,
+   "views": 1394,
    "reach": 1143,
    "likes": 32,
    "comments": 1,
    "shares": 3,
    "saved": 1,
    "total_interactions": 39,
-   "ig_reels_avg_watch_time": 16969,
-   "ig_reels_video_view_total_time": 19956664,
-   "reels_skip_rate": 41.5,
+   "ig_reels_avg_watch_time": 16955,
+   "ig_reels_video_view_total_time": 19957086,
+   "reels_skip_rate": 41.6,
    "reposts": 2
   },
   {
@@ -8160,16 +8238,16 @@
    "curtidas_campo": 6,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 288,
-   "reach": 264,
+   "views": 289,
+   "reach": 260,
    "likes": 6,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 10095,
-   "ig_reels_video_view_total_time": 2715676,
-   "reels_skip_rate": 50.2,
+   "ig_reels_avg_watch_time": 10060,
+   "ig_reels_video_view_total_time": 2716445,
+   "reels_skip_rate": 50.4,
    "reposts": 0
   },
   {
@@ -8182,16 +8260,16 @@
    "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 158,
-   "reach": 142,
+   "views": 159,
+   "reach": 143,
    "likes": 4,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 8913,
-   "ig_reels_video_view_total_time": 1283536,
-   "reels_skip_rate": 56.3,
+   "ig_reels_avg_watch_time": 8856,
+   "ig_reels_video_view_total_time": 1284258,
+   "reels_skip_rate": 56.6,
    "reposts": 0
   },
   {
@@ -8204,16 +8282,16 @@
    "curtidas_campo": 11,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 368,
-   "reach": 300,
+   "views": 369,
+   "reach": 301,
    "likes": 11,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 16,
-   "ig_reels_avg_watch_time": 11606,
-   "ig_reels_video_view_total_time": 3598135,
-   "reels_skip_rate": 53.9,
+   "ig_reels_avg_watch_time": 11570,
+   "ig_reels_video_view_total_time": 3598474,
+   "reels_skip_rate": 54,
    "reposts": 3
   },
   {
@@ -8468,16 +8546,16 @@
    "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 144,
-   "reach": 129,
+   "views": 145,
+   "reach": 130,
    "likes": 4,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 6654,
-   "ig_reels_video_view_total_time": 891682,
-   "reels_skip_rate": 66.4,
+   "ig_reels_avg_watch_time": 6770,
+   "ig_reels_video_view_total_time": 914037,
+   "reels_skip_rate": 65.9,
    "reposts": 0
   },
   {
@@ -9128,15 +9206,15 @@
    "curtidas_campo": 14,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 768,
-   "reach": 667,
+   "views": 769,
+   "reach": 668,
    "likes": 14,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 15,
-   "ig_reels_avg_watch_time": 13705,
-   "ig_reels_video_view_total_time": 9922675,
+   "ig_reels_avg_watch_time": 13781,
+   "ig_reels_video_view_total_time": 9991497,
    "reels_skip_rate": 39.8,
    "reposts": 0
   },
@@ -11284,15 +11362,15 @@
    "curtidas_campo": 66,
    "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 4314,
+   "views": 4316,
    "reach": 3416,
    "likes": 66,
    "comments": 3,
    "shares": 2,
    "saved": 5,
    "total_interactions": 80,
-   "ig_reels_avg_watch_time": 18814,
-   "ig_reels_video_view_total_time": 66752881,
+   "ig_reels_avg_watch_time": 18821,
+   "ig_reels_video_view_total_time": 66795970,
    "reels_skip_rate": 29.2,
    "reposts": 4
   },
@@ -11753,16 +11831,16 @@
    "curtidas_campo": 22,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 500,
-   "reach": 390,
+   "views": 501,
+   "reach": 391,
    "likes": 22,
    "comments": 1,
    "shares": 0,
    "saved": 5,
    "total_interactions": 30,
-   "ig_reels_avg_watch_time": 19969,
-   "ig_reels_video_view_total_time": 8047516,
-   "reels_skip_rate": 40.5,
+   "ig_reels_avg_watch_time": 19924,
+   "ig_reels_video_view_total_time": 8049359,
+   "reels_skip_rate": 40.7,
    "reposts": 2
   },
   {
@@ -12617,7 +12695,7 @@
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
    "views": 97,
-   "reach": 61,
+   "reach": 62,
    "likes": 2,
    "comments": 1,
    "shares": 1,
@@ -12965,15 +13043,15 @@
    "curtidas_campo": 29,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1262,
+   "views": 1263,
    "reach": 1016,
    "likes": 29,
    "comments": 1,
    "shares": 1,
    "saved": 3,
    "total_interactions": 36,
-   "ig_reels_avg_watch_time": 20425,
-   "ig_reels_video_view_total_time": 21140523,
+   "ig_reels_avg_watch_time": 20433,
+   "ig_reels_video_view_total_time": 21169335,
    "reels_skip_rate": 29.6,
    "reposts": 2
   },
@@ -13930,16 +14008,16 @@
    "link": "https://www.instagram.com/reel/DcY-mrtAiSC/",
    "titulo": "Antimatéria deveria existir na mesma quantidade que a matéria, e não existe. AULA da escola Universo do Zero. No começo, cada partícula nasc",
    "legenda": "Antimatéria deveria existir na mesma quantidade que a matéria, e não existe. AULA da escola Universo do Zero. No começo, cada partícula nascia junto com sua antipartícula, e as duas se aniquilavam ao se encontrar. Sobrou uma pequena diferença a favor da matéria, e tudo que existe hoje é esse resto.\n\n📩 Manda pra quem acha que antimatéria é invenção de ficção científica.\n\n📚 Gosta desses assuntos? O primeiro mês do Kindle Unlimited é grátis (depois vira assinatura paga, e dá pra cancelar antes de acabar o mês) — link na bio.\n\n🎥 As aulas e os documentários completos ficam no nosso canal do YouTube: Neural Update.\n\n#antimatéria #cosmologia #neuralupdate",
-   "curtidas_campo": 79,
+   "curtidas_campo": 78,
    "comentarios_campo": 4,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 1256,
    "reach": 977,
-   "likes": 79,
+   "likes": 78,
    "comments": 4,
    "shares": 7,
    "saved": 8,
-   "total_interactions": 103,
+   "total_interactions": 102,
    "ig_reels_avg_watch_time": 16550,
    "ig_reels_video_view_total_time": 16980686,
    "reels_skip_rate": 37.6,
@@ -14722,16 +14800,16 @@
    "link": "https://www.instagram.com/reel/Db8GNWIHDkW/",
    "titulo": "Simulações de formação galáctica indicam que boa parte da matéria da Via Láctea chegou de fora: explosões de supernova expulsam gás das galá",
    "legenda": "Simulações de formação galáctica indicam que boa parte da matéria da Via Láctea chegou de fora: explosões de supernova expulsam gás das galáxias, e esse material viaja milhões de anos-luz até ser capturado por outra. Parte dele virou o Sol, parte virou a Terra, parte virou você.\n\n🔭 Segue o @neuralupdate pra não perder — ciência de verdade, sem enrolação.\n\n#átomos #galáxia #astronomia #ciência #neuralupdate #neuralupdate",
-   "curtidas_campo": 43,
+   "curtidas_campo": 42,
    "comentarios_campo": 0,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 924,
    "reach": 770,
-   "likes": 43,
+   "likes": 42,
    "comments": 0,
    "shares": 1,
    "saved": 9,
-   "total_interactions": 55,
+   "total_interactions": 54,
    "ig_reels_avg_watch_time": 12173,
    "ig_reels_video_view_total_time": 9897389,
    "reels_skip_rate": 35.5,
