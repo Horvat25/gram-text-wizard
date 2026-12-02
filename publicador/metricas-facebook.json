@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T07:02:37.135Z",
+  "gerado_em": "2026-12-02T11:11:34.602Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -681,7 +681,11 @@
     },
     {
       "d": "2026-12-01",
-      "views": 1300
+      "views": 1306
+    },
+    {
+      "d": "2026-12-02",
+      "views": 18
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1230,6 +1234,11 @@
       "d": "2026-12-01",
       "valor": 0.01,
       "moeda": "USD"
+    },
+    {
+      "d": "2026-12-02",
+      "valor": 0,
+      "moeda": "USD"
     }
   ],
   "ganhos_metrica": "content_monetization_earnings",
@@ -1240,6 +1249,32 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1110994418659974",
+      "quando": "2026-12-02T00:31:08+0000",
+      "titulo": "As estrelas seguem uma REGRA 📈",
+      "link": "https://www.facebook.com/reel/1110994418659974/",
+      "segundos": 15.46,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 0,
+      "alcance": null,
+      "tempo_medio_ms": 0,
+      "interacoes": 0
+    },
+    {
+      "id": "1120703254116768",
+      "quando": "2026-12-02T00:30:58+0000",
+      "titulo": "O tempo NÃO passa igual pra todo mundo ⏳",
+      "link": "https://www.facebook.com/reel/1120703254116768/",
+      "segundos": 14.833,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 0,
+      "alcance": null,
+      "tempo_medio_ms": 0,
+      "interacoes": 0
+    },
+    {
       "id": "1696367245219957",
       "quando": "2026-12-02T00:30:47+0000",
       "titulo": "Nessa lua, um PULO te leva pro espaço 🔴",
@@ -1247,9 +1282,9 @@
       "segundos": 18.17,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 284,
+      "views": 300,
       "alcance": null,
-      "tempo_medio_ms": 5546,
+      "tempo_medio_ms": 5654,
       "interacoes": 0
     },
     {
@@ -1260,9 +1295,9 @@
       "segundos": 18.125,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 266,
+      "views": 273,
       "alcance": null,
-      "tempo_medio_ms": 5973,
+      "tempo_medio_ms": 6219,
       "interacoes": 0
     },
     {
@@ -1338,9 +1373,9 @@
       "segundos": 41.25,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 238,
+      "views": 239,
       "alcance": null,
-      "tempo_medio_ms": 7850,
+      "tempo_medio_ms": 7822,
       "interacoes": 0
     },
     {
@@ -3811,32 +3846,6 @@
       "views": 0,
       "alcance": null,
       "tempo_medio_ms": 0,
-      "interacoes": 0
-    },
-    {
-      "id": "1854720955892289",
-      "quando": "2026-10-12T21:11:00+0000",
-      "titulo": "As estrelas piscam, mas os planetas quase não. ✨",
-      "link": "https://www.facebook.com/reel/1854720955892289/",
-      "segundos": 35.25,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 1810,
-      "interacoes": 0
-    },
-    {
-      "id": "1677352427333272",
-      "quando": "2026-10-12T17:11:44+0000",
-      "titulo": "O que protege a Terra do vento do Sol não é o ar: é o campo magnético. 🧲",
-      "link": "https://www.facebook.com/reel/1677352427333272/",
-      "segundos": 34.416,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 34199,
       "interacoes": 0
     }
   ],
