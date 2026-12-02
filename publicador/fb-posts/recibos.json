@@ -1328,5 +1328,18 @@
       "id": "962589380261249_122163435363153806"
     },
     "state": "AGENDADO"
+  },
+  "06dez-nebulosa-helice": {
+    "quando": "2026-12-06T10:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122163435615153806",
+    "foto_id": "122163435615153806",
+    "readback": {
+      "created_time": "2026-12-02T03:01:47+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122163435615153806&set=p.122163435615153806&type=3",
+      "id": "122163435615153806"
+    },
+    "state": "AGENDADO"
   }
 }
