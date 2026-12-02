@@ -1070,5 +1070,19 @@
       "id": "122163423747153806"
     },
     "state": "AGENDADO"
+  },
+  "02dez-lua-gigante-no-horizonte": {
+    "quando": "2026-12-02T12:30:00Z",
+    "tipo": "texto",
+    "tentativas": 1,
+    "id": "962589380261249_122163423789153806",
+    "readback": {
+      "is_published": false,
+      "scheduled_publish_time": 1796214600,
+      "permalink_url": "https://www.facebook.com/122161167519153806/posts/122163423789153806",
+      "created_time": "2026-12-02T12:30:00+0000",
+      "id": "962589380261249_122163423789153806"
+    },
+    "state": "AGENDADO"
   }
 }
