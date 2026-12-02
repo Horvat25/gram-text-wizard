@@ -1165,5 +1165,19 @@
       "id": "122163424275153806"
     },
     "state": "AGENDADO"
+  },
+  "03dez-o-que-e-ano-luz": {
+    "quando": "2026-12-03T14:00:00Z",
+    "tipo": "texto",
+    "tentativas": 1,
+    "id": "962589380261249_122163424323153806",
+    "readback": {
+      "is_published": false,
+      "scheduled_publish_time": 1796306400,
+      "permalink_url": "https://www.facebook.com/122161167519153806/posts/122163424323153806",
+      "created_time": "2026-12-03T14:00:00+0000",
+      "id": "962589380261249_122163424323153806"
+    },
+    "state": "AGENDADO"
   }
 }
