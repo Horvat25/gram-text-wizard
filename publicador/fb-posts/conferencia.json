@@ -1,7 +1,143 @@
 {
-  "em": "2026-12-01T23:49:24.068Z",
-  "agendados": [],
+  "em": "2026-12-02T01:39:19.357Z",
+  "agendados": [
+    {
+      "id": "962589380261249_122163424791153806",
+      "quando": "2026-12-03T22:30:00.000Z",
+      "inicio": "O que dá pra ver no céu neste fim de semana, calcu"
+    },
+    {
+      "id": "962589380261249_122163424611153806",
+      "quando": "2026-12-03T18:30:00.000Z",
+      "inicio": "Isso parece um mapa de praia, mas é Titã, a maior "
+    },
+    {
+      "id": "962589380261249_122163424443153806",
+      "quando": "2026-12-03T15:30:00.000Z",
+      "inicio": "Esse anel azul é uma onda. Uma onda de estrelas re"
+    },
+    {
+      "id": "962589380261249_122163424323153806",
+      "quando": "2026-12-03T14:00:00.000Z",
+      "inicio": "\"Ano-luz\" parece medida de tempo, mas é de distânc"
+    },
+    {
+      "id": "962589380261249_122163424275153806",
+      "quando": "2026-12-03T12:30:00.000Z",
+      "inicio": "Essas cortinas verdes são uma aurora austral, a au"
+    },
+    {
+      "id": "962589380261249_122163424215153806",
+      "quando": "2026-12-03T10:00:00.000Z",
+      "inicio": "Daqui a um mês, a Terra vai passar no ponto da órb"
+    },
+    {
+      "id": "962589380261249_122163422343153806",
+      "quando": "2026-12-03T02:00:00.000Z",
+      "inicio": "Não é a SOMBRA da Terra que faz as fases da Lua 🌓"
+    },
+    {
+      "id": "962589380261249_122163422235153806",
+      "quando": "2026-12-03T01:25:00.000Z",
+      "inicio": "A Estação Espacial tem o tamanho de um CAMPO de fu"
+    },
+    {
+      "id": "962589380261249_122163422127153806",
+      "quando": "2026-12-03T00:50:00.000Z",
+      "inicio": "Júpiter de perto parece PINTURA 🎨\n\nEscola de Astr"
+    },
+    {
+      "id": "962589380261249_122163422049153806",
+      "quando": "2026-12-03T00:15:00.000Z",
+      "inicio": "A maior nave planetária da NASA está indo pra EURO"
+    },
+    {
+      "id": "962589380261249_122163421899153806",
+      "quando": "2026-12-02T23:40:00.000Z",
+      "inicio": "Tem GELO em Mercúrio, o planeta mais perto do Sol "
+    },
+    {
+      "id": "962589380261249_122163421797153806",
+      "quando": "2026-12-02T23:05:00.000Z",
+      "inicio": "Os espelhos do James Webb são cobertos de OURO ✨\n\n"
+    },
+    {
+      "id": "962589380261249_122163424131153806",
+      "quando": "2026-12-02T22:30:00.000Z",
+      "inicio": "A Lua está indo embora. Devagar, mas está.\n\nTodo a"
+    },
+    {
+      "id": "962589380261249_122163421713153806",
+      "quando": "2026-12-02T22:30:00.000Z",
+      "inicio": "Uma tempestade de poeira cobriu MARTE inteiro 🔴\n\n"
+    },
+    {
+      "id": "962589380261249_122163421671153806",
+      "quando": "2026-12-02T21:55:00.000Z",
+      "inicio": "Uma mancha no Sol MAIOR que a Terra ☀️\n\nEscola de "
+    },
+    {
+      "id": "962589380261249_122163421479153806",
+      "quando": "2026-12-02T21:20:00.000Z",
+      "inicio": "A Lua está CAINDO na Terra (e nunca chega) 🌙\n\nEsc"
+    },
+    {
+      "id": "962589380261249_122163421443153806",
+      "quando": "2026-12-02T20:15:00.000Z",
+      "inicio": "O Big Bang NÃO foi uma explosão 💥\n\nEscola de Astr"
+    },
+    {
+      "id": "962589380261249_122163421335153806",
+      "quando": "2026-12-02T19:40:00.000Z",
+      "inicio": "A nossa galáxia tem uma BARRA no meio 🌌\n\nEscola d"
+    },
+    {
+      "id": "962589380261249_122163421257153806",
+      "quando": "2026-12-02T19:05:00.000Z",
+      "inicio": "Os planetas giram no MESMO plano (e não é sorte) \ud83c"
+    },
+    {
+      "id": "962589380261249_122163423993153806",
+      "quando": "2026-12-02T18:30:00.000Z",
+      "inicio": "Essa é a cara de um cometa de verdade, fotografada"
+    },
+    {
+      "id": "962589380261249_122163421131153806",
+      "quando": "2026-12-02T18:30:00.000Z",
+      "inicio": "Um planeta onde CHOVE ferro ☔\n\nEscola de Astronomi"
+    },
+    {
+      "id": "962589380261249_122163421101153806",
+      "quando": "2026-12-02T17:55:00.000Z",
+      "inicio": "Toda estrela grande MORRE por causa do ferro ⭐\n\nEs"
+    },
+    {
+      "id": "962589380261249_122163420933153806",
+      "quando": "2026-12-02T17:20:00.000Z",
+      "inicio": "Por que NÃO tem eclipse todo mês? 🌑\n\nEscola de As"
+    },
+    {
+      "id": "962589380261249_122163420849153806",
+      "quando": "2026-12-02T16:30:00.000Z",
+      "inicio": "O planeta mais quente NÃO é Mercúrio 🔥\n\nEscola de"
+    },
+    {
+      "id": "962589380261249_122163420819153806",
+      "quando": "2026-12-02T15:55:00.000Z",
+      "inicio": "Duas luas que TROCAM de lugar 🔄\n\nEscola de Astron"
+    }
+  ],
   "ultimos_publicados": [
+    {
+      "id": "962589380261249_122163416037153806",
+      "quando": "2026-12-02T01:35:01+0000",
+      "inicio": "Pousaram uma nave que NÃO era pra pousar ☄️\n\nEscol"
+    },
+    {
+      "id": "962589380261249_122163416013153806",
+      "quando": "2026-12-02T00:55:01+0000",
+      "inicio": "Essa lua tem uma cratera de quase METADE dela 🪐\n\n"
+    },
     {
       "id": "962589380261249_122163402303153806",
       "quando": "2026-12-01T21:11:50+0000",
@@ -51,16 +187,6 @@
       "id": "962589380261249_122163264855153806",
       "quando": "2026-11-30T21:11:42+0000",
       "inicio": "A Muralha da China NÃO dá pra ver do espaço (mas o"
-    },
-    {
-      "id": "962589380261249_122163240003153806",
-      "quando": "2026-11-30T17:12:16+0000",
-      "inicio": "A NASA ACERTOU um cometa de propósito (e só achou "
-    },
-    {
-      "id": "962589380261249_122163234711153806",
-      "quando": "2026-11-30T16:26:56+0000",
-      "inicio": "O asteroide que a gente ACERTOU ficou com uma crat"
     }
   ]
 }
