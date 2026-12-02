@@ -698,5 +698,10 @@
       "scheduled_publish_time": "2026-12-03T00:15:00+0000",
       "id": "1925066938848860"
     }
+  },
+  "fbd-jupiter-juno": {
+    "quando": "2026-12-03T00:50:00.000Z",
+    "video_id": "1160328176541499",
+    "state": "SUBINDO"
   }
 }
