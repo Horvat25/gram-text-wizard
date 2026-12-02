@@ -460,6 +460,28 @@
   "fbd-planetas-mesmo-plano": {
     "quando": "2026-12-02T19:05:00.000Z",
     "video_id": "29233963062939263",
-    "state": "SUBIU"
+    "state": "AGENDADO",
+    "readback": {
+      "status": {
+        "video_status": "processing",
+        "processing_progress": 0,
+        "uploading_phase": {
+          "status": "complete",
+          "bytes_transferred": 2388862
+        },
+        "processing_phase": {
+          "status": "in_progress"
+        },
+        "publishing_phase": {
+          "status": "not_started"
+        },
+        "copyright_check_status": {
+          "status": "in_progress"
+        }
+      },
+      "published": false,
+      "scheduled_publish_time": "2026-12-02T19:05:00+0000",
+      "id": "29233963062939263"
+    }
   }
 }
