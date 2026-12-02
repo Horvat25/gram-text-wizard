@@ -1341,5 +1341,19 @@
       "id": "122163435615153806"
     },
     "state": "AGENDADO"
+  },
+  "06dez-por-que-nao-sentimos-a-terra-girar": {
+    "quando": "2026-12-06T14:00:00Z",
+    "tipo": "texto",
+    "tentativas": 1,
+    "id": "962589380261249_122163435657153806",
+    "readback": {
+      "is_published": false,
+      "scheduled_publish_time": 1796565600,
+      "permalink_url": "https://www.facebook.com/122161167519153806/posts/122163435657153806",
+      "created_time": "2026-12-06T14:00:00+0000",
+      "id": "962589380261249_122163435657153806"
+    },
+    "state": "AGENDADO"
   }
 }
