@@ -43,6 +43,30 @@ const post = async (caminho, params) => {
   return (await fetch(u, { method: 'POST' })).json();
 };
 const dorme = ms => new Promise(r => setTimeout(r, ms));
+// 02/12/2026: resposta em comentário da PÁGINA do Facebook (rede:'fb'). Usa o token da Página tirado do IG_TOKEN.
+const FB_PAGE_ID = process.env.FB_PAGE_ID || '962589380261249';
+let TOKEN_PAGINA = null;
+const reqFb = async (metodo, caminho, params = {}) => {
+  if (!TOKEN_PAGINA) { const t = await get('/' + FB_PAGE_ID, { fields: 'access_token' }); if (!t.access_token) throw new Error('token da Pagina: ' + JSON.stringify(t.error || t).slice(0, 120)); TOKEN_PAGINA = t.access_token; }
+  const u = new URL(API + caminho);
+  for (const [k, v] of Object.entries(params)) u.searchParams.set(k, v);
+  u.searchParams.set('access_token', TOKEN_PAGINA);
+  return (await fetch(u, metodo === 'POST' ? { method: 'POST' } : {})).json();
+};
+async function respondeFb(x) {
+  const id = String(x.id_comentario);
+  const antes = await reqFb('GET', '/' + id + '/comments', { fields: 'id,from', limit: '50' });
+  if (antes.error) throw new Error('lendo respostas fb: ' + String(antes.error.message).slice(0, 120));
+  const minha = (antes.data || []).find(r => String(r.from?.id) === FB_PAGE_ID);
+  if (minha) { console.log('ja respondido (fb): ' + id + ' -> ' + minha.id); return { id_resposta: minha.id, origem: 'ja_existia', verificada: true }; }
+  const r = await reqFb('POST', '/' + id + '/comments', { message: String(x.resposta) });
+  if (!r.id) throw new Error('POST fb: ' + JSON.stringify(r).slice(0, 200));
+  await dorme(2500);
+  const depois = await reqFb('GET', '/' + id + '/comments', { fields: 'id,from', limit: '50' });
+  const achou = (depois.data || []).some(y => y.id === r.id);
+  console.log('respondido (fb): ' + id + ' -> ' + r.id + ' (aparece: ' + (achou ? 'sim' : 'NAO CONFIRMADO') + ')');
+  return { id_resposta: r.id, origem: 'postada_agora', verificada: achou };
+}
 const MAX = Number(process.env.RESPONDE_MAX || 2);
 const PAUSA_MIN_S = Number(process.env.RESPONDE_PAUSA_MIN_S || 180);
 const PAUSA_MAX_S = Number(process.env.RESPONDE_PAUSA_MAX_S || 480);
@@ -106,6 +130,7 @@ for (const x of lote) {
   primeiro = false;
   const id = String(x.id_comentario);
   try {
+    if (x.rede === 'fb') { const o = await respondeFb(x); resultado.push({ id_comentario: id, chave: chaveDe(x), ...o, em: new Date().toISOString() }); if (!o.verificada) erros++; continue; }
     // já respondido por nós? (não duplica)
     const antes = await get(`/${id}/replies`, { fields: 'id,username,timestamp', limit: '50' });
     if (antes.error) throw new Error('lendo respostas: ' + String(antes.error.message).slice(0, 120));
