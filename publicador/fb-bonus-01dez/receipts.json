@@ -348,5 +348,10 @@
       "scheduled_publish_time": "2026-12-02T15:55:00+0000",
       "id": "1152002771016141"
     }
+  },
+  "fbd-venus-mais-quente": {
+    "quando": "2026-12-02T16:30:00.000Z",
+    "video_id": "1503229535205106",
+    "state": "SUBINDO"
   }
 }
