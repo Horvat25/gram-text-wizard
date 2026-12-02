@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-11-30T22:12:50.462Z",
+ "gerado_em": "2026-12-02T06:42:36.578Z",
  "contas_lidas": 7,
  "contas_invalidas": [
   "canaldoschwarza: Invalid user id",
@@ -14,19 +14,19 @@
    "usuario": "spacetoday",
    "grupo": "astronomia-grande",
    "ok": true,
-   "seguidores": 2568618,
+   "seguidores": 2568037,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
    "comentarios_por_curtida_com_pedido": null,
-   "comentarios_por_curtida_sem_pedido": 0.014,
+   "comentarios_por_curtida_sem_pedido": 0.013,
    "melhores_pedidos": []
   },
   {
    "usuario": "cienciatododia",
    "grupo": "ciencia-grande",
    "ok": true,
-   "seguidores": 17708,
+   "seguidores": 17718,
    "posts_lidos": 0,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -44,24 +44,22 @@
    "usuario": "olhardigital",
    "grupo": "ciencia-tech",
    "ok": true,
-   "seguidores": 593452,
+   "seguidores": 593541,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0.02,
-   "palavras": {
-    "DETALHES": 1
-   },
-   "comentarios_por_curtida_com_pedido": 0.075,
-   "comentarios_por_curtida_sem_pedido": 0.035,
+   "palavras": {},
+   "comentarios_por_curtida_com_pedido": 0.029,
+   "comentarios_por_curtida_sem_pedido": 0.033,
    "melhores_pedidos": [
     {
-     "quando": "2026-11-27",
-     "tipo": "FEED",
+     "quando": "2026-12-01",
+     "tipo": "REELS",
      "pede": true,
-     "palavra": "DETALHES",
-     "trecho": "A invasão foi descoberta há cerca de um mês, durante trabalhos de atualização, segundo dois relatos. A identificação do problema provocou a ",
-     "comentarios": 86,
-     "curtidas": 1144,
-     "link": "https://www.instagram.com/p/DgQKDfxll_4/"
+     "palavra": null,
+     "trecho": "Bernardo Miura, Chief of Staff da Vetto AI, comenta o recente apagão da Microsoft e explica como a concentração de serviços em poucas empres",
+     "comentarios": 1,
+     "curtidas": 34,
+     "link": "https://www.instagram.com/reel/DgaUZecO3iA/"
     }
    ]
   },
@@ -100,7 +98,7 @@
    "usuario": "achadinhos.shopee",
    "grupo": "achadinhos",
    "ok": true,
-   "seguidores": 401,
+   "seguidores": 400,
    "posts_lidos": 11,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -159,7 +157,7 @@
    "usuario": "intrinseca",
    "grupo": "livros",
    "ok": true,
-   "seguidores": 1058974,
+   "seguidores": 1059141,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0.02,
    "palavras": {
@@ -175,7 +173,7 @@
      "palavra": "REM",
      "trecho": "O Goodreads é uma plataforma on-line feita especialmente para os leitores avaliarem e comentarem suas leituras. Uma vez por ano, os usuários",
      "comentarios": 114,
-     "curtidas": 4971,
+     "curtidas": 4974,
      "link": "https://www.instagram.com/p/DfpHUjCFOsi/"
     }
    ]
@@ -196,33 +194,17 @@
    "hashtag": "achadosshopee",
    "ok": true,
    "posts": 10,
-   "pct_pedindo": 0.7,
+   "pct_pedindo": 0.6,
    "palavras": {
+    "AMEI": 1,
     "TERMÔMETRO": 1,
-    "CASA": 1,
     "AQUI": 1,
     "CONFORTO": 1,
-    "QUERO": 2
+    "QUERO": 1
    },
-   "comentarios_por_curtida_com_pedido": 0.96,
-   "comentarios_por_curtida_sem_pedido": 0.94,
+   "comentarios_por_curtida_com_pedido": 1.064,
+   "comentarios_por_curtida_sem_pedido": 0.539,
    "melhores_pedidos": [
-    {
-     "pede": true,
-     "palavra": "QUERO",
-     "trecho": "🚨SEGUE ANTES DE COMENTAR PARA OS LINKS CHEGAREM SEM ERROS🚨",
-     "comentarios": 17009,
-     "curtidas": 21259,
-     "link": "https://www.instagram.com/p/DczYRhIAJRg/"
-    },
-    {
-     "pede": true,
-     "palavra": "CASA",
-     "trecho": "Já siga casadeliso pra ficar por dentro de tudo e comenta “CASA” que te envio os Links (tem que seguir o perfil pra receber direitinho) ✨",
-     "comentarios": 2782,
-     "curtidas": 7092,
-     "link": "https://www.instagram.com/p/DeUWbMrkZJ-/"
-    },
     {
      "pede": true,
      "palavra": null,
@@ -236,15 +218,15 @@
      "palavra": "QUERO",
      "trecho": "Se quiser os links, tamanhos e cupons, comente “QUERO” ✨",
      "comentarios": 1738,
-     "curtidas": 1213,
+     "curtidas": 1214,
      "link": "https://www.instagram.com/p/DX9uFf1DurH/"
     },
     {
      "pede": true,
      "palavra": "CONFORTO",
      "trecho": "Comente CONFORTO que eu te mando os links no direct 👇",
-     "comentarios": 1467,
-     "curtidas": 878,
+     "comentarios": 1532,
+     "curtidas": 910,
      "link": "https://www.instagram.com/p/DgF0oZ3kX9w/"
     },
     {
@@ -254,6 +236,14 @@
      "comentarios": 581,
      "curtidas": 2458,
      "link": "https://www.instagram.com/p/Dc_8YpRI4wa/"
+    },
+    {
+     "pede": true,
+     "palavra": "AMEI",
+     "trecho": "Já siga casadeliso pra ficar por dentro de tudo e comenta “AMEI” que te envio os Links (tem que seguir o perfil pra receber direitinho) ✨",
+     "comentarios": 478,
+     "curtidas": 564,
+     "link": "https://www.instagram.com/p/Df0P3RImDI9/"
     },
     {
      "pede": true,
@@ -293,26 +283,18 @@
    "hashtag": "livros",
    "ok": true,
    "posts": 10,
-   "pct_pedindo": 0.4,
+   "pct_pedindo": 0.2,
    "palavras": {
-    "LIVRO": 2
+    "LIVRO": 1
    },
-   "comentarios_por_curtida_com_pedido": 0.396,
-   "comentarios_por_curtida_sem_pedido": 0.036,
+   "comentarios_por_curtida_com_pedido": 0.492,
+   "comentarios_por_curtida_sem_pedido": 0.068,
    "melhores_pedidos": [
     {
      "pede": true,
      "palavra": null,
-     "trecho": "",
-     "comentarios": 9109,
-     "curtidas": 22017,
-     "link": "https://www.instagram.com/p/DgFRvwhGGVV/"
-    },
-    {
-     "pede": true,
-     "palavra": null,
      "trecho": "Quanto mais você comentar, tem mais chances de ganhar! ",
-     "comentarios": 2608,
+     "comentarios": 2958,
      "curtidas": null,
      "link": "https://www.instagram.com/p/DgVHx5GRBin/"
     },
@@ -320,17 +302,9 @@
      "pede": true,
      "palavra": "LIVRO",
      "trecho": "Comenta LIVRO que eu te envio no DM.",
-     "comentarios": 397,
-     "curtidas": 815,
+     "comentarios": 406,
+     "curtidas": 825,
      "link": "https://www.instagram.com/p/DgDzTmVo5m9/"
-    },
-    {
-     "pede": true,
-     "palavra": "LIVRO",
-     "trecho": "Comenta LIVRO pra receber o link ou clica no link da Bio. Te espero lá 💕",
-     "comentarios": 224,
-     "curtidas": 784,
-     "link": "https://www.instagram.com/p/DgLD2PlGs3B/"
     }
    ]
   }
