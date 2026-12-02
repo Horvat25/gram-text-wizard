@@ -671,5 +671,10 @@
       "scheduled_publish_time": "2026-12-02T23:40:00+0000",
       "id": "2966785327035418"
     }
+  },
+  "fbd-europa-clipper": {
+    "quando": "2026-12-03T00:15:00.000Z",
+    "video_id": "1925066938848860",
+    "state": "SUBINDO"
   }
 }
