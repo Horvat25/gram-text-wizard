@@ -617,5 +617,10 @@
       "scheduled_publish_time": "2026-12-02T22:30:00+0000",
       "id": "3586781094830645"
     }
+  },
+  "fbd-webb-ouro": {
+    "quando": "2026-12-02T23:05:00.000Z",
+    "video_id": "1133817615956411",
+    "state": "SUBINDO"
   }
 }
