@@ -590,5 +590,10 @@
       "scheduled_publish_time": "2026-12-02T21:55:00+0000",
       "id": "1187364720514965"
     }
+  },
+  "fbd-marte-tempestade": {
+    "quando": "2026-12-02T22:30:00.000Z",
+    "video_id": "3586781094830645",
+    "state": "SUBINDO"
   }
 }
