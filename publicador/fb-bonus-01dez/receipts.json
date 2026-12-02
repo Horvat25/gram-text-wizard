@@ -429,5 +429,10 @@
       "scheduled_publish_time": "2026-12-02T17:55:00+0000",
       "id": "1736254044522841"
     }
+  },
+  "fbd-chuva-de-ferro": {
+    "quando": "2026-12-02T18:30:00.000Z",
+    "video_id": "30363354456605747",
+    "state": "SUBINDO"
   }
 }
