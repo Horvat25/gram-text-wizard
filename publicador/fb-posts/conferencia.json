@@ -1,6 +1,66 @@
 {
-  "em": "2026-12-02T01:39:19.357Z",
+  "em": "2026-12-02T03:02:02.925Z",
   "agendados": [
+    {
+      "id": "962589380261249_122163435921153806",
+      "quando": "2026-12-06T22:30:00.000Z",
+      "inicio": "Por que a Lua não cai na Terra? Resposta curiosa: "
+    },
+    {
+      "id": "962589380261249_122163435879153806",
+      "quando": "2026-12-06T18:30:00.000Z",
+      "inicio": "Isso é o polo sul de Júpiter. Cada círculo dessa i"
+    },
+    {
+      "id": "962589380261249_122163435657153806",
+      "quando": "2026-12-06T14:00:00.000Z",
+      "inicio": "Agora, enquanto você lê isso, você está andando a "
+    },
+    {
+      "id": "962589380261249_122163435615153806",
+      "quando": "2026-12-06T10:00:00.000Z",
+      "inicio": "Esse \"olho\" no espaço é o que sobra de uma estrela"
+    },
+    {
+      "id": "962589380261249_122163435363153806",
+      "quando": "2026-12-05T22:30:00.000Z",
+      "inicio": "Hoje à noite, olha pro leste por volta das 22h e p"
+    },
+    {
+      "id": "962589380261249_122163435297153806",
+      "quando": "2026-12-05T18:30:00.000Z",
+      "inicio": "Essas dunas estão em Marte. E elas andam.\n\nO lugar"
+    },
+    {
+      "id": "962589380261249_122163435147153806",
+      "quando": "2026-12-05T14:00:00.000Z",
+      "inicio": "Tem um hexágono no polo norte de Saturno. Um hexág"
+    },
+    {
+      "id": "962589380261249_122163435009153806",
+      "quando": "2026-12-05T10:00:00.000Z",
+      "inicio": "O Ano-Novo chega no Brasil quatro vezes. O país te"
+    },
+    {
+      "id": "962589380261249_122163434973153806",
+      "quando": "2026-12-04T22:30:00.000Z",
+      "inicio": "Hoje de madrugada tem três pontos brilhantes quase"
+    },
+    {
+      "id": "962589380261249_122163434943153806",
+      "quando": "2026-12-04T18:30:00.000Z",
+      "inicio": "Já reparou que a Lua mostra sempre o mesmo \"rosto\""
+    },
+    {
+      "id": "962589380261249_122163434883153806",
+      "quando": "2026-12-04T14:00:00.000Z",
+      "inicio": "Essa é a Nebulosa Cabeça de Cavalo. E ela fica bem"
+    },
+    {
+      "id": "962589380261249_122163434835153806",
+      "quando": "2026-12-04T10:00:00.000Z",
+      "inicio": "O Sol não é amarelo. A luz dele é branca.\n\nEle sol"
+    },
     {
       "id": "962589380261249_122163424791153806",
       "quando": "2026-12-03T22:30:00.000Z",
@@ -65,69 +125,14 @@
       "id": "962589380261249_122163424131153806",
       "quando": "2026-12-02T22:30:00.000Z",
       "inicio": "A Lua está indo embora. Devagar, mas está.\n\nTodo a"
-    },
-    {
-      "id": "962589380261249_122163421713153806",
-      "quando": "2026-12-02T22:30:00.000Z",
-      "inicio": "Uma tempestade de poeira cobriu MARTE inteiro 🔴\n\n"
-    },
-    {
-      "id": "962589380261249_122163421671153806",
-      "quando": "2026-12-02T21:55:00.000Z",
-      "inicio": "Uma mancha no Sol MAIOR que a Terra ☀️\n\nEscola de "
-    },
-    {
-      "id": "962589380261249_122163421479153806",
-      "quando": "2026-12-02T21:20:00.000Z",
-      "inicio": "A Lua está CAINDO na Terra (e nunca chega) 🌙\n\nEsc"
-    },
-    {
-      "id": "962589380261249_122163421443153806",
-      "quando": "2026-12-02T20:15:00.000Z",
-      "inicio": "O Big Bang NÃO foi uma explosão 💥\n\nEscola de Astr"
-    },
-    {
-      "id": "962589380261249_122163421335153806",
-      "quando": "2026-12-02T19:40:00.000Z",
-      "inicio": "A nossa galáxia tem uma BARRA no meio 🌌\n\nEscola d"
-    },
-    {
-      "id": "962589380261249_122163421257153806",
-      "quando": "2026-12-02T19:05:00.000Z",
-      "inicio": "Os planetas giram no MESMO plano (e não é sorte) \ud83c"
-    },
-    {
-      "id": "962589380261249_122163423993153806",
-      "quando": "2026-12-02T18:30:00.000Z",
-      "inicio": "Essa é a cara de um cometa de verdade, fotografada"
-    },
-    {
-      "id": "962589380261249_122163421131153806",
-      "quando": "2026-12-02T18:30:00.000Z",
-      "inicio": "Um planeta onde CHOVE ferro ☔\n\nEscola de Astronomi"
-    },
-    {
-      "id": "962589380261249_122163421101153806",
-      "quando": "2026-12-02T17:55:00.000Z",
-      "inicio": "Toda estrela grande MORRE por causa do ferro ⭐\n\nEs"
-    },
-    {
-      "id": "962589380261249_122163420933153806",
-      "quando": "2026-12-02T17:20:00.000Z",
-      "inicio": "Por que NÃO tem eclipse todo mês? 🌑\n\nEscola de As"
-    },
-    {
-      "id": "962589380261249_122163420849153806",
-      "quando": "2026-12-02T16:30:00.000Z",
-      "inicio": "O planeta mais quente NÃO é Mercúrio 🔥\n\nEscola de"
-    },
-    {
-      "id": "962589380261249_122163420819153806",
-      "quando": "2026-12-02T15:55:00.000Z",
-      "inicio": "Duas luas que TROCAM de lugar 🔄\n\nEscola de Astron"
     }
   ],
   "ultimos_publicados": [
+    {
+      "id": "962589380261249_122163416133153806",
+      "quando": "2026-12-02T02:15:01+0000",
+      "inicio": "Nessa lua, um PULO te leva pro espaço 🔴\n\nEscola d"
+    },
     {
       "id": "962589380261249_122163416037153806",
       "quando": "2026-12-02T01:35:01+0000",
@@ -182,11 +187,6 @@
       "id": "962589380261249_122163229695153806",
       "quando": "2026-11-30T22:30:00+0000",
       "inicio": "Essa nuvem colorida é o que sobrou de uma estrela "
-    },
-    {
-      "id": "962589380261249_122163264855153806",
-      "quando": "2026-11-30T21:11:42+0000",
-      "inicio": "A Muralha da China NÃO dá pra ver do espaço (mas o"
     }
   ]
 }
