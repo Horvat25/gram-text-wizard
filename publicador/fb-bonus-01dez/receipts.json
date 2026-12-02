@@ -537,5 +537,10 @@
       "scheduled_publish_time": "2026-12-02T20:15:00+0000",
       "id": "2689362744911032"
     }
+  },
+  "fbd-lua-caindo": {
+    "quando": "2026-12-02T21:20:00.000Z",
+    "video_id": "1138100352187112",
+    "state": "SUBINDO"
   }
 }
