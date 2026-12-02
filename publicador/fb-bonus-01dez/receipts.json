@@ -725,5 +725,10 @@
       "scheduled_publish_time": "2026-12-03T00:50:00+0000",
       "id": "1160328176541499"
     }
+  },
+  "fbd-iss-campo-futebol": {
+    "quando": "2026-12-03T01:25:00.000Z",
+    "video_id": "888604737664841",
+    "state": "SUBINDO"
   }
 }
