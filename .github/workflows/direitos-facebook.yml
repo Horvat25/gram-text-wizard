@@ -1,0 +1,39 @@
+name: Direitos autorais no Facebook
+
+# 03/12/2026: SÓ LEITURA. Confere quais Reels da Página têm música reivindicada por terceiros.
+# Roda ao empurrar publicador/direitos-facebook.gatilho ou manualmente.
+
+on:
+  push:
+    paths:
+      - 'publicador/direitos-facebook.gatilho'
+  workflow_dispatch:
+
+concurrency:
+  group: direitos-facebook
+  cancel-in-progress: false
+
+jobs:
+  confere:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Conferir
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          FB_PAGE_ID: '962589380261249'
+        run: node publicador/direitos-facebook.mjs
+      - name: Guardar
+        run: |
+          git config user.name "neural-update-bot"
+          git config user.email "neural-update-bot@users.noreply.github.com"
+          git add publicador/direitos-facebook.json
+          git diff --cached --quiet && exit 0
+          git commit -m "direitos: conferencia dos Reels do Facebook em $(date -u +%FT%TZ)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 5; done
+          exit 1
