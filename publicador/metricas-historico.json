@@ -1,33 +1,25 @@
 {
- "gerado_em": "2026-12-02T06:28:52.813Z",
+ "gerado_em": "2026-12-03T11:09:05.831Z",
  "conta": {
   "username": "neuralupdate",
-  "seguidores": 1318,
-  "publicacoes": 1220
+  "seguidores": 1320,
+  "publicacoes": 1235
  },
- "total_listado": 1172,
- "com_tempo_assistido": 582,
+ "total_listado": 1181,
+ "com_tempo_assistido": 585,
  "sem_insights": 0,
  "conta_insights": {
   "series": {
    "seguidores_por_dia": [
     {
-     "de": "2026-11-03",
-     "ate": "2026-12-01",
+     "de": "2026-11-04",
+     "ate": "2026-12-02",
      "data": [
       {
        "id": "17841478894893058/insights/follower_count/day",
        "name": "follower_count",
        "period": "day",
        "values": [
-        {
-         "value": 2,
-         "end_time": "2026-11-03T08:00:00+0000"
-        },
-        {
-         "value": 1,
-         "end_time": "2026-11-04T08:00:00+0000"
-        },
         {
          "value": 0,
          "end_time": "2026-11-05T08:00:00+0000"
@@ -131,6 +123,14 @@
         {
          "value": 1,
          "end_time": "2026-11-30T08:00:00+0000"
+        },
+        {
+         "value": 1,
+         "end_time": "2026-12-01T08:00:00+0000"
+        },
+        {
+         "value": 0,
+         "end_time": "2026-12-02T08:00:00+0000"
         }
        ],
        "title": "Número de seguidores",
@@ -322,7 +322,7 @@
     },
     {
      "de": "2026-11-09",
-     "ate": "2026-12-02",
+     "ate": "2026-12-03",
      "data": [
       {
        "id": "17841478894893058/insights/follows_and_unfollows/day",
@@ -341,13 +341,13 @@
             "dimension_values": [
              "FOLLOWER"
             ],
-            "value": 49
+            "value": 50
            },
            {
             "dimension_values": [
              "NON_FOLLOWER"
             ],
-            "value": 17
+            "value": 18
            }
           ]
          }
@@ -590,7 +590,7 @@
     },
     {
      "de": "2026-11-09",
-     "ate": "2026-12-02",
+     "ate": "2026-12-03",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -599,7 +599,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 9438
+        "value": 9775
        }
       },
       {
@@ -609,7 +609,7 @@
        "title": "Visualizações",
        "description": "O número de vezes que seu conteúdo foi reproduzido ou exibido. O conteúdo inclui reels, posts e stories.",
        "total_value": {
-        "value": 18354
+        "value": 19168
        }
       },
       {
@@ -619,7 +619,7 @@
        "title": "Contas com engajamento",
        "description": "O número de contas que interagiram com seu conteúdo, inclusive em anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. As interações podem ser ações como curtir, salvar, comentar, compartilhar ou responder. Essas métricas são estimadas e estão em desenvolvimento.",
        "total_value": {
-        "value": 360
+        "value": 371
        }
       },
       {
@@ -629,7 +629,7 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 743
+        "value": 773
        }
       }
      ]
@@ -693,15 +693,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
-            ],
-            "value": 404
-           },
-           {
-            "dimension_values": [
              "NON_FOLLOWER"
             ],
             "value": 24395
+           },
+           {
+            "dimension_values": [
+             "FOLLOWER"
+            ],
+            "value": 404
            }
           ]
          }
@@ -730,15 +730,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 30185
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 685
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 30185
            }
           ]
          }
@@ -804,15 +804,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 18410
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 404
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 18410
            }
           ]
          }
@@ -823,7 +823,7 @@
     },
     {
      "de": "2026-11-09",
-     "ate": "2026-12-02",
+     "ate": "2026-12-03",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -832,7 +832,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 9438,
+        "value": 9775,
         "breakdowns": [
          {
           "dimension_keys": [
@@ -843,13 +843,13 @@
             "dimension_values": [
              "NON_FOLLOWER"
             ],
-            "value": 9126
+            "value": 9458
            },
            {
             "dimension_values": [
              "FOLLOWER"
             ],
-            "value": 280
+            "value": 287
            }
           ]
          }
@@ -888,19 +888,19 @@
             "dimension_values": [
              "18-24"
             ],
-            "value": 41
+            "value": 42
            },
            {
             "dimension_values": [
              "25-34"
             ],
-            "value": 304
+            "value": 303
            },
            {
             "dimension_values": [
              "35-44"
             ],
-            "value": 387
+            "value": 388
            },
            {
             "dimension_values": [
@@ -959,7 +959,7 @@
             "dimension_values": [
              "U"
             ],
-            "value": 162
+            "value": 163
            }
           ]
          }
@@ -1042,7 +1042,7 @@
             "dimension_values": [
              "BR"
             ],
-            "value": 1276
+            "value": 1277
            },
            {
             "dimension_values": [
@@ -1105,12 +1105,6 @@
           "results": [
            {
             "dimension_values": [
-             "São Caetano do Sul, São Paulo (state)"
-            ],
-            "value": 5
-           },
-           {
-            "dimension_values": [
              "Ribeirão Prêto, São Paulo (state)"
             ],
             "value": 8
@@ -1149,7 +1143,13 @@
             "dimension_values": [
              "Contagem, Minas Gerais"
             ],
-            "value": 8
+            "value": 9
+           },
+           {
+            "dimension_values": [
+             "Osasco, São Paulo (state)"
+            ],
+            "value": 6
            },
            {
             "dimension_values": [
@@ -1173,7 +1173,7 @@
             "dimension_values": [
              "Porto Alegre, Rio Grande do Sul"
             ],
-            "value": 13
+            "value": 12
            },
            {
             "dimension_values": [
@@ -1192,12 +1192,6 @@
              "Gama, Federal District"
             ],
             "value": 6
-           },
-           {
-            "dimension_values": [
-             "São Sebastião, Federal District"
-            ],
-            "value": 5
            },
            {
             "dimension_values": [
@@ -1311,7 +1305,7 @@
             "dimension_values": [
              "Ananindeua, Pará"
             ],
-            "value": 9
+            "value": 8
            },
            {
             "dimension_values": [
@@ -1327,6 +1321,12 @@
            },
            {
             "dimension_values": [
+             "Caucaia, Ceará"
+            ],
+            "value": 5
+           },
+           {
+            "dimension_values": [
              "Cuiabá, Mato Grosso"
             ],
             "value": 6
@@ -1335,13 +1335,13 @@
             "dimension_values": [
              "Belo Horizonte, Minas Gerais"
             ],
-            "value": 30
+            "value": 28
            },
            {
             "dimension_values": [
              "Santo André, São Paulo (state)"
             ],
-            "value": 9
+            "value": 8
            },
            {
             "dimension_values": [
@@ -1365,7 +1365,7 @@
             "dimension_values": [
              "Belém, Pará"
             ],
-            "value": 12
+            "value": 13
            },
            {
             "dimension_values": [
@@ -2617,13 +2617,97 @@
   "erros": [
    {
     "pedido": "seguidores_por_dia",
-    "janela": "2026-12-02",
+    "janela": "2026-12-03",
     "erro": "(#100) The parameter since cannot be a timestamp greater than the value provided in the parameter until."
    }
   ]
  },
  "comentarios": {
   "porMidia": {
+   "17907754782362307": [
+    {
+     "texto": "Você sabia que a Lua estava se afastando? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-03T00:11:17+0000",
+     "respostas": []
+    }
+   ],
+   "18095195210242239": [
+    {
+     "texto": "🧲 Você sabia que o ponto fraco do campo magnético fica em cima do Brasil? Conta de onde você é 👇",
+     "curtidas": 0,
+     "quando": "2026-12-02T21:12:01+0000",
+     "respostas": []
+    }
+   ],
+   "18129178586017884": [
+    {
+     "texto": "Ficou alguma dúvida sobre cometas? Pergunta aqui que a gente responde 👇",
+     "curtidas": 0,
+     "quando": "2026-12-02T21:11:17+0000",
+     "respostas": []
+    }
+   ],
+   "17926753440452820": [
+    {
+     "texto": "☄️ Você daria uma segunda chance pra Philae? O que mais te surpreendeu? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-02T17:13:03+0000",
+     "respostas": []
+    }
+   ],
+   "18108911033456704": [
+    {
+     "texto": "Qual cor de céu você queria ver ao vivo: o preto da Lua ou o caramelo de Marte? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-02T17:12:23+0000",
+     "respostas": []
+    }
+   ],
+   "17956308036302250": [
+    {
+     "texto": "Você já foi aos Lençóis Maranhenses ou é sonho de viagem? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-02T17:12:00+0000",
+     "respostas": []
+    }
+   ],
+   "18205962046390032": [
+    {
+     "texto": "Já fez o teste da unha com a Lua? Conta como foi 👇",
+     "curtidas": 0,
+     "quando": "2026-12-02T17:11:30+0000",
+     "respostas": []
+    }
+   ],
+   "18122719063966753": [
+    {
+     "texto": "💥 Que nome você daria pra uma estrela que sobreviveu à própria explosão? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-02T11:11:21+0000",
+     "respostas": []
+    }
+   ],
+   "17915221863568377": [
+    {
+     "texto": "E eu pensando que era chuva a caminho",
+     "curtidas": 0,
+     "quando": "2026-12-02T12:31:54+0000",
+     "respostas": [
+      {
+       "texto": "Kkk faz sentido, Clóvis! ☁️ O nome engana: as Nuvens de Magalhães são duas galáxias vizinhas da nossa. E longe da cidade dá pra ver as duas a olho nu no céu do Brasil. Já viu alguma?",
+       "quando": "2026-12-02T20:05:46+0000",
+       "curtidas": 0
+      }
+     ]
+    },
+    {
+     "texto": "Você já viu a Nuvem de Magalhães a olho nu? De onde? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-02T10:26:14+0000",
+     "respostas": []
+    }
+   ],
    "17883990462544928": [
     {
      "texto": "☀️ Que horas o Sol se põe aí na sua cidade? Conta 👇",
@@ -5978,6 +6062,11 @@
        "texto": "@neuralupdate Será 😂😂😂",
        "quando": "2026-11-26T19:29:38+0000",
        "curtidas": 0
+      },
+      {
+       "texto": "Kkk pode confiar, Toninho! 😄 Hospital usa antimatéria todo dia no exame de PET.",
+       "quando": "2026-12-02T23:18:11+0000",
+       "curtidas": 0
       }
      ]
     },
@@ -6153,6 +6242,11 @@
        "texto": "@neuralupdate 380 mil anos luz foi detectado radiação cósmica de fundo em micro ondas ondas (\"primeira luz\") quando o universo esfriou o suficiente para que os fótons viajasse livremente e forem detectados pelo JAMES WEEB",
        "quando": "2026-11-26T15:10:55+0000",
        "curtidas": 0
+      },
+      {
+       "texto": "Isso mesmo, Marci! 👏 Só um detalhe: essa luz foi medida por satélites como o Planck. O Webb enxerga as primeiras galáxias, que vieram depois.",
+       "quando": "2026-12-02T23:23:54+0000",
+       "curtidas": 0
       }
      ]
     }
@@ -6191,6 +6285,16 @@
       {
        "texto": "@neuralupdate exatamente! A descrição do livro é sensacional!",
        "quando": "2026-11-26T15:48:43+0000",
+       "curtidas": 0
+      },
+      {
+       "texto": "É demais, Bruno! 📚 Já leu os outros dois livros da trilogia?",
+       "quando": "2026-12-02T23:54:18+0000",
+       "curtidas": 0
+      },
+      {
+       "texto": "@neuralupdate já sim. Estou relendo, inclusive.",
+       "quando": "2026-12-03T01:35:20+0000",
        "curtidas": 0
       }
      ]
@@ -6399,26 +6503,206 @@
  "nota": "ig_reels_avg_watch_time vem em milissegundos. Dividir pela duração do Reel dá a retenção média.",
  "itens": [
   {
+   "id": "17907754782362307",
+   "quando": "2026-12-03T00:11:12+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/Dgdz7irD9yY/",
+   "titulo": "A Lua está indo embora. Devagar, mas está.",
+   "legenda": "A Lua está indo embora. Devagar, mas está.\n\nTodo ano ela se afasta uns 3,8 centímetros da Terra. É mais ou menos a velocidade com que a sua unha cresce.\n\nComo a gente sabe disso com tanta precisão? Os astronautas das missões Apollo deixaram espelhos na superfície da Lua. Até hoje observatórios aqui na Terra disparam um laser nesses espelhos e cronometram quanto tempo a luz leva pra ir e voltar: um pouco mais de 2,5 segundos.\n\nE por que ela se afasta? Por causa das marés. A Lua puxa os oceanos, a Terra gira mais rápido que a Lua dá a volta, e esse \"empurra-empurra\" vai tirando um pouquinho de rotação da Terra e passando pra Lua, que sobe de órbita.\n\nO preço disso: o dia na Terra fica uns 2 milésimos de segundo mais comprido a cada século. Na época dos dinossauros, o dia tinha menos de 24 horas. 🌙\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 0,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 19,
+   "reach": 7,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "reposts": 0
+  },
+  {
+   "id": "18095195210242239",
+   "quando": "2026-12-02T21:11:55+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgdfYleCbcw/",
+   "titulo": "O escudo magnético da Terra é MAIS FRACO bem em cima do Brasil (e satélite dá pane aqui) 🧲",
+   "legenda": "O escudo magnético da Terra é MAIS FRACO bem em cima do Brasil (e satélite dá pane aqui) 🧲\n\nA Anomalia do Atlântico Sul é a região onde o campo magnético da Terra é mais fraco, entre a América do Sul e a África, com o centro sobre o Brasil e o Atlântico. Segundo a ESA (missão Swarm), de 1970 a 2020 a intensidade mínima ali caiu de cerca de 24.000 para 22.000 nanoteslas, e a região cresceu e anda uns 20 km por ano para oeste. Ali passa mais radiação na altura dos satélites: eles podem ter falhas, e o telescópio Hubble não faz observações enquanto cruza a anomalia. No chão não há efeito na saúde: a atmosfera continua protegendo.\n\n📤 Manda pra alguém que ia gostar de saber disso.\n\n📚 Fonte: ESA — \"Swarm probes weakening of Earth's magnetic field\" (missão Swarm); NASA — Hubble e a Anomalia do Atlântico Sul.\n\n#ciencia #brasil #espaco #neuralupdate",
+   "curtidas_campo": 2,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 196,
+   "reach": 154,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 15335,
+   "ig_reels_video_view_total_time": 2438371,
+   "reels_skip_rate": 55.3,
+   "reposts": 0
+  },
+  {
+   "id": "18129178586017884",
+   "quando": "2026-12-02T21:11:13+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DgdfV1gGySe/",
+   "titulo": "Essa é a cara de um cometa de verdade, fotografada a 23 quilômetros de distância.",
+   "legenda": "Essa é a cara de um cometa de verdade, fotografada a 23 quilômetros de distância.\n\nÉ o cometa 67P, uma pedra de gelo e poeira de uns 4 quilômetros, com o formato de um patinho de borracha: duas bolas grudadas por um \"pescoço\".\n\nQuem tirou a foto foi a sonda Rosetta, da Agência Espacial Europeia, no dia 29 de setembro de 2016. Ela passou dois anos acompanhando o cometa, e foi dela que saiu o robozinho Philae, o primeiro a pousar num cometa, em novembro de 2014.\n\nNo dia seguinte a essa foto, a Rosetta fez a última manobra: desceu devagar e pousou na superfície do cometa, de propósito, mandando imagens até o fim. A missão acabou ali.\n\nO 67P dá uma volta no Sol a cada 6 anos e meio. E a Rosetta continua lá, pousada nele, viajando junto até hoje. ☄️\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 ESA/Rosetta/MPS (câmera OSIRIS), via NASA\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 0,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 52,
+   "reach": 22,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "reposts": 0
+  },
+  {
+   "id": "17926753440452820",
+   "quando": "2026-12-02T17:12:56+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgdECCPBFOL/",
+   "titulo": "Uma sonda pousou num cometa e QUICOU duas vezes (e só foi achada 2 anos depois) ☄️",
+   "legenda": "Uma sonda pousou num cometa e QUICOU duas vezes (e só foi achada 2 anos depois) ☄️\n\nEm 12/11/2014, o módulo Philae, da missão Rosetta da ESA, desceu no cometa 67P/Churyumov-Gerasimenko. Os arpões que iam prender o módulo no chão não dispararam, e ele quicou: subiu a cerca de 1 km e só parou umas 2 horas depois, num lugar sombreado, perto de um penhasco. Sem sol nos painéis, a bateria durou umas 60 horas, o suficiente pra fazer a maior parte das medições previstas. Em 02/09/2016, a câmera da Rosetta achou o Philae encaixado numa fenda.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: ESA — Rosetta e Philae (pouso em 12/11/2014; Philae achado em 02/09/2016).\n\n#cometa #esa #aula #neuralupdate",
+   "curtidas_campo": 2,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 155,
+   "reach": 130,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 9980,
+   "ig_reels_video_view_total_time": 1347404,
+   "reels_skip_rate": 65.9,
+   "reposts": 0
+  },
+  {
+   "id": "18108911033456704",
+   "quando": "2026-12-02T17:12:20+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DgdEAU_miOM/",
+   "titulo": "A luz do Sol é branca. Então por que o céu é azul?",
+   "legenda": "A luz do Sol é branca. Então por que o céu é azul?\n\nA luz branca é uma mistura de todas as cores. Quando ela entra na atmosfera, bate nas moléculas do ar, e essas moléculas espalham muito mais a luz azul do que a vermelha. O azul acaba ricocheteando pra todo lado, e de qualquer direção que você olhe chega um pouco desse azul espalhado. O resultado é um céu inteiro azul.\n\nE no fim da tarde? Com o Sol baixo, a luz atravessa um caminho de ar muito mais comprido até chegar em você. No meio do caminho, quase todo o azul já foi espalhado pros lados. O que sobra é o laranja e o vermelho do pôr do Sol.\n\nNa Lua, que não tem ar, o céu é preto mesmo de dia, com o Sol brilhando no meio. Em Marte, que tem um ar fininho e cheio de poeira, acontece o contrário da Terra: o céu do dia é meio caramelo, e o pôr do Sol é azulado. 🌅\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 0,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 13,
+   "reach": 5,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "reposts": 0
+  },
+  {
+   "id": "17956308036302250",
+   "quando": "2026-12-02T17:11:56+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DgdD9XIGr7k/",
+   "titulo": "Isso não é neve. É o Maranhão visto da Estação Espacial Internacional.",
+   "legenda": "Isso não é neve. É o Maranhão visto da Estação Espacial Internacional.\n\nAs faixas brancas são as dunas dos Lençóis Maranhenses, no litoral norte do Brasil. As manchas escuras entre elas são lagoas de água doce. A foto foi feita em setembro de 2003 por um astronauta da Expedição 7, a uns 400 quilômetros de altura.\n\nO vento que sopra do Oceano Atlântico, vindo do leste, empurra a areia branca da praia pra dentro do continente e vai formando as dunas, uma atrás da outra.\n\nE as lagoas não são do mar: são água da chuva. No primeiro semestre chove muito por lá, a água fica presa entre as dunas e as lagoas enchem. Por isso o melhor jeito de ver os Lençóis cheios é no meio do ano.\n\nLá de cima, um dos lugares mais bonitos do Brasil parece um lençol amarrotado, que foi justamente o que deu o nome. 🌊\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA (tripulação da Expedição 7 da Estação Espacial Internacional)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 0,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 25,
+   "reach": 12,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "reposts": 0
+  },
+  {
+   "id": "18205962046390032",
+   "quando": "2026-12-02T17:11:26+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DgdD5vtGtCH/",
+   "titulo": "A Lua não fica maior quando está perto do horizonte. Ela só parece.",
+   "legenda": "A Lua não fica maior quando está perto do horizonte. Ela só parece.\n\nPode tirar uma foto dela nascendo, enorme e alaranjada, e outra umas horas depois, lá no alto. Com o mesmo zoom, as duas fotos mostram a Lua exatamente do mesmo tamanho. Na verdade, quando ela está no alto, fica até um tiquinho mais perto de você.\n\nO que muda é o seu cérebro. Perto do horizonte, a Lua aparece ao lado de prédios, morros e árvores, e o cérebro usa essas coisas como régua. No alto, sozinha no céu, ela não tem nada pra comparar.\n\nEsse efeito tem nome: ilusão da Lua. Ele já era discutido há uns 2 mil anos, na Grécia antiga, e até hoje os cientistas não fecharam uma explicação única pra ele.\n\nUm teste fácil: na próxima Lua grandona no horizonte, estica o braço e cobre ela com a unha do dedo mindinho. Depois faz o mesmo quando ela estiver no alto. A unha cobre igualzinho. 🌕\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 0,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 19,
+   "reach": 10,
+   "likes": 0,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 1,
+   "reposts": 0
+  },
+  {
+   "id": "18122719063966753",
+   "quando": "2026-12-02T11:11:16+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgcapO9zgcM/",
+   "titulo": "Uma estrela EXPLODIU e sobreviveu à própria explosão (numa galáxia do céu do sul) 💥",
+   "legenda": "Uma estrela EXPLODIU e sobreviveu à própria explosão (numa galáxia do céu do sul) 💥\n\nA supernova SN 2024vjm, na galáxia NGC 6744 (constelação do Pavão, no céu do sul), a mais de 30 milhões de anos-luz, foi uma das mais fracas já vistas. Segundo o estudo publicado na Nature Astronomy em 26/11/2026, a anã branca que explodiu expulsou só uns 10% da própria massa e sobreviveu. A explosão foi vista pelo BlackGEM, no Observatório de La Silla, no Chile; o telescópio Euclid tinha fotografado a região uns 11 meses antes. Para os autores, o caso liga as supernovas do tipo Ia e as novas como extremos de uma mesma família.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: Zimmerman et al., Nature Astronomy (26/11/2026), Instituto Weizmann; reportagem Space.com (30/11/2026).\n\n#supernova #estrelas #astronomia #neuralupdate",
+   "curtidas_campo": 5,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 160,
+   "reach": 139,
+   "likes": 5,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 6,
+   "ig_reels_avg_watch_time": 8748,
+   "ig_reels_video_view_total_time": 1277340,
+   "reels_skip_rate": 57.1,
+   "reposts": 0
+  },
+  {
+   "id": "17915221863568377",
+   "quando": "2026-12-02T10:26:10+0000",
+   "tipo": "FEED",
+   "link": "https://www.instagram.com/p/DgcVhfEEUl4/",
+   "titulo": "Essa mancha azul-clara embaixo da imagem é um rastro. E quem deixou esse rastro é uma galáxia que dá pra ver a olho nu do Brasil.",
+   "legenda": "Essa mancha azul-clara embaixo da imagem é um rastro. E quem deixou esse rastro é uma galáxia que dá pra ver a olho nu do Brasil.\n\nA imagem é um mapa das estrelas mais distantes que cercam a Via Láctea, numa região chamada halo, entre 200 mil e 325 mil anos-luz do centro da nossa galáxia. Ele foi montado com dados de dois telescópios espaciais: o Gaia, da Agência Espacial Europeia, e o WISE, da NASA.\n\nO azul mais claro mostra onde tem mais estrelas. E o que apareceu foi uma esteira, como a de um barco: a Grande Nuvem de Magalhães, uma galáxia menor que gira em volta da nossa, arrasta as estrelas do halo enquanto passa.\n\nEla é tão pesada que chega a puxar o disco da Via Láctea um pouco pro lado. E um dia vai se fundir com a gente.\n\nQuem mora no Sul e no Sudeste consegue ver a Grande Nuvem de Magalhães num céu bem escuro, longe da cidade: parece um pedacinho de nuvem parado perto do horizonte sul, que não sai do lugar quando as nuvens de verdade passam. 🌌\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/ESA/JPL-Caltech/Conroy et al. 2021 (dados do Gaia e do WISE)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
+   "curtidas_campo": 1,
+   "comentarios_campo": 3,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
+   "views": 43,
+   "reach": 26,
+   "likes": 1,
+   "comments": 3,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 5,
+   "reposts": 1
+  },
+  {
    "id": "17883990462544928",
    "quando": "2026-12-01T21:11:12+0000",
    "tipo": "REELS",
    "link": "https://www.instagram.com/reel/Dga6gVXTOcs/",
    "titulo": "O dia mais LONGO do ano vem aí, e no Sul ele tem quase 2 HORAS a mais que em Manaus ☀️",
    "legenda": "O dia mais LONGO do ano vem aí, e no Sul ele tem quase 2 HORAS a mais que em Manaus ☀️\n\nO solstício de dezembro cai na segunda, 21/12/2026, às 17h50 (Brasília). Nesse dia, Porto Alegre tem 14h05 de Sol (nasce 5h20, se põe 19h25); São Paulo, 13h36 (5h16 às 18h52); e Manaus, perto do Equador, 12h18 — quase igual ao ano inteiro. A diferença vem da inclinação do eixo da Terra (23,4°): em dezembro o hemisfério sul fica virado pro Sol, e quanto mais longe do Equador, mais longo o caminho do Sol no céu. Em junho inverte: Porto Alegre fica com 10h13 de Sol.\n\n📤 Manda pra alguém que ia gostar de saber disso.\n\n📚 Cálculo (astronomy-engine): nascer e pôr do Sol em 21/12/2026 e 21/06/2026 para Porto Alegre, São Paulo e Manaus; solstício em 21/12/2026 20:50 UTC.\n\n#solsticio #verao #astronomia #neuralupdate",
-   "curtidas_campo": 0,
+   "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 120,
-   "reach": 107,
-   "likes": 0,
+   "views": 130,
+   "reach": 112,
+   "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 69026,
-   "ig_reels_video_view_total_time": 7316861,
-   "reels_skip_rate": 69.8,
-   "reposts": 0
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 65950,
+   "ig_reels_video_view_total_time": 7452436,
+   "reels_skip_rate": 69,
+   "reposts": 1
   },
   {
    "id": "18131184722472858",
@@ -6430,16 +6714,16 @@
    "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 80,
-   "reach": 70,
+   "views": 128,
+   "reach": 110,
    "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 13405,
-   "ig_reels_video_view_total_time": 924977,
-   "reels_skip_rate": 40.6,
+   "ig_reels_avg_watch_time": 12617,
+   "ig_reels_video_view_total_time": 1425769,
+   "reels_skip_rate": 38.9,
    "reposts": 0
   },
   {
@@ -6449,19 +6733,19 @@
    "link": "https://www.instagram.com/reel/DgZ11sgAVD_/",
    "titulo": "Um buraco negro de 360 MILHÕES de sóis já existia quando o universo era um bebê 🕳️",
    "legenda": "Um buraco negro de 360 MILHÕES de sóis já existia quando o universo era um bebê 🕳️\n\nO telescópio espacial Euclid, da ESA, achou o quasar mais distante já visto: J1504+6252, apelidado de Dún Aonghasa (um forte de pedra na Irlanda). A luz saiu de lá há cerca de 13,1 bilhões de anos, quando o universo tinha só 630 milhões de anos, 5% da idade atual (redshift 8,13). O James Webb mediu o buraco negro que o alimenta: uns 360 milhões de vezes a massa do Sol. Ele come devagar, o que, segundo a ESA, põe pressão nas teorias de como os primeiros buracos negros cresceram tão rápido. O recorde anterior era do próprio Euclid, de julho, e foi batido por 40 milhões de anos.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: ESA — \"Euclid breaks own quasar record by 40 million years\" (24/11/2026); J. Wolf et al., \"Euclid: Discovery of a quasar at z = 8.13 hosting a 360-million solar-mass black hole\", Astronomy & Astrophysics (24/11/2026), DOI 10.1051/0004-6361/202662243.\n\n#buraconegro #quasar #astronomia #neuralupdate",
-   "curtidas_campo": 5,
+   "curtidas_campo": 6,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 268,
-   "reach": 213,
-   "likes": 5,
+   "views": 285,
+   "reach": 225,
+   "likes": 6,
    "comments": 1,
    "shares": 0,
    "saved": 1,
-   "total_interactions": 7,
-   "ig_reels_avg_watch_time": 11787,
-   "ig_reels_video_view_total_time": 2722841,
-   "reels_skip_rate": 51.9,
+   "total_interactions": 8,
+   "ig_reels_avg_watch_time": 11960,
+   "ig_reels_video_view_total_time": 2918298,
+   "reels_skip_rate": 53.5,
    "reposts": 0
   },
   {
@@ -6474,16 +6758,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 26,
-   "reach": 18,
+   "views": 30,
+   "reach": 19,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 10967,
-   "ig_reels_video_view_total_time": 208375,
-   "reels_skip_rate": 52.6,
+   "ig_reels_avg_watch_time": 14774,
+   "ig_reels_video_view_total_time": 310270,
+   "reels_skip_rate": 52.4,
    "reposts": 0
   },
   {
@@ -6496,16 +6780,16 @@
    "curtidas_campo": 5,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 205,
-   "reach": 179,
+   "views": 210,
+   "reach": 182,
    "likes": 5,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 8710,
-   "ig_reels_video_view_total_time": 1646359,
-   "reels_skip_rate": 56.6,
+   "ig_reels_avg_watch_time": 8733,
+   "ig_reels_video_view_total_time": 1685602,
+   "reels_skip_rate": 56,
    "reposts": 0
   },
   {
@@ -6518,16 +6802,16 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 102,
-   "reach": 84,
+   "views": 103,
+   "reach": 85,
    "likes": 0,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 1,
-   "ig_reels_avg_watch_time": 10986,
-   "ig_reels_video_view_total_time": 988769,
-   "reels_skip_rate": 53.3,
+   "ig_reels_avg_watch_time": 11290,
+   "ig_reels_video_view_total_time": 1027407,
+   "reels_skip_rate": 52.7,
    "reposts": 0
   },
   {
@@ -6578,16 +6862,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 59,
-   "reach": 49,
+   "views": 61,
+   "reach": 50,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 7577,
-   "ig_reels_video_view_total_time": 401588,
-   "reels_skip_rate": 50,
+   "ig_reels_avg_watch_time": 8103,
+   "ig_reels_video_view_total_time": 437579,
+   "reels_skip_rate": 49.1,
    "reposts": 0
   },
   {
@@ -6600,8 +6884,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 50,
-   "reach": 17,
+   "views": 52,
+   "reach": 18,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6619,16 +6903,16 @@
    "curtidas_campo": 5,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 162,
-   "reach": 141,
+   "views": 163,
+   "reach": 142,
    "likes": 5,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 10977,
-   "ig_reels_video_view_total_time": 1624621,
-   "reels_skip_rate": 54.7,
+   "ig_reels_avg_watch_time": 11042,
+   "ig_reels_video_view_total_time": 1645325,
+   "reels_skip_rate": 54.4,
    "reposts": 0
   },
   {
@@ -6698,16 +6982,16 @@
    "curtidas_campo": 5,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 166,
-   "reach": 145,
+   "views": 167,
+   "reach": 146,
    "likes": 5,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 6,
-   "ig_reels_avg_watch_time": 14396,
-   "ig_reels_video_view_total_time": 2159493,
-   "reels_skip_rate": 56.7,
+   "ig_reels_avg_watch_time": 14522,
+   "ig_reels_video_view_total_time": 2192834,
+   "reels_skip_rate": 56.3,
    "reposts": 0
   },
   {
@@ -6774,19 +7058,19 @@
    "link": "https://www.instagram.com/reel/DgLdtciKfXf/",
    "titulo": "Procurou o CRUZEIRO DO SUL hoje e NÃO achou? Ele não sumiu (só muda de hora) ✝️",
    "legenda": "Procurou o CRUZEIRO DO SUL hoje e NÃO achou? Ele não sumiu (só muda de hora) ✝️\n\nEm novembro, no começo da noite, o Cruzeiro do Sul fica abaixo do horizonte, no sul, pra quem está em São Paulo e boa parte do Brasil. Ele começa a aparecer perto da meia-noite, deitado, e às 4h da manhã já está alto (uns 33°). Em abril é o contrário: ele já aparece alto logo que escurece.\n\n📤 Manda pra alguém que ia gostar de saber disso.\n\n📚 Posições calculadas (astronomy-engine) para São Paulo em 25 e 26/11/2026: Acrux a −2,5° às 20h30, a ~8° à 0h e a ~33° às 4h.\n\n#cruzeirodosul #ceu #astronomia #neuralupdate",
-   "curtidas_campo": 2,
+   "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 125,
-   "reach": 110,
-   "likes": 2,
+   "views": 127,
+   "reach": 111,
+   "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 3,
-   "ig_reels_avg_watch_time": 6483,
-   "ig_reels_video_view_total_time": 732691,
-   "reels_skip_rate": 73.5,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 6566,
+   "ig_reels_video_view_total_time": 748557,
+   "reels_skip_rate": 72.8,
    "reposts": 0
   },
   {
@@ -6818,16 +7102,16 @@
    "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 137,
-   "reach": 123,
+   "views": 139,
+   "reach": 124,
    "likes": 4,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 7360,
-   "ig_reels_video_view_total_time": 912714,
-   "reels_skip_rate": 45.2,
+   "ig_reels_avg_watch_time": 7587,
+   "ig_reels_video_view_total_time": 948391,
+   "reels_skip_rate": 44.8,
    "reposts": 0
   },
   {
@@ -6897,16 +7181,16 @@
    "curtidas_campo": 7,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 144,
-   "reach": 120,
+   "views": 145,
+   "reach": 121,
    "likes": 7,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 10299,
-   "ig_reels_video_view_total_time": 1308017,
-   "reels_skip_rate": 57.5,
+   "ig_reels_avg_watch_time": 10424,
+   "ig_reels_video_view_total_time": 1334378,
+   "reels_skip_rate": 57,
    "reposts": 0
   },
   {
@@ -6976,16 +7260,16 @@
    "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 160,
-   "reach": 122,
+   "views": 161,
+   "reach": 123,
    "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 12095,
-   "ig_reels_video_view_total_time": 1560279,
-   "reels_skip_rate": 59.7,
+   "ig_reels_avg_watch_time": 12181,
+   "ig_reels_video_view_total_time": 1583598,
+   "reels_skip_rate": 59.2,
    "reposts": 1
   },
   {
@@ -7017,16 +7301,16 @@
    "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 102,
-   "reach": 86,
+   "views": 103,
+   "reach": 87,
    "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 8288,
-   "ig_reels_video_view_total_time": 737710,
-   "reels_skip_rate": 59.6,
+   "ig_reels_avg_watch_time": 8403,
+   "ig_reels_video_view_total_time": 756305,
+   "reels_skip_rate": 58.9,
    "reposts": 0
   },
   {
@@ -7096,16 +7380,16 @@
    "curtidas_campo": 8,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 250,
-   "reach": 215,
+   "views": 251,
+   "reach": 216,
    "likes": 8,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 11171,
-   "ig_reels_video_view_total_time": 2513627,
-   "reels_skip_rate": 48.4,
+   "ig_reels_avg_watch_time": 11127,
+   "ig_reels_video_view_total_time": 2514894,
+   "reels_skip_rate": 48.7,
    "reposts": 0
   },
   {
@@ -7175,16 +7459,16 @@
    "curtidas_campo": 8,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 232,
-   "reach": 185,
+   "views": 233,
+   "reach": 186,
    "likes": 8,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 10161,
-   "ig_reels_video_view_total_time": 2042434,
-   "reels_skip_rate": 60,
+   "ig_reels_avg_watch_time": 10148,
+   "ig_reels_video_view_total_time": 2050021,
+   "reels_skip_rate": 59.7,
    "reposts": 0
   },
   {
@@ -7216,16 +7500,16 @@
    "curtidas_campo": 8,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 212,
-   "reach": 177,
+   "views": 213,
+   "reach": 178,
    "likes": 8,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 18984,
-   "ig_reels_video_view_total_time": 3645025,
-   "reels_skip_rate": 50.3,
+   "ig_reels_avg_watch_time": 18929,
+   "ig_reels_video_view_total_time": 3653394,
+   "reels_skip_rate": 50,
    "reposts": 0
   },
   {
@@ -7295,16 +7579,16 @@
    "curtidas_campo": 8,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 270,
-   "reach": 226,
+   "views": 271,
+   "reach": 227,
    "likes": 8,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 11603,
-   "ig_reels_video_view_total_time": 2773248,
-   "reels_skip_rate": 50.8,
+   "ig_reels_avg_watch_time": 11558,
+   "ig_reels_video_view_total_time": 2774134,
+   "reels_skip_rate": 51,
    "reposts": 0
   },
   {
@@ -7374,16 +7658,16 @@
    "curtidas_campo": 5,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 157,
-   "reach": 133,
+   "views": 158,
+   "reach": 134,
    "likes": 5,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 7880,
-   "ig_reels_video_view_total_time": 1158368,
-   "reels_skip_rate": 61.6,
+   "ig_reels_avg_watch_time": 7833,
+   "ig_reels_video_view_total_time": 1159391,
+   "reels_skip_rate": 61.9,
    "reposts": 1
   },
   {
@@ -14009,15 +14293,15 @@
    "titulo": "Antimatéria deveria existir na mesma quantidade que a matéria, e não existe. AULA da escola Universo do Zero. No começo, cada partícula nasc",
    "legenda": "Antimatéria deveria existir na mesma quantidade que a matéria, e não existe. AULA da escola Universo do Zero. No começo, cada partícula nascia junto com sua antipartícula, e as duas se aniquilavam ao se encontrar. Sobrou uma pequena diferença a favor da matéria, e tudo que existe hoje é esse resto.\n\n📩 Manda pra quem acha que antimatéria é invenção de ficção científica.\n\n📚 Gosta desses assuntos? O primeiro mês do Kindle Unlimited é grátis (depois vira assinatura paga, e dá pra cancelar antes de acabar o mês) — link na bio.\n\n🎥 As aulas e os documentários completos ficam no nosso canal do YouTube: Neural Update.\n\n#antimatéria #cosmologia #neuralupdate",
    "curtidas_campo": 78,
-   "comentarios_campo": 4,
+   "comentarios_campo": 5,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 1256,
    "reach": 977,
    "likes": 78,
-   "comments": 4,
+   "comments": 5,
    "shares": 7,
    "saved": 8,
-   "total_interactions": 102,
+   "total_interactions": 103,
    "ig_reels_avg_watch_time": 16550,
    "ig_reels_video_view_total_time": 16980686,
    "reels_skip_rate": 37.6,
@@ -14933,15 +15217,15 @@
    "titulo": "São quasares: buracos negros gigantes devorando matéria com tanta violência que brilham mais que galáxias inteiras. Astrônomos localizaram 3",
    "legenda": "São quasares: buracos negros gigantes devorando matéria com tanta violência que brilham mais que galáxias inteiras. Astrônomos localizaram 31 de uma vez, e dois deles são os mais antigos já vistos — a luz saiu quando o universo tinha apenas 670 milhões de anos. O que ninguém explica é o tamanho: buracos negros levam bilhões de anos para engordar assim.\n\n🔭 Segue o @neuralupdate pra não perder — ciência de verdade, sem enrolação.\n\n#quasar #buraconegro #astronomia #ciência #neuralupdate",
    "curtidas_campo": 94,
-   "comentarios_campo": 3,
+   "comentarios_campo": 4,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 1546,
    "reach": 1162,
    "likes": 94,
-   "comments": 3,
+   "comments": 4,
    "shares": 1,
    "saved": 9,
-   "total_interactions": 111,
+   "total_interactions": 112,
    "ig_reels_avg_watch_time": 15622,
    "ig_reels_video_view_total_time": 18903103,
    "reels_skip_rate": 42.4,
@@ -14977,18 +15261,18 @@
    "titulo": "Einstein chamou de \"ação fantasmagórica à distância\" e passou a vida tentando provar que era erro. Você separa duas partículas emaranhadas, ",
    "legenda": "Einstein chamou de \"ação fantasmagórica à distância\" e passou a vida tentando provar que era erro. Você separa duas partículas emaranhadas, manda uma pro outro lado do planeta, e mede: no instante da medida, a outra assume o estado oposto. Sem sinal, sem espera.\n\nEm 2022 o Nobel de Física foi para quem provou que ele estava errado. A realidade não é local.\n\n📕 O ebook \"O Lado Sombrio do Universo\" — 21 fenômenos ilustrados, 7 dias de garantia. Link na bio.\n\n#emaranhamento #fisicaquantica #einstein #ciência #universo #neuralupdate",
    "curtidas_campo": 61,
-   "comentarios_campo": 5,
+   "comentarios_campo": 7,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1811,
+   "views": 1812,
    "reach": 1432,
    "likes": 61,
-   "comments": 5,
+   "comments": 7,
    "shares": 2,
    "saved": 8,
-   "total_interactions": 78,
-   "ig_reels_avg_watch_time": 24909,
-   "ig_reels_video_view_total_time": 36691885,
-   "reels_skip_rate": 30.1,
+   "total_interactions": 80,
+   "ig_reels_avg_watch_time": 24910,
+   "ig_reels_video_view_total_time": 36718383,
+   "reels_skip_rate": 30,
    "reposts": 2
   },
   {
