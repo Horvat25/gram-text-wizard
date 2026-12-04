@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-03T11:07:22.189Z",
+ "gerado_em": "2026-12-04T17:50:23.247Z",
  "contas_lidas": 7,
  "contas_invalidas": [
   "canaldoschwarza: Invalid user id",
@@ -14,19 +14,19 @@
    "usuario": "spacetoday",
    "grupo": "astronomia-grande",
    "ok": true,
-   "seguidores": 2567644,
+   "seguidores": 2567406,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
    "comentarios_por_curtida_com_pedido": null,
-   "comentarios_por_curtida_sem_pedido": 0.014,
+   "comentarios_por_curtida_sem_pedido": 0.015,
    "melhores_pedidos": []
   },
   {
    "usuario": "cienciatododia",
    "grupo": "ciencia-grande",
    "ok": true,
-   "seguidores": 17719,
+   "seguidores": 17720,
    "posts_lidos": 0,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -44,24 +44,13 @@
    "usuario": "olhardigital",
    "grupo": "ciencia-tech",
    "ok": true,
-   "seguidores": 593824,
+   "seguidores": 594084,
    "posts_lidos": 50,
-   "pct_posts_pedindo": 0.02,
+   "pct_posts_pedindo": 0,
    "palavras": {},
-   "comentarios_por_curtida_com_pedido": 0.026,
-   "comentarios_por_curtida_sem_pedido": 0.03,
-   "melhores_pedidos": [
-    {
-     "quando": "2026-12-01",
-     "tipo": "REELS",
-     "pede": true,
-     "palavra": null,
-     "trecho": "Bernardo Miura, Chief of Staff da Vetto AI, comenta o recente apagão da Microsoft e explica como a concentração de serviços em poucas empres",
-     "comentarios": 1,
-     "curtidas": 39,
-     "link": "https://www.instagram.com/reel/DgaUZecO3iA/"
-    }
-   ]
+   "comentarios_por_curtida_com_pedido": null,
+   "comentarios_por_curtida_sem_pedido": 0.041,
+   "melhores_pedidos": []
   },
   {
    "usuario": "achadinhospromo15",
@@ -157,7 +146,7 @@
    "usuario": "intrinseca",
    "grupo": "livros",
    "ok": true,
-   "seguidores": 1059222,
+   "seguidores": 1059308,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -169,125 +158,126 @@
  "hashtags": [
   {
    "hashtag": "achadinhos",
+   "ok": false,
+   "erro": "Please reduce the amount of data you're asking for, then retry your request"
+  },
+  {
+   "hashtag": "achadinhosdashopee",
    "ok": true,
    "posts": 10,
-   "pct_pedindo": 0.8,
+   "pct_pedindo": 0.7,
    "palavras": {
+    "EMBALAGEM": 1,
     "QUERO": 2,
-    "EU": 2,
-    "BOLSA": 1
+    "EU": 2
    },
-   "comentarios_por_curtida_com_pedido": 0.744,
-   "comentarios_por_curtida_sem_pedido": 0.293,
+   "comentarios_por_curtida_com_pedido": 0.683,
+   "comentarios_por_curtida_sem_pedido": 0.073,
    "melhores_pedidos": [
+    {
+     "pede": true,
+     "palavra": "EMBALAGEM",
+     "trecho": "💬Comenta EMBALAGEM que envio o link na hora ♥️",
+     "comentarios": 5115,
+     "curtidas": 3090,
+     "link": "https://www.instagram.com/p/Dfmxanem1Q5/"
+    },
+    {
+     "pede": true,
+     "palavra": "QUERO",
+     "trecho": "‼️Quer o link? Comente “QUERO” para receber o link no direct. ",
+     "comentarios": 4782,
+     "curtidas": 10068,
+     "link": "https://www.instagram.com/p/DUI83tTjk8o/"
+    },
     {
      "pede": true,
      "palavra": null,
      "trecho": "",
-     "comentarios": 9211,
-     "curtidas": 22239,
-     "link": "https://www.instagram.com/p/DgFRvwhGGVV/"
-    },
-    {
-     "pede": true,
-     "palavra": "EU",
-     "trecho": "COMENTA “EU QUERO “ PARA RECEBER O LINK 💗",
-     "comentarios": 2900,
-     "curtidas": 2632,
-     "link": "https://www.instagram.com/p/Df22ryzHzNI/"
+     "comentarios": 3178,
+     "curtidas": 2716,
+     "link": "https://www.instagram.com/p/DcuHB0RjHk7/"
     },
     {
      "pede": true,
      "palavra": "QUERO",
-     "trecho": "Comenta QUERO que eu te mando o link do nosso grupo VIP! 💗",
-     "comentarios": 1832,
-     "curtidas": 1550,
-     "link": "https://www.instagram.com/p/Dfj5sueG_cc/"
-    },
-    {
-     "pede": true,
-     "palavra": "QUERO",
-     "trecho": "Comenta QUERO que eu te envio os links de todos os looks com cupom pra aproveitar os descontos! 🛍️",
-     "comentarios": 1718,
-     "curtidas": 1530,
-     "link": "https://www.instagram.com/p/DgbB5tjGmWH/"
+     "trecho": "VIRALIZADOS por aqui ✨ comenta QUERO que te mando amiga 🩷",
+     "comentarios": 2707,
+     "curtidas": null,
+     "link": "https://www.instagram.com/p/DfKUExxFoih/"
     },
     {
      "pede": true,
      "palavra": null,
-     "trecho": "Eu amo garimpar na shopee_br e desde que me mudei, achei muita coisa linda de decor por lá! Vocês vivem me pedindo link, então reuni tudo em duas listas, quem q",
-     "comentarios": 955,
-     "curtidas": 1867,
-     "link": "https://www.instagram.com/p/Dfk1DiUoLsj/"
+     "trecho": "Quer conferir o preço e o frete na Shopee? Comente **QUERO** ou deixe um emoji 💛 que eu te mando o link no direct.",
+     "comentarios": 648,
+     "curtidas": 1056,
+     "link": "https://www.instagram.com/p/DgTeyEPETFS/"
     },
     {
      "pede": true,
      "palavra": "EU",
-     "trecho": "Comente “EU QUERO” que eu envio o link para você também experimentar.",
-     "comentarios": 838,
-     "curtidas": 2817,
-     "link": "https://www.instagram.com/p/Dfpwde3ILKW/"
+     "trecho": "Se quiserem o link de algum produto, comente “EU QUERO” que eu te envio o link!✨",
+     "comentarios": 265,
+     "curtidas": 1603,
+     "link": "https://www.instagram.com/p/DRpdC7mgC0D/"
     },
     {
      "pede": true,
-     "palavra": "BOLSA",
-     "trecho": "🐱 Comente BOLSA e eu te envio os links por direct! ☕💙",
-     "comentarios": 786,
-     "curtidas": 1116,
-     "link": "https://www.instagram.com/p/DfpENL-lQ5I/"
-    },
-    {
-     "pede": true,
-     "palavra": null,
-     "trecho": "​C0mente \"PRAIA\" que te envio o link direto no seu direct com o desconto aplicado! 🛒👇",
-     "comentarios": 549,
-     "curtidas": 884,
-     "link": "https://www.instagram.com/p/Df-YyVNFq14/"
+     "palavra": "EU",
+     "trecho": "Se você também ama deixar seu cantinho mais lindo, me fala aqui que eu te envio o link desses achadinhos! 💖 Comenta “EU QUERO” e já te passo! ",
+     "comentarios": 39,
+     "curtidas": 2116,
+     "link": "https://www.instagram.com/p/DJz-oYoyrnz/"
     }
    ]
-  },
-  {
-   "hashtag": "achadinhosdashopee",
-   "ok": false,
-   "erro": "Please reduce the amount of data you're asking for, then retry your request"
   },
   {
    "hashtag": "achadosshopee",
    "ok": true,
    "posts": 10,
-   "pct_pedindo": 0.5,
+   "pct_pedindo": 0.6,
    "palavras": {
     "LINK": 1,
     "CASA": 1,
     "TERMÔMETRO": 1,
     "AQUI": 1,
-    "CONFORTO": 1
+    "CONFORTO": 1,
+    "QUERO": 1
    },
-   "comentarios_por_curtida_com_pedido": 0.671,
-   "comentarios_por_curtida_sem_pedido": 0.005,
+   "comentarios_por_curtida_com_pedido": 0.799,
+   "comentarios_por_curtida_sem_pedido": 0.538,
    "melhores_pedidos": [
     {
      "pede": true,
      "palavra": "LINK",
      "trecho": "Comenta LINK que envio 🤍",
-     "comentarios": 11153,
-     "curtidas": 15539,
+     "comentarios": 11157,
+     "curtidas": 15541,
      "link": "https://www.instagram.com/p/DdFJBBNlish/"
     },
     {
      "pede": true,
      "palavra": "CASA",
      "trecho": "Já siga casadeliso pra ficar por dentro de tudo e comenta “CASA” que te envio os Links (tem que seguir o perfil pra receber direitinho) ✨",
-     "comentarios": 2782,
+     "comentarios": 2784,
      "curtidas": 7091,
      "link": "https://www.instagram.com/p/DeUWbMrkZJ-/"
     },
     {
      "pede": true,
+     "palavra": "QUERO",
+     "trecho": "Se quiser os links, tamanhos e cupons, comente “QUERO” ✨",
+     "comentarios": 1740,
+     "curtidas": 1214,
+     "link": "https://www.instagram.com/p/DX9uFf1DurH/"
+    },
+    {
+     "pede": true,
      "palavra": "CONFORTO",
      "trecho": "Comente CONFORTO que eu te mando os links no direct 👇",
-     "comentarios": 1549,
-     "curtidas": 921,
+     "comentarios": 1579,
+     "curtidas": 936,
      "link": "https://www.instagram.com/p/DgF0oZ3kX9w/"
     },
     {
@@ -329,24 +319,8 @@
   },
   {
    "hashtag": "astronomia",
-   "ok": true,
-   "posts": 10,
-   "pct_pedindo": 0.1,
-   "palavras": {
-    "EU": 1
-   },
-   "comentarios_por_curtida_com_pedido": 0.03,
-   "comentarios_por_curtida_sem_pedido": 0.016,
-   "melhores_pedidos": [
-    {
-     "pede": true,
-     "palavra": "EU",
-     "trecho": "Às vezes, a gente se preocupa tanto com o amanhã que acaba esquecendo de admirar o que está diante dos nossos olhos.",
-     "comentarios": 323,
-     "curtidas": 10599,
-     "link": "https://www.instagram.com/p/Df3PpEToL6b/"
-    }
-   ]
+   "ok": false,
+   "erro": "Please reduce the amount of data you're asking for, then retry your request"
   },
   {
    "hashtag": "livros",
@@ -356,14 +330,14 @@
    "palavras": {
     "LIVRO": 2
    },
-   "comentarios_por_curtida_com_pedido": 0.393,
-   "comentarios_por_curtida_sem_pedido": 0.545,
+   "comentarios_por_curtida_com_pedido": 0.391,
+   "comentarios_por_curtida_sem_pedido": 0.493,
    "melhores_pedidos": [
     {
      "pede": true,
      "palavra": null,
      "trecho": "Quanto mais você comentar, tem mais chances de ganhar! ",
-     "comentarios": 3133,
+     "comentarios": 3203,
      "curtidas": null,
      "link": "https://www.instagram.com/p/DgVHx5GRBin/"
     },
@@ -371,16 +345,16 @@
      "pede": true,
      "palavra": "LIVRO",
      "trecho": "Comenta LIVRO que eu te envio no DM.",
-     "comentarios": 410,
-     "curtidas": 844,
+     "comentarios": 419,
+     "curtidas": 869,
      "link": "https://www.instagram.com/p/DgDzTmVo5m9/"
     },
     {
      "pede": true,
      "palavra": "LIVRO",
      "trecho": "Comenta LIVRO pra receber o link ou clica no link da Bio. Te espero lá 💕",
-     "comentarios": 286,
-     "curtidas": 952,
+     "comentarios": 302,
+     "curtidas": 1006,
      "link": "https://www.instagram.com/p/DgLD2PlGs3B/"
     }
    ]
