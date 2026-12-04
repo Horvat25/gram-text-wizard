@@ -103,7 +103,10 @@ jobs:
       - name: Testar roteador ROTINA do YouTube
         continue-on-error: true
         run: node publicador/responde-rotina-youtube.test.mjs
+      # 04/12/2026: Rotina que Paga parado (decisão do Marcelo). Comentário ROTINA não ganha mais resposta automática
+      # (responder na mão, como comentário normal). Este passo não manda mais o pitch do RQP.
       - name: Responder ROTINA nos comentarios do YouTube
+        if: false
         continue-on-error: true
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}

@@ -8,11 +8,8 @@ name: Contagem ROTINA
 # Horários (BRT 12h, 18h e 22h = 15:00Z, 21:00Z e 01:00Z). O cron do GitHub atrasa; a linha grava
 # a hora real. Vale de 16 a 22/10/2026: depois disso, desligar este workflow.
 
+# 04/12/2026: Rotina que Paga parado (decisão do Marcelo). Cron desligado; roda só manual.
 on:
-  schedule:
-    - cron: '0 15 * * *'
-    - cron: '0 21 * * *'
-    - cron: '0 1 * * *'
   workflow_dispatch:
 
 concurrency:
