@@ -1,5 +1,5 @@
 {
-  "em": "2026-12-04T05:52:51.309Z",
+  "em": "2026-12-04T14:41:10.640Z",
   "agendados": [
     {
       "id": "962589380261249_122163435921153806",
@@ -50,19 +50,24 @@
       "id": "962589380261249_122163434943153806",
       "quando": "2026-12-04T18:30:00.000Z",
       "inicio": "Já reparou que a Lua mostra sempre o mesmo \"rosto\""
-    },
-    {
-      "id": "962589380261249_122163434883153806",
-      "quando": "2026-12-04T14:00:00.000Z",
-      "inicio": "Essa é a Nebulosa Cabeça de Cavalo. E ela fica bem"
-    },
-    {
-      "id": "962589380261249_122163434835153806",
-      "quando": "2026-12-04T10:00:00.000Z",
-      "inicio": "O Sol não é amarelo. A luz dele é branca.\n\nEle sol"
     }
   ],
   "ultimos_publicados": [
+    {
+      "id": "962589380261249_122163434883153806",
+      "quando": "2026-12-04T14:00:00+0000",
+      "inicio": "Essa é a Nebulosa Cabeça de Cavalo. E ela fica bem"
+    },
+    {
+      "id": "962589380261249_122163734523153806",
+      "quando": "2026-12-04T11:13:39+0000",
+      "inicio": "Uma nave da NASA passou RASPANDO no Sol pela 30ª v"
+    },
+    {
+      "id": "962589380261249_122163434835153806",
+      "quando": "2026-12-04T10:00:04+0000",
+      "inicio": "O Sol não é amarelo. A luz dele é branca.\n\nEle sol"
+    },
     {
       "id": "962589380261249_122163424791153806",
       "quando": "2026-12-03T22:30:00+0000",
@@ -107,21 +112,6 @@
       "id": "962589380261249_122163424215153806",
       "quando": "2026-12-03T10:00:03+0000",
       "inicio": "Daqui a um mês, a Terra vai passar no ponto da órb"
-    },
-    {
-      "id": "962589380261249_122163422343153806",
-      "quando": "2026-12-03T02:00:30+0000",
-      "inicio": "Não é a SOMBRA da Terra que faz as fases da Lua 🌓"
-    },
-    {
-      "id": "962589380261249_122163422235153806",
-      "quando": "2026-12-03T01:25:00+0000",
-      "inicio": "A Estação Espacial tem o tamanho de um CAMPO de fu"
-    },
-    {
-      "id": "962589380261249_122163422127153806",
-      "quando": "2026-12-03T00:50:00+0000",
-      "inicio": "Júpiter de perto parece PINTURA 🎨\n\nEscola de Astr"
     }
   ]
 }
