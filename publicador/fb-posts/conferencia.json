@@ -1,5 +1,5 @@
 {
-  "em": "2026-12-03T04:51:10.051Z",
+  "em": "2026-12-04T05:52:51.309Z",
   "agendados": [
     {
       "id": "962589380261249_122163435921153806",
@@ -60,39 +60,54 @@
       "id": "962589380261249_122163434835153806",
       "quando": "2026-12-04T10:00:00.000Z",
       "inicio": "O Sol não é amarelo. A luz dele é branca.\n\nEle sol"
-    },
+    }
+  ],
+  "ultimos_publicados": [
     {
       "id": "962589380261249_122163424791153806",
-      "quando": "2026-12-03T22:30:00.000Z",
+      "quando": "2026-12-03T22:30:00+0000",
       "inicio": "O que dá pra ver no céu neste fim de semana, calcu"
     },
     {
+      "id": "962589380261249_122163660207153806",
+      "quando": "2026-12-03T21:12:20+0000",
+      "inicio": "Sábado de MADRUGADA a Lua fininha fica do lado de "
+    },
+    {
       "id": "962589380261249_122163424611153806",
-      "quando": "2026-12-03T18:30:00.000Z",
+      "quando": "2026-12-03T18:30:01+0000",
       "inicio": "Isso parece um mapa de praia, mas é Titã, a maior "
     },
     {
+      "id": "962589380261249_122163642723153806",
+      "quando": "2026-12-03T17:13:39+0000",
+      "inicio": "Esse é o CHÃO de uma lua de Saturno (o pouso mais "
+    },
+    {
       "id": "962589380261249_122163424443153806",
-      "quando": "2026-12-03T15:30:00.000Z",
+      "quando": "2026-12-03T15:30:18+0000",
       "inicio": "Esse anel azul é uma onda. Uma onda de estrelas re"
     },
     {
       "id": "962589380261249_122163424323153806",
-      "quando": "2026-12-03T14:00:00.000Z",
+      "quando": "2026-12-03T14:00:00+0000",
       "inicio": "\"Ano-luz\" parece medida de tempo, mas é de distânc"
     },
     {
       "id": "962589380261249_122163424275153806",
-      "quando": "2026-12-03T12:30:00.000Z",
+      "quando": "2026-12-03T12:30:01+0000",
       "inicio": "Essas cortinas verdes são uma aurora austral, a au"
     },
     {
+      "id": "962589380261249_122163612027153806",
+      "quando": "2026-12-03T11:13:23+0000",
+      "inicio": "O buraco na camada de ozônio deste ano foi do tama"
+    },
+    {
       "id": "962589380261249_122163424215153806",
-      "quando": "2026-12-03T10:00:00.000Z",
+      "quando": "2026-12-03T10:00:03+0000",
       "inicio": "Daqui a um mês, a Terra vai passar no ponto da órb"
-    }
-  ],
-  "ultimos_publicados": [
+    },
     {
       "id": "962589380261249_122163422343153806",
       "quando": "2026-12-03T02:00:30+0000",
@@ -107,51 +122,6 @@
       "id": "962589380261249_122163422127153806",
       "quando": "2026-12-03T00:50:00+0000",
       "inicio": "Júpiter de perto parece PINTURA 🎨\n\nEscola de Astr"
-    },
-    {
-      "id": "962589380261249_122163422049153806",
-      "quando": "2026-12-03T00:15:01+0000",
-      "inicio": "A maior nave planetária da NASA está indo pra EURO"
-    },
-    {
-      "id": "962589380261249_122163421899153806",
-      "quando": "2026-12-02T23:40:00+0000",
-      "inicio": "Tem GELO em Mercúrio, o planeta mais perto do Sol "
-    },
-    {
-      "id": "962589380261249_122163421797153806",
-      "quando": "2026-12-02T23:05:00+0000",
-      "inicio": "Os espelhos do James Webb são cobertos de OURO ✨\n\n"
-    },
-    {
-      "id": "962589380261249_122163424131153806",
-      "quando": "2026-12-02T22:30:01+0000",
-      "inicio": "A Lua está indo embora. Devagar, mas está.\n\nTodo a"
-    },
-    {
-      "id": "962589380261249_122163421713153806",
-      "quando": "2026-12-02T22:30:00+0000",
-      "inicio": "Uma tempestade de poeira cobriu MARTE inteiro 🔴\n\n"
-    },
-    {
-      "id": "962589380261249_122163421671153806",
-      "quando": "2026-12-02T21:55:00+0000",
-      "inicio": "Uma mancha no Sol MAIOR que a Terra ☀️\n\nEscola de "
-    },
-    {
-      "id": "962589380261249_122163421479153806",
-      "quando": "2026-12-02T21:20:00+0000",
-      "inicio": "A Lua está CAINDO na Terra (e nunca chega) 🌙\n\nEsc"
-    },
-    {
-      "id": "962589380261249_122163526023153806",
-      "quando": "2026-12-02T21:12:31+0000",
-      "inicio": "O escudo magnético da Terra é MAIS FRACO bem em ci"
-    },
-    {
-      "id": "962589380261249_122163421443153806",
-      "quando": "2026-12-02T20:15:01+0000",
-      "inicio": "O Big Bang NÃO foi uma explosão 💥\n\nEscola de Astr"
     }
   ]
 }
