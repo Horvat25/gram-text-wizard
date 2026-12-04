@@ -1397,5 +1397,10 @@
     "quando": "2026-12-03T11:05:00.000Z",
     "tipo": "story",
     "state": "PERDIDO"
+  },
+  "fb-story-aula-2026-12-03": {
+    "quando": "2026-12-03T19:00:00.000Z",
+    "tipo": "story",
+    "state": "PERDIDO"
   }
 }
