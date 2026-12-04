@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-04T12:06:52.325Z",
+  "gerado_em": "2026-12-04T18:08:18.333Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 162,
-    "curtidas": 162
+    "seguidores": 165,
+    "curtidas": 165
   },
   "pagina_diaria": [
     {
@@ -693,7 +693,7 @@
     },
     {
       "d": "2026-12-04",
-      "views": 9
+      "views": 332
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1267,16 +1267,29 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1506509711294354",
+      "quando": "2026-12-04T17:11:40+0000",
+      "titulo": "A sonda que MERGULHOU em Júpiter (e sumiu sem tocar em nada) 🪐",
+      "link": "https://www.facebook.com/reel/1506509711294354/",
+      "segundos": 40.416,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 145,
+      "alcance": null,
+      "tempo_medio_ms": 5522,
+      "interacoes": 0
+    },
+    {
       "id": "1197498209373236",
       "quando": "2026-12-04T11:13:08+0000",
       "titulo": "Uma nave da NASA passou RASPANDO no Sol pela 30ª vez (a 692 mil km/h) ☀️",
       "link": "https://www.facebook.com/reel/1197498209373236/",
       "segundos": 38.583,
-      "curtidas": 1,
+      "curtidas": 4,
       "comentarios": 0,
-      "views": 38,
+      "views": 263,
       "alcance": null,
-      "tempo_medio_ms": 7580,
+      "tempo_medio_ms": 8278,
       "interacoes": 0
     },
     {
@@ -1287,9 +1300,9 @@
       "segundos": 39.25,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 216,
+      "views": 218,
       "alcance": null,
-      "tempo_medio_ms": 8128,
+      "tempo_medio_ms": 8020,
       "interacoes": 0
     },
     {
@@ -1300,9 +1313,9 @@
       "segundos": 42.666,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 256,
+      "views": 259,
       "alcance": null,
-      "tempo_medio_ms": 7538,
+      "tempo_medio_ms": 7448,
       "interacoes": 0
     },
     {
@@ -1742,9 +1755,9 @@
       "segundos": 39.208,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 238,
+      "views": 239,
       "alcance": null,
-      "tempo_medio_ms": 6184,
+      "tempo_medio_ms": 6188,
       "interacoes": 0
     },
     {
@@ -1794,9 +1807,9 @@
       "segundos": 41.25,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 240,
+      "views": 241,
       "alcance": null,
-      "tempo_medio_ms": 7789,
+      "tempo_medio_ms": 7764,
       "interacoes": 0
     },
     {
@@ -2249,9 +2262,9 @@
       "segundos": 33.958,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 246,
+      "views": 247,
       "alcance": null,
-      "tempo_medio_ms": 6171,
+      "tempo_medio_ms": 6146,
       "interacoes": 0
     },
     {
@@ -2301,9 +2314,9 @@
       "segundos": 37.083,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 306,
+      "views": 307,
       "alcance": null,
-      "tempo_medio_ms": 4964,
+      "tempo_medio_ms": 4951,
       "interacoes": 0
     },
     {
@@ -2639,9 +2652,9 @@
       "segundos": 12.833,
       "curtidas": 7,
       "comentarios": 0,
-      "views": 589,
+      "views": 593,
       "alcance": null,
-      "tempo_medio_ms": 4866,
+      "tempo_medio_ms": 4889,
       "interacoes": 0
     },
     {
@@ -3851,19 +3864,6 @@
       "views": 1,
       "alcance": null,
       "tempo_medio_ms": 20009,
-      "interacoes": 0
-    },
-    {
-      "id": "2033447123981579",
-      "quando": "2026-10-23T21:11:35+0000",
-      "titulo": "Existe uma estrela que gira 716 vezes por segundo. 🌀",
-      "link": "https://www.facebook.com/reel/2033447123981579/",
-      "segundos": 42.266,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 2,
-      "alcance": null,
-      "tempo_medio_ms": 18761,
       "interacoes": 0
     }
   ],
