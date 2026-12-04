@@ -100,7 +100,9 @@ function substituiKindlePorProjetor(fila) {
 // "Comenta LIVRO"); sem o campo vale o texto padrão abaixo.
 // 22/10/2026 (pivot RQP, decisão do Marcelo via Direção): o texto padrão deixou de vender Kindle e passou a
 // apresentar o Rotina que Paga como parceria. Item da fila com `comentario` próprio continua mandando nele.
-const COMENTARIO = '🤝 Parceria Rotina que Paga: quer saber se dá pra trabalhar com IA pelo seu celular? Comenta ROTINA que a gente te mostra por onde começar 👇 (não é promessa de renda)';
+// 04/12/2026 (Marcelo): sai o Rotina que Paga. O comentário padrão leva pra página de links da bio
+// (projetor de galáxia, luminária da Lua e todas as redes). Link em comentário do Insta não é clicável.
+const COMENTARIO = '🌌 Quer o céu dentro de casa? O projetor de galáxia e a luminária da Lua que a gente indica estão no link da bio, junto com o nosso YouTube, TikTok, Facebook e o blog 🔭';
 
 async function comenta(idMidia, texto) {
   const r = await post(`${API}/${idMidia}/comments`, { message: texto || COMENTARIO, access_token: IG_TOKEN });

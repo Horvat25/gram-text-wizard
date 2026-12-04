@@ -36,12 +36,13 @@ const JANELA_HORAS = 30;
 // Shorts: URLs em comentários não são uma boa rota primária. O fallback novo usa
 // comentário ROTINA -> resposta -> qualificação. Não depende de link.
 // Vídeos com texto específico no mapa abaixo continuam usando o texto congelado deles.
+// 04/12/2026 (Marcelo): sai o Rotina que Paga. Entra a página de links: produtos de afiliado + todas as redes.
 const TEXTO_CURTO = [
-  '🤖 Estou acompanhando plataformas que remuneram tarefas de coleta de dados para treinar IA e robôs no projeto Rotina que Paga.',
+  '🌌 Quer o céu dentro de casa?',
+  'Projetor de galáxia, luminária da Lua e todas as nossas redes (Insta, TikTok, Facebook e blog):',
+  '👉 neural-update.com.br/links?o=yt',
   '',
-  'Quer que eu te mostre por onde começar? Comenta ROTINA.',
-  '',
-  'Sem promessa de vaga ou renda: a disponibilidade e a aprovação dependem de cada plataforma.',
+  '(links de afiliado: se comprar por eles, o canal ganha uma comissão sem custo extra pra você)',
 ].join('\n');
 
 const TEXTO_LONGO = TEXTO_CURTO;
