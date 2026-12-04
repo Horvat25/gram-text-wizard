@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-03T11:45:04.961Z",
+  "gerado_em": "2026-12-04T12:06:52.325Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 160,
-    "curtidas": 160
+    "seguidores": 162,
+    "curtidas": 162
   },
   "pagina_diaria": [
     {
@@ -689,7 +689,11 @@
     },
     {
       "d": "2026-12-03",
-      "views": 5
+      "views": 746
+    },
+    {
+      "d": "2026-12-04",
+      "views": 9
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1246,6 +1250,11 @@
     },
     {
       "d": "2026-12-03",
+      "valor": 0.01,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-04",
       "valor": 0,
       "moeda": "USD"
     }
@@ -1258,6 +1267,45 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1197498209373236",
+      "quando": "2026-12-04T11:13:08+0000",
+      "titulo": "Uma nave da NASA passou RASPANDO no Sol pela 30ª vez (a 692 mil km/h) ☀️",
+      "link": "https://www.facebook.com/reel/1197498209373236/",
+      "segundos": 38.583,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 38,
+      "alcance": null,
+      "tempo_medio_ms": 7580,
+      "interacoes": 0
+    },
+    {
+      "id": "1863902094810975",
+      "quando": "2026-12-03T21:11:51+0000",
+      "titulo": "Sábado de MADRUGADA a Lua fininha fica do lado de VÊNUS (olha pro leste) 🌙✨",
+      "link": "https://www.facebook.com/reel/1863902094810975/",
+      "segundos": 39.25,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 216,
+      "alcance": null,
+      "tempo_medio_ms": 8128,
+      "interacoes": 0
+    },
+    {
+      "id": "1786304412457645",
+      "quando": "2026-12-03T17:12:49+0000",
+      "titulo": "Esse é o CHÃO de uma lua de Saturno (o pouso mais distante já feito) 🪐",
+      "link": "https://www.facebook.com/reel/1786304412457645/",
+      "segundos": 42.666,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 256,
+      "alcance": null,
+      "tempo_medio_ms": 7538,
+      "interacoes": 0
+    },
+    {
       "id": "1869871404460961",
       "quando": "2026-12-03T11:12:51+0000",
       "titulo": "O buraco na camada de ozônio deste ano foi do tamanho de mais de 3 BRASIS 🌍",
@@ -1265,9 +1313,9 @@
       "segundos": 43.333,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 257,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 6432,
       "interacoes": 0
     },
     {
@@ -1291,9 +1339,9 @@
       "segundos": 43.958,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 257,
+      "views": 259,
       "alcance": null,
-      "tempo_medio_ms": 7104,
+      "tempo_medio_ms": 7062,
       "interacoes": 0
     },
     {
@@ -1304,9 +1352,9 @@
       "segundos": 43.458,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 251,
+      "views": 253,
       "alcance": null,
-      "tempo_medio_ms": 4774,
+      "tempo_medio_ms": 4741,
       "interacoes": 0
     },
     {
@@ -1694,9 +1742,9 @@
       "segundos": 39.208,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 237,
+      "views": 238,
       "alcance": null,
-      "tempo_medio_ms": 6210,
+      "tempo_medio_ms": 6184,
       "interacoes": 0
     },
     {
@@ -1720,9 +1768,9 @@
       "segundos": 40.583,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 228,
+      "views": 229,
       "alcance": null,
-      "tempo_medio_ms": 7477,
+      "tempo_medio_ms": 7452,
       "interacoes": 0
     },
     {
@@ -1746,9 +1794,9 @@
       "segundos": 41.25,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 239,
+      "views": 240,
       "alcance": null,
-      "tempo_medio_ms": 7822,
+      "tempo_medio_ms": 7789,
       "interacoes": 0
     },
     {
@@ -2121,11 +2169,11 @@
       "titulo": "Essa lua anda na CONTRAMÃO 🔵",
       "link": "https://www.facebook.com/reel/1836072704180730/",
       "segundos": 17.38,
-      "curtidas": 2,
+      "curtidas": 3,
       "comentarios": 0,
-      "views": 305,
+      "views": 307,
       "alcance": null,
-      "tempo_medio_ms": 4583,
+      "tempo_medio_ms": 4690,
       "interacoes": 0
     },
     {
@@ -2162,9 +2210,9 @@
       "segundos": 41.958,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 263,
+      "views": 264,
       "alcance": null,
-      "tempo_medio_ms": 3839,
+      "tempo_medio_ms": 3832,
       "interacoes": 1
     },
     {
@@ -2994,9 +3042,9 @@
       "segundos": 12,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 319,
+      "views": 320,
       "alcance": null,
-      "tempo_medio_ms": 4652,
+      "tempo_medio_ms": 4640,
       "interacoes": 0
     },
     {
@@ -3816,45 +3864,6 @@
       "views": 2,
       "alcance": null,
       "tempo_medio_ms": 18761,
-      "interacoes": 0
-    },
-    {
-      "id": "1424729176306463",
-      "quando": "2026-10-23T17:11:14+0000",
-      "titulo": "E se uma lua minúscula de Saturno tivesse um oceano inteiro escondido? 💧",
-      "link": "https://www.facebook.com/reel/1424729176306463/",
-      "segundos": 41.291,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 2,
-      "alcance": null,
-      "tempo_medio_ms": 20845,
-      "interacoes": 0
-    },
-    {
-      "id": "3291585327694806",
-      "quando": "2026-10-23T11:11:27+0000",
-      "titulo": "Isso que parece fogo é um berçário de estrelas, e o James Webb acabou de mostrar o que tinha lá dentro. 🔥",
-      "link": "https://www.facebook.com/reel/3291585327694806/",
-      "segundos": 40.98,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 2,
-      "alcance": null,
-      "tempo_medio_ms": 53766,
-      "interacoes": 0
-    },
-    {
-      "id": "3501060090063430",
-      "quando": "2026-10-22T21:11:05+0000",
-      "titulo": "Um dia, eclipse total do Sol vai deixar de existir. 🌑",
-      "link": "https://www.facebook.com/reel/3501060090063430/",
-      "segundos": 40.64,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 3938,
       "interacoes": 0
     }
   ],
