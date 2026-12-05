@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-04T18:08:18.333Z",
+  "gerado_em": "2026-12-05T12:22:21.113Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 165,
-    "curtidas": 165
+    "seguidores": 166,
+    "curtidas": 166
   },
   "pagina_diaria": [
     {
@@ -693,7 +693,11 @@
     },
     {
       "d": "2026-12-04",
-      "views": 332
+      "views": 550
+    },
+    {
+      "d": "2026-12-05",
+      "views": 257
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1257,6 +1261,11 @@
       "d": "2026-12-04",
       "valor": 0,
       "moeda": "USD"
+    },
+    {
+      "d": "2026-12-05",
+      "valor": 0,
+      "moeda": "USD"
     }
   ],
   "ganhos_metrica": "content_monetization_earnings",
@@ -1267,6 +1276,32 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "2387568102002045",
+      "quando": "2026-12-05T11:13:52+0000",
+      "titulo": "Uma estrela soltou um laço de gás GIGANTE (chega até onde fica Saturno) 💫",
+      "link": "https://www.facebook.com/reel/2387568102002045/",
+      "segundos": 39.416,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 263,
+      "alcance": null,
+      "tempo_medio_ms": 5816,
+      "interacoes": 1
+    },
+    {
+      "id": "40361135283532710",
+      "quando": "2026-12-04T21:11:40+0000",
+      "titulo": "A estrela mais PERTO do céu do Brasil está mostrando 2022 (não é ao vivo) ✨",
+      "link": "https://www.facebook.com/reel/40361135283532710/",
+      "segundos": 28.875,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 1,
+      "alcance": null,
+      "tempo_medio_ms": 16381,
+      "interacoes": 0
+    },
+    {
       "id": "1506509711294354",
       "quando": "2026-12-04T17:11:40+0000",
       "titulo": "A sonda que MERGULHOU em Júpiter (e sumiu sem tocar em nada) 🪐",
@@ -1274,9 +1309,9 @@
       "segundos": 40.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 145,
+      "views": 253,
       "alcance": null,
-      "tempo_medio_ms": 5522,
+      "tempo_medio_ms": 6716,
       "interacoes": 0
     },
     {
@@ -1287,9 +1322,9 @@
       "segundos": 38.583,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 263,
+      "views": 274,
       "alcance": null,
-      "tempo_medio_ms": 8278,
+      "tempo_medio_ms": 8320,
       "interacoes": 0
     },
     {
@@ -1300,9 +1335,9 @@
       "segundos": 39.25,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 218,
+      "views": 220,
       "alcance": null,
-      "tempo_medio_ms": 8020,
+      "tempo_medio_ms": 8030,
       "interacoes": 0
     },
     {
@@ -1326,9 +1361,9 @@
       "segundos": 43.333,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 257,
+      "views": 259,
       "alcance": null,
-      "tempo_medio_ms": 6432,
+      "tempo_medio_ms": 6561,
       "interacoes": 0
     },
     {
@@ -2405,9 +2440,9 @@
       "segundos": 42.833,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 333,
+      "views": 334,
       "alcance": null,
-      "tempo_medio_ms": 7286,
+      "tempo_medio_ms": 7264,
       "interacoes": 0
     },
     {
@@ -2873,9 +2908,9 @@
       "segundos": 39.791,
       "curtidas": 24,
       "comentarios": 0,
-      "views": 2584,
+      "views": 2585,
       "alcance": null,
-      "tempo_medio_ms": 13067,
+      "tempo_medio_ms": 13061,
       "interacoes": 1
     },
     {
@@ -3838,32 +3873,6 @@
       "views": 3,
       "alcance": null,
       "tempo_medio_ms": 4707,
-      "interacoes": 0
-    },
-    {
-      "id": "1434022715517481",
-      "quando": "2026-10-24T17:11:11+0000",
-      "titulo": "E se uma lua girasse na direção contrária do próprio planeta? 🧊",
-      "link": "https://www.facebook.com/reel/1434022715517481/",
-      "segundos": 35.208,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 33386,
-      "interacoes": 0
-    },
-    {
-      "id": "39656203103995567",
-      "quando": "2026-10-24T11:11:24+0000",
-      "titulo": "Uma sonda japonesa vai pousar numa lua de Marte e trazer um pedaço dela pra Terra. 🪨",
-      "link": "https://www.facebook.com/reel/39656203103995567/",
-      "segundos": 39.7,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 20009,
       "interacoes": 0
     }
   ],
