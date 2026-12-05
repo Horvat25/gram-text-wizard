@@ -1,5 +1,5 @@
 {
-  "em": "2026-12-04T22:27:00.912Z",
+  "em": "2026-12-05T14:13:15.116Z",
   "agendados": [
     {
       "id": "962589380261249_122163435921153806",
@@ -30,24 +30,29 @@
       "id": "962589380261249_122163435297153806",
       "quando": "2026-12-05T18:30:00.000Z",
       "inicio": "Essas dunas estão em Marte. E elas andam.\n\nO lugar"
-    },
+    }
+  ],
+  "ultimos_publicados": [
     {
       "id": "962589380261249_122163435147153806",
-      "quando": "2026-12-05T14:00:00.000Z",
+      "quando": "2026-12-05T14:00:01+0000",
       "inicio": "Tem um hexágono no polo norte de Saturno. Um hexág"
     },
     {
+      "id": "962589380261249_122163869679153806",
+      "quando": "2026-12-05T11:14:29+0000",
+      "inicio": "Uma estrela soltou um laço de gás GIGANTE (chega a"
+    },
+    {
       "id": "962589380261249_122163435009153806",
-      "quando": "2026-12-05T10:00:00.000Z",
+      "quando": "2026-12-05T10:00:00+0000",
       "inicio": "O Ano-Novo chega no Brasil quatro vezes. O país te"
     },
     {
       "id": "962589380261249_122163434973153806",
-      "quando": "2026-12-04T22:30:00.000Z",
+      "quando": "2026-12-04T22:30:01+0000",
       "inicio": "Hoje de madrugada tem três pontos brilhantes quase"
-    }
-  ],
-  "ultimos_publicados": [
+    },
     {
       "id": "962589380261249_122163785571153806",
       "quando": "2026-12-04T21:12:30+0000",
@@ -87,26 +92,6 @@
       "id": "962589380261249_122163660207153806",
       "quando": "2026-12-03T21:12:20+0000",
       "inicio": "Sábado de MADRUGADA a Lua fininha fica do lado de "
-    },
-    {
-      "id": "962589380261249_122163424611153806",
-      "quando": "2026-12-03T18:30:01+0000",
-      "inicio": "Isso parece um mapa de praia, mas é Titã, a maior "
-    },
-    {
-      "id": "962589380261249_122163642723153806",
-      "quando": "2026-12-03T17:13:39+0000",
-      "inicio": "Esse é o CHÃO de uma lua de Saturno (o pouso mais "
-    },
-    {
-      "id": "962589380261249_122163424443153806",
-      "quando": "2026-12-03T15:30:18+0000",
-      "inicio": "Esse anel azul é uma onda. Uma onda de estrelas re"
-    },
-    {
-      "id": "962589380261249_122163424323153806",
-      "quando": "2026-12-03T14:00:00+0000",
-      "inicio": "\"Ano-luz\" parece medida de tempo, mas é de distânc"
     }
   ]
 }
