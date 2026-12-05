@@ -1,5 +1,5 @@
 {
-  "em": "2026-12-05T14:13:15.116Z",
+  "em": "2026-12-05T22:15:57.222Z",
   "agendados": [
     {
       "id": "962589380261249_122163435921153806",
@@ -25,14 +25,24 @@
       "id": "962589380261249_122163435363153806",
       "quando": "2026-12-05T22:30:00.000Z",
       "inicio": "Hoje à noite, olha pro leste por volta das 22h e p"
-    },
-    {
-      "id": "962589380261249_122163435297153806",
-      "quando": "2026-12-05T18:30:00.000Z",
-      "inicio": "Essas dunas estão em Marte. E elas andam.\n\nO lugar"
     }
   ],
   "ultimos_publicados": [
+    {
+      "id": "962589380261249_122163918057153806",
+      "quando": "2026-12-05T21:12:14+0000",
+      "inicio": "O Sol nasce mais de 1 HORA antes em Recife do que "
+    },
+    {
+      "id": "962589380261249_122163435297153806",
+      "quando": "2026-12-05T18:30:02+0000",
+      "inicio": "Essas dunas estão em Marte. E elas andam.\n\nO lugar"
+    },
+    {
+      "id": "962589380261249_122163898845153806",
+      "quando": "2026-12-05T17:12:43+0000",
+      "inicio": "O robô que era pra durar 90 DIAS (e trabalhou 14 a"
+    },
     {
       "id": "962589380261249_122163435147153806",
       "quando": "2026-12-05T14:00:01+0000",
@@ -77,21 +87,6 @@
       "id": "962589380261249_122163734523153806",
       "quando": "2026-12-04T11:13:39+0000",
       "inicio": "Uma nave da NASA passou RASPANDO no Sol pela 30ª v"
-    },
-    {
-      "id": "962589380261249_122163434835153806",
-      "quando": "2026-12-04T10:00:04+0000",
-      "inicio": "O Sol não é amarelo. A luz dele é branca.\n\nEle sol"
-    },
-    {
-      "id": "962589380261249_122163424791153806",
-      "quando": "2026-12-03T22:30:00+0000",
-      "inicio": "O que dá pra ver no céu neste fim de semana, calcu"
-    },
-    {
-      "id": "962589380261249_122163660207153806",
-      "quando": "2026-12-03T21:12:20+0000",
-      "inicio": "Sábado de MADRUGADA a Lua fininha fica do lado de "
     }
   ]
 }
