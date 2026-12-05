@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-04T17:50:23.247Z",
+ "gerado_em": "2026-12-05T17:52:51.146Z",
  "contas_lidas": 7,
  "contas_invalidas": [
   "canaldoschwarza: Invalid user id",
@@ -14,19 +14,19 @@
    "usuario": "spacetoday",
    "grupo": "astronomia-grande",
    "ok": true,
-   "seguidores": 2567406,
+   "seguidores": 2568129,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
    "comentarios_por_curtida_com_pedido": null,
-   "comentarios_por_curtida_sem_pedido": 0.015,
+   "comentarios_por_curtida_sem_pedido": 0.016,
    "melhores_pedidos": []
   },
   {
    "usuario": "cienciatododia",
    "grupo": "ciencia-grande",
    "ok": true,
-   "seguidores": 17720,
+   "seguidores": 17716,
    "posts_lidos": 0,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -44,7 +44,7 @@
    "usuario": "olhardigital",
    "grupo": "ciencia-tech",
    "ok": true,
-   "seguidores": 594084,
+   "seguidores": 594206,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -146,157 +146,105 @@
    "usuario": "intrinseca",
    "grupo": "livros",
    "ok": true,
-   "seguidores": 1059308,
+   "seguidores": 1059286,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
    "comentarios_por_curtida_com_pedido": null,
-   "comentarios_por_curtida_sem_pedido": 0.028,
+   "comentarios_por_curtida_sem_pedido": 0.03,
    "melhores_pedidos": []
   }
  ],
  "hashtags": [
   {
    "hashtag": "achadinhos",
-   "ok": false,
-   "erro": "Please reduce the amount of data you're asking for, then retry your request"
-  },
-  {
-   "hashtag": "achadinhosdashopee",
    "ok": true,
    "posts": 10,
-   "pct_pedindo": 0.7,
+   "pct_pedindo": 1,
    "palavras": {
-    "EMBALAGEM": 1,
+    "TÊNIS": 1,
     "QUERO": 2,
-    "EU": 2
+    "BOLSA": 1,
+    "HELLO": 1
    },
-   "comentarios_por_curtida_com_pedido": 0.683,
-   "comentarios_por_curtida_sem_pedido": 0.073,
+   "comentarios_por_curtida_com_pedido": 0.832,
+   "comentarios_por_curtida_sem_pedido": null,
    "melhores_pedidos": [
     {
      "pede": true,
-     "palavra": "EMBALAGEM",
-     "trecho": "💬Comenta EMBALAGEM que envio o link na hora ♥️",
-     "comentarios": 5115,
-     "curtidas": 3090,
-     "link": "https://www.instagram.com/p/Dfmxanem1Q5/"
+     "palavra": null,
+     "trecho": "",
+     "comentarios": 9264,
+     "curtidas": 22376,
+     "link": "https://www.instagram.com/p/DgFRvwhGGVV/"
+    },
+    {
+     "pede": true,
+     "palavra": null,
+     "trecho": "✨SIGA ANTES DE COMENTAR PARA RECEBER CORRETAMENTE!",
+     "comentarios": 3429,
+     "curtidas": 2953,
+     "link": "https://www.instagram.com/p/Df9bshSm8Di/"
     },
     {
      "pede": true,
      "palavra": "QUERO",
-     "trecho": "‼️Quer o link? Comente “QUERO” para receber o link no direct. ",
-     "comentarios": 4782,
-     "curtidas": 10068,
-     "link": "https://www.instagram.com/p/DUI83tTjk8o/"
+     "trecho": "Comenta QUERO que eu te envio os links de todos os looks com cupom pra aproveitar os descontos! 🛍️",
+     "comentarios": 2237,
+     "curtidas": 1959,
+     "link": "https://www.instagram.com/p/DgbB5tjGmWH/"
+    },
+    {
+     "pede": true,
+     "palavra": "QUERO",
+     "trecho": "💗 Comenta QUERO que eu te mando o link para entrar no nosso GRUPO VIP!",
+     "comentarios": 2188,
+     "curtidas": 1882,
+     "link": "https://www.instagram.com/p/DfrwgZGm_7l/"
     },
     {
      "pede": true,
      "palavra": null,
      "trecho": "",
-     "comentarios": 3178,
-     "curtidas": 2716,
-     "link": "https://www.instagram.com/p/DcuHB0RjHk7/"
-    },
-    {
-     "pede": true,
-     "palavra": "QUERO",
-     "trecho": "VIRALIZADOS por aqui ✨ comenta QUERO que te mando amiga 🩷",
-     "comentarios": 2707,
-     "curtidas": null,
-     "link": "https://www.instagram.com/p/DfKUExxFoih/"
+     "comentarios": 1856,
+     "curtidas": 1113,
+     "link": "https://www.instagram.com/p/Df9a3rkFUir/"
     },
     {
      "pede": true,
      "palavra": null,
-     "trecho": "Quer conferir o preço e o frete na Shopee? Comente **QUERO** ou deixe um emoji 💛 que eu te mando o link no direct.",
-     "comentarios": 648,
-     "curtidas": 1056,
-     "link": "https://www.instagram.com/p/DgTeyEPETFS/"
+     "trecho": "Eu amo garimpar na shopee_br e desde que me mudei, achei muita coisa linda de decor por lá! Vocês vivem me pedindo link, então reuni tudo em duas listas, quem q",
+     "comentarios": 955,
+     "curtidas": 1870,
+     "link": "https://www.instagram.com/p/Dfk1DiUoLsj/"
     },
     {
      "pede": true,
-     "palavra": "EU",
-     "trecho": "Se quiserem o link de algum produto, comente “EU QUERO” que eu te envio o link!✨",
-     "comentarios": 265,
-     "curtidas": 1603,
-     "link": "https://www.instagram.com/p/DRpdC7mgC0D/"
+     "palavra": "BOLSA",
+     "trecho": "🐱 Comente BOLSA e eu te envio os links por direct! ☕💙",
+     "comentarios": 789,
+     "curtidas": 1119,
+     "link": "https://www.instagram.com/p/DfpENL-lQ5I/"
     },
     {
      "pede": true,
-     "palavra": "EU",
-     "trecho": "Se você também ama deixar seu cantinho mais lindo, me fala aqui que eu te envio o link desses achadinhos! 💖 Comenta “EU QUERO” e já te passo! ",
-     "comentarios": 39,
-     "curtidas": 2116,
-     "link": "https://www.instagram.com/p/DJz-oYoyrnz/"
+     "palavra": "HELLO",
+     "trecho": "💌 Quer receber todos os links? Comente HELLO KITTY que te envio tudinho pelo Direct!",
+     "comentarios": 738,
+     "curtidas": 1098,
+     "link": "https://www.instagram.com/p/Dgd4bqwGGsK/"
     }
    ]
   },
   {
+   "hashtag": "achadinhosdashopee",
+   "ok": false,
+   "erro": "Please reduce the amount of data you're asking for, then retry your request"
+  },
+  {
    "hashtag": "achadosshopee",
-   "ok": true,
-   "posts": 10,
-   "pct_pedindo": 0.6,
-   "palavras": {
-    "LINK": 1,
-    "CASA": 1,
-    "TERMÔMETRO": 1,
-    "AQUI": 1,
-    "CONFORTO": 1,
-    "QUERO": 1
-   },
-   "comentarios_por_curtida_com_pedido": 0.799,
-   "comentarios_por_curtida_sem_pedido": 0.538,
-   "melhores_pedidos": [
-    {
-     "pede": true,
-     "palavra": "LINK",
-     "trecho": "Comenta LINK que envio 🤍",
-     "comentarios": 11157,
-     "curtidas": 15541,
-     "link": "https://www.instagram.com/p/DdFJBBNlish/"
-    },
-    {
-     "pede": true,
-     "palavra": "CASA",
-     "trecho": "Já siga casadeliso pra ficar por dentro de tudo e comenta “CASA” que te envio os Links (tem que seguir o perfil pra receber direitinho) ✨",
-     "comentarios": 2784,
-     "curtidas": 7091,
-     "link": "https://www.instagram.com/p/DeUWbMrkZJ-/"
-    },
-    {
-     "pede": true,
-     "palavra": "QUERO",
-     "trecho": "Se quiser os links, tamanhos e cupons, comente “QUERO” ✨",
-     "comentarios": 1740,
-     "curtidas": 1214,
-     "link": "https://www.instagram.com/p/DX9uFf1DurH/"
-    },
-    {
-     "pede": true,
-     "palavra": "CONFORTO",
-     "trecho": "Comente CONFORTO que eu te mando os links no direct 👇",
-     "comentarios": 1579,
-     "curtidas": 936,
-     "link": "https://www.instagram.com/p/DgF0oZ3kX9w/"
-    },
-    {
-     "pede": true,
-     "palavra": "AQUI",
-     "trecho": "Quer o link de algo? Comenta aqui! ",
-     "comentarios": 581,
-     "curtidas": 2458,
-     "link": "https://www.instagram.com/p/Dc_8YpRI4wa/"
-    },
-    {
-     "pede": true,
-     "palavra": "TERMÔMETRO",
-     "trecho": "Toda mamãe precisa disso 🥹✨ Segue larii.indica pra receber o link . O link é enviado automaticamente, se você não segue tem que ir nas configurações do seu ins",
-     "comentarios": 169,
-     "curtidas": 515,
-     "link": "https://www.instagram.com/p/DeNgZ25gpXb/"
-    }
-   ]
+   "ok": false,
+   "erro": "An unknown error occurred"
   },
   {
    "hashtag": "projetorgalaxia",
@@ -305,7 +253,7 @@
    "pct_pedindo": 0.1,
    "palavras": {},
    "comentarios_por_curtida_com_pedido": 0,
-   "comentarios_por_curtida_sem_pedido": 0.012,
+   "comentarios_por_curtida_sem_pedido": 0.018,
    "melhores_pedidos": [
     {
      "pede": true,
@@ -319,42 +267,67 @@
   },
   {
    "hashtag": "astronomia",
-   "ok": false,
-   "erro": "Please reduce the amount of data you're asking for, then retry your request"
+   "ok": true,
+   "posts": 10,
+   "pct_pedindo": 0.1,
+   "palavras": {
+    "EU": 1
+   },
+   "comentarios_por_curtida_com_pedido": 0.03,
+   "comentarios_por_curtida_sem_pedido": 0.013,
+   "melhores_pedidos": [
+    {
+     "pede": true,
+     "palavra": "EU",
+     "trecho": "Às vezes, a gente se preocupa tanto com o amanhã que acaba esquecendo de admirar o que está diante dos nossos olhos.",
+     "comentarios": 324,
+     "curtidas": 10757,
+     "link": "https://www.instagram.com/p/Df3PpEToL6b/"
+    }
+   ]
   },
   {
    "hashtag": "livros",
    "ok": true,
    "posts": 10,
-   "pct_pedindo": 0.3,
+   "pct_pedindo": 0.4,
    "palavras": {
-    "LIVRO": 2
+    "LIVRO": 2,
+    "PLANTÃO": 1
    },
-   "comentarios_por_curtida_com_pedido": 0.391,
-   "comentarios_por_curtida_sem_pedido": 0.493,
+   "comentarios_por_curtida_com_pedido": 0.493,
+   "comentarios_por_curtida_sem_pedido": 0.056,
    "melhores_pedidos": [
     {
      "pede": true,
      "palavra": null,
      "trecho": "Quanto mais você comentar, tem mais chances de ganhar! ",
-     "comentarios": 3203,
+     "comentarios": 3239,
      "curtidas": null,
      "link": "https://www.instagram.com/p/DgVHx5GRBin/"
     },
     {
      "pede": true,
+     "palavra": "PLANTÃO",
+     "trecho": "Comente PLANTÃO que eu te mando um spoiler na DM 🫢🔥",
+     "comentarios": 442,
+     "curtidas": 628,
+     "link": "https://www.instagram.com/p/DgdeAIxoA0B/"
+    },
+    {
+     "pede": true,
      "palavra": "LIVRO",
      "trecho": "Comenta LIVRO que eu te envio no DM.",
-     "comentarios": 419,
-     "curtidas": 869,
+     "comentarios": 422,
+     "curtidas": 888,
      "link": "https://www.instagram.com/p/DgDzTmVo5m9/"
     },
     {
      "pede": true,
      "palavra": "LIVRO",
      "trecho": "Comenta LIVRO pra receber o link ou clica no link da Bio. Te espero lá 💕",
-     "comentarios": 302,
-     "curtidas": 1006,
+     "comentarios": 317,
+     "curtidas": 1056,
      "link": "https://www.instagram.com/p/DgLD2PlGs3B/"
     }
    ]
