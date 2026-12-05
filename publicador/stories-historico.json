@@ -1571,22 +1571,33 @@
    "quando": "2026-12-05T00:10:49+0000",
    "tipo": "IMAGE",
    "legenda": "",
-   "ultimo_retrato": "2026-12-05T07:40:35.891Z",
-   "_metricas": null,
-   "_erro": "(#10) Not enough viewers for the media to show insights"
+   "ultimo_retrato": "2026-12-05T20:26:31.093Z",
+   "_metricas": "reach,replies",
+   "reach": 15,
+   "replies": 0
   },
   "18139254049678939": {
    "id": "18139254049678939",
    "quando": "2026-12-04T21:10:58+0000",
    "tipo": "IMAGE",
    "legenda": "",
-   "ultimo_retrato": "2026-12-05T07:40:38.500Z",
+   "ultimo_retrato": "2026-12-05T20:26:32.287Z",
    "_metricas": "reach,replies",
-   "reach": 6,
+   "reach": 21,
+   "replies": 0
+  },
+  "18106006232564392": {
+   "id": "18106006232564392",
+   "quando": "2026-12-05T11:13:50+0000",
+   "tipo": "IMAGE",
+   "legenda": "",
+   "ultimo_retrato": "2026-12-05T20:26:29.938Z",
+   "_metricas": "reach,replies",
+   "reach": 11,
    "replies": 0
   }
  },
- "gerado_em": "2026-12-05T07:40:41.655Z",
+ "gerado_em": "2026-12-05T20:26:34.060Z",
  "seguidores": {
   "2026-09-23T17": {
    "seguidores": 1201,
@@ -2375,6 +2386,10 @@
   "2026-12-05T07": {
    "seguidores": 1321,
    "publicacoes": 1261
+  },
+  "2026-12-05T20": {
+   "seguidores": 1322,
+   "publicacoes": 1269
   }
  },
  "ganhos_por_dia": {
@@ -2477,6 +2492,7 @@
   "2026-11-30": 1,
   "2026-12-01": 1,
   "2026-12-02": 2,
-  "2026-12-03": 0
+  "2026-12-03": 0,
+  "2026-12-04": 3
  }
 }
