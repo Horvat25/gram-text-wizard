@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-05T12:22:21.113Z",
+  "gerado_em": "2026-12-05T18:08:52.434Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -697,7 +697,7 @@
     },
     {
       "d": "2026-12-05",
-      "views": 257
+      "views": 344
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1219,7 +1219,7 @@
     },
     {
       "d": "2026-11-26",
-      "valor": 0.01,
+      "valor": 0.0115,
       "moeda": "USD"
     },
     {
@@ -1276,6 +1276,19 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "2210499279553648",
+      "quando": "2026-12-05T17:12:12+0000",
+      "titulo": "O robô que era pra durar 90 DIAS (e trabalhou 14 anos em Marte) 🤖",
+      "link": "https://www.facebook.com/reel/2210499279553648/",
+      "segundos": 41.666,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 110,
+      "alcance": null,
+      "tempo_medio_ms": 5913,
+      "interacoes": 0
+    },
+    {
       "id": "2387568102002045",
       "quando": "2026-12-05T11:13:52+0000",
       "titulo": "Uma estrela soltou um laço de gás GIGANTE (chega até onde fica Saturno) 💫",
@@ -1283,9 +1296,9 @@
       "segundos": 39.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 263,
+      "views": 286,
       "alcance": null,
-      "tempo_medio_ms": 5816,
+      "tempo_medio_ms": 5861,
       "interacoes": 1
     },
     {
@@ -1322,9 +1335,9 @@
       "segundos": 38.583,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 274,
+      "views": 277,
       "alcance": null,
-      "tempo_medio_ms": 8320,
+      "tempo_medio_ms": 8248,
       "interacoes": 0
     },
     {
@@ -1335,9 +1348,9 @@
       "segundos": 39.25,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 220,
+      "views": 222,
       "alcance": null,
-      "tempo_medio_ms": 8030,
+      "tempo_medio_ms": 7952,
       "interacoes": 0
     },
     {
@@ -1413,9 +1426,9 @@
       "segundos": 14.916,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 30569,
       "interacoes": 0
     },
     {
@@ -3860,19 +3873,6 @@
       "views": 1,
       "alcance": null,
       "tempo_medio_ms": 7900,
-      "interacoes": 0
-    },
-    {
-      "id": "1119994530401667",
-      "quando": "2026-10-24T21:11:09+0000",
-      "titulo": "Uma pedra que caiu do espaço pesa mais de 5 toneladas e está aqui no Brasil. ☄️",
-      "link": "https://www.facebook.com/reel/1119994530401667/",
-      "segundos": 42.58,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 3,
-      "alcance": null,
-      "tempo_medio_ms": 4707,
       "interacoes": 0
     }
   ],
