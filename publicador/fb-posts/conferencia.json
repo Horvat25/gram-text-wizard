@@ -1,5 +1,5 @@
 {
-  "em": "2026-12-05T22:15:57.222Z",
+  "em": "2026-12-06T13:17:25.939Z",
   "agendados": [
     {
       "id": "962589380261249_122163435921153806",
@@ -15,19 +15,24 @@
       "id": "962589380261249_122163435657153806",
       "quando": "2026-12-06T14:00:00.000Z",
       "inicio": "Agora, enquanto você lê isso, você está andando a "
+    }
+  ],
+  "ultimos_publicados": [
+    {
+      "id": "962589380261249_122163996855153806",
+      "quando": "2026-12-06T11:12:38+0000",
+      "inicio": "Uma das MELHORES chuvas de meteoros do ano já come"
     },
     {
       "id": "962589380261249_122163435615153806",
-      "quando": "2026-12-06T10:00:00.000Z",
+      "quando": "2026-12-06T10:00:01+0000",
       "inicio": "Esse \"olho\" no espaço é o que sobra de uma estrela"
     },
     {
       "id": "962589380261249_122163435363153806",
-      "quando": "2026-12-05T22:30:00.000Z",
+      "quando": "2026-12-05T22:30:00+0000",
       "inicio": "Hoje à noite, olha pro leste por volta das 22h e p"
-    }
-  ],
-  "ultimos_publicados": [
+    },
     {
       "id": "962589380261249_122163918057153806",
       "quando": "2026-12-05T21:12:14+0000",
@@ -72,21 +77,6 @@
       "id": "962589380261249_122163434943153806",
       "quando": "2026-12-04T18:30:01+0000",
       "inicio": "Já reparou que a Lua mostra sempre o mesmo \"rosto\""
-    },
-    {
-      "id": "962589380261249_122163767853153806",
-      "quando": "2026-12-04T17:12:14+0000",
-      "inicio": "A sonda que MERGULHOU em Júpiter (e sumiu sem toca"
-    },
-    {
-      "id": "962589380261249_122163434883153806",
-      "quando": "2026-12-04T14:00:00+0000",
-      "inicio": "Essa é a Nebulosa Cabeça de Cavalo. E ela fica bem"
-    },
-    {
-      "id": "962589380261249_122163734523153806",
-      "quando": "2026-12-04T11:13:39+0000",
-      "inicio": "Uma nave da NASA passou RASPANDO no Sol pela 30ª v"
     }
   ]
 }
