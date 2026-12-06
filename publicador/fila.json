@@ -8694,8 +8694,12 @@
     "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/0efd4aa5-ebc8-40ac-ab85-d29b16a9417c.mp4",
     "legenda": "Uma das MELHORES chuvas de meteoros do ano já começou (e o pico é sem Lua) ☄️\n\nAs Geminídeas, uma das chuvas de meteoros mais fortes do ano, já estão ativas. Segundo a NASA, o pico é na noite de 13 para 14/12/2026, e a Lua crescente se põe cedo, deixando o céu escuro. Os meteoros parecem sair da constelação de Gêmeos, perto da estrela Pólux, e vêm dos detritos do asteroide 3200 Faetonte. Em São Paulo, a partir das 23h30 de 13/12, Gêmeos está baixo no nordeste, abaixo e à direita das Três Marias (posição calculada); de madrugada ele sobe e a chuva melhora. Do hemisfério sul aparecem menos meteoros que no norte, mas vale olhar longe da luz da cidade.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: NASA — \"What's Up: December 2026 Skywatching Tips\" (01/12/2026); NASA/JPL (asteroide 3200 Faetonte, radar de Arecibo, PIA22185).\n\n#chuvademeteoros #astronomia #ceu #neuralupdate",
     "slug": "nw-geminideas-a-chuva-de-meteoros-mais-forte-do-ano-comecou",
-    "status": "agendado",
-    "comentario": "☄️ Domingo que vem (13/12), a partir das 23h30, olha pro nordeste. Vai ficar acordado? SIM ou NÃO 👇"
+    "status": "publicado",
+    "comentario": "☄️ Domingo que vem (13/12), a partir das 23h30, olha pro nordeste. Vai ficar acordado? SIM ou NÃO 👇",
+    "id_instagram": "18122070395073086",
+    "publicado_em": "2026-12-06T11:12:02.479Z",
+    "id_comentario": "18114421541228051",
+    "id_facebook": "1484297813837091"
   },
   {
     "quando": "2026-12-06T11:05:00.000Z",
@@ -8703,7 +8707,8 @@
     "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/ec4ddc55-d749-4306-b139-5a88af25544a.png",
     "legenda": "",
     "slug": "story-noticia-2026-12-06",
-    "status": "agendado"
+    "status": "falhou",
+    "erro": "publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar a mídia com 17.885.993.283.629.830.\",\"error_user_title\":\"Mídia não encontrada\",\"fbtrace_id\":\"ABUoHIN2K9HBDzOIzGWimji\"}}"
   },
   {
     "quando": "2026-12-06T14:00:00.000Z",
