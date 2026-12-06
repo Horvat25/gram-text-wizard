@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-05T18:08:52.434Z",
+  "gerado_em": "2026-12-06T12:11:55.043Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 166,
-    "curtidas": 166
+    "seguidores": 171,
+    "curtidas": 171
   },
   "pagina_diaria": [
     {
@@ -697,7 +697,11 @@
     },
     {
       "d": "2026-12-05",
-      "views": 344
+      "views": 1563
+    },
+    {
+      "d": "2026-12-06",
+      "views": 223
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1264,6 +1268,11 @@
     },
     {
       "d": "2026-12-05",
+      "valor": 0.03,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-06",
       "valor": 0,
       "moeda": "USD"
     }
@@ -1276,16 +1285,42 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1484297813837091",
+      "quando": "2026-12-06T11:12:10+0000",
+      "titulo": "Uma das MELHORES chuvas de meteoros do ano já começou (e o pico é sem Lua) ☄️",
+      "link": "https://www.facebook.com/reel/1484297813837091/",
+      "segundos": 39.166,
+      "curtidas": 5,
+      "comentarios": 0,
+      "views": 243,
+      "alcance": null,
+      "tempo_medio_ms": 3249,
+      "interacoes": 0
+    },
+    {
+      "id": "1701869131617463",
+      "quando": "2026-12-05T21:11:44+0000",
+      "titulo": "O Sol nasce mais de 1 HORA antes em Recife do que em Macapá (mesmo relógio) ☀️🇧🇷",
+      "link": "https://www.facebook.com/reel/1701869131617463/",
+      "segundos": 41.166,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 209,
+      "alcance": null,
+      "tempo_medio_ms": 6757,
+      "interacoes": 0
+    },
+    {
       "id": "2210499279553648",
       "quando": "2026-12-05T17:12:12+0000",
       "titulo": "O robô que era pra durar 90 DIAS (e trabalhou 14 anos em Marte) 🤖",
       "link": "https://www.facebook.com/reel/2210499279553648/",
       "segundos": 41.666,
-      "curtidas": 2,
+      "curtidas": 17,
       "comentarios": 0,
-      "views": 110,
+      "views": 1047,
       "alcance": null,
-      "tempo_medio_ms": 5913,
+      "tempo_medio_ms": 13160,
       "interacoes": 0
     },
     {
@@ -1296,9 +1331,9 @@
       "segundos": 39.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 286,
+      "views": 291,
       "alcance": null,
-      "tempo_medio_ms": 5861,
+      "tempo_medio_ms": 5825,
       "interacoes": 1
     },
     {
@@ -1335,9 +1370,9 @@
       "segundos": 38.583,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 277,
+      "views": 279,
       "alcance": null,
-      "tempo_medio_ms": 8248,
+      "tempo_medio_ms": 8265,
       "interacoes": 0
     },
     {
@@ -1361,9 +1396,9 @@
       "segundos": 42.666,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 259,
+      "views": 260,
       "alcance": null,
-      "tempo_medio_ms": 7448,
+      "tempo_medio_ms": 7428,
       "interacoes": 0
     },
     {
@@ -1426,9 +1461,9 @@
       "segundos": 14.916,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 3,
+      "views": 4,
       "alcance": null,
-      "tempo_medio_ms": 30569,
+      "tempo_medio_ms": 16201,
       "interacoes": 0
     },
     {
@@ -2685,7 +2720,7 @@
       "titulo": "O aniversário em Urano DEMORA 🪐",
       "link": "https://www.facebook.com/reel/1494430645948088/",
       "segundos": 12.21,
-      "curtidas": 2,
+      "curtidas": 1,
       "comentarios": 0,
       "views": 365,
       "alcance": null,
@@ -2919,7 +2954,7 @@
       "titulo": "Marte encosta em Júpiter. Amanhã, antes do sol nascer.",
       "link": "https://www.facebook.com/reel/989208417070438/",
       "segundos": 39.791,
-      "curtidas": 24,
+      "curtidas": 23,
       "comentarios": 0,
       "views": 2585,
       "alcance": null,
@@ -3103,9 +3138,9 @@
       "segundos": 12,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 320,
+      "views": 322,
       "alcance": null,
-      "tempo_medio_ms": 4640,
+      "tempo_medio_ms": 4674,
       "interacoes": 0
     },
     {
@@ -3847,32 +3882,6 @@
       "views": 1,
       "alcance": null,
       "tempo_medio_ms": 3622,
-      "interacoes": 0
-    },
-    {
-      "id": "1154948800371216",
-      "quando": "2026-10-25T17:11:17+0000",
-      "titulo": "O que seriam luzes brilhando numa cratera escura no meio dos asteroides? ✨",
-      "link": "https://www.facebook.com/reel/1154948800371216/",
-      "segundos": 38.125,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 2,
-      "alcance": null,
-      "tempo_medio_ms": 18165,
-      "interacoes": 0
-    },
-    {
-      "id": "1667950434702235",
-      "quando": "2026-10-25T11:08:07+0000",
-      "titulo": "Quatro pessoas acabaram de completar um ano trancadas numa casa que finge ser Marte. 🏠",
-      "link": "https://www.facebook.com/reel/1667950434702235/",
-      "segundos": 40.566,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 7900,
       "interacoes": 0
     }
   ],
