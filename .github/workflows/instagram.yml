@@ -154,3 +154,5 @@ jobs:
       - name: Alarmar 2 falhas seguidas no Facebook
         if: always()
         run: node publicador/conferir-facebook.mjs
+
+# 06/12/2026: repositório transferido para neural-update/instagram-facebook (agenda re-registrada)
