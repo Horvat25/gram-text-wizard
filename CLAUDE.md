@@ -5,7 +5,7 @@
 
 ## O que é esta pasta
 
-O repositório `Horvat25/gram-text-wizard`. Só uma parte dele importa pra operação:
+O repositório `neural-update/instagram-facebook` (até 06/12/2026 era `Horvat25/gram-text-wizard`). Só uma parte dele importa pra operação:
 
 | caminho | papel |
 |---|---|

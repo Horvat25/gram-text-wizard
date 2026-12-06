@@ -7,7 +7,7 @@ import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 const API = 'https://graph.facebook.com/v21.0', PAGE = '962589380261249';
 const DIR = 'publicador/fb-posts', FILA = DIR + '/fila.json', REC = DIR + '/recibos.json';
-const RAW = 'https://raw.githubusercontent.com/' + (process.env.GITHUB_REPOSITORY || 'Horvat25/gram-text-wizard') + '/main/';
+const RAW = 'https://raw.githubusercontent.com/' + (process.env.GITHUB_REPOSITORY || 'neural-update/instagram-facebook') + '/main/';
 const fila = JSON.parse(fs.readFileSync(FILA, 'utf8'));
 const rec = fs.existsSync(REC) ? JSON.parse(fs.readFileSync(REC, 'utf8')) : {};
 const SECO = process.argv.includes('--seco');

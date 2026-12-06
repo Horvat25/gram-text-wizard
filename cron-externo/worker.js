@@ -12,7 +12,7 @@
 export default {
   async scheduled(event, env, ctx) {
     const r = await fetch(
-      'https://api.github.com/repos/Horvat25/gram-text-wizard/actions/workflows/instagram.yml/dispatches',
+      'https://api.github.com/repos/neural-update/instagram-facebook/actions/workflows/instagram.yml/dispatches',
       {
         method: 'POST',
         headers: {

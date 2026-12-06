@@ -9,7 +9,7 @@
 #   bash publicador/destrava.sh            # dispara e mostra o estado
 #   bash publicador/destrava.sh --ver      # só mostra, não dispara
 set -u
-REPO="Horvat25/gram-text-wizard"
+REPO="neural-update/instagram-facebook"
 WF="instagram.yml"
 
 TOKEN=$(printf "protocol=https\nhost=github.com\n\n" | git credential fill 2>/dev/null | grep "^password=" | cut -d= -f2-)
