@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-06T12:11:55.043Z",
+  "gerado_em": "2026-12-07T23:00:14.035Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 171,
-    "curtidas": 171
+    "seguidores": 173,
+    "curtidas": 173
   },
   "pagina_diaria": [
     {
@@ -697,11 +697,15 @@
     },
     {
       "d": "2026-12-05",
-      "views": 1563
+      "views": 1564
     },
     {
       "d": "2026-12-06",
-      "views": 223
+      "views": 797
+    },
+    {
+      "d": "2026-12-07",
+      "views": 455
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1273,6 +1277,11 @@
     },
     {
       "d": "2026-12-06",
+      "valor": 0.0001,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-07",
       "valor": 0,
       "moeda": "USD"
     }
@@ -1285,6 +1294,71 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "29329478520054472",
+      "quando": "2026-12-07T21:01:14+0000",
+      "titulo": "Raio cai SIM duas vezes no mesmo lugar (o Cristo Redentor leva uns 6 por ano) ⚡",
+      "link": "https://www.facebook.com/reel/29329478520054472/",
+      "segundos": 35.583,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 142,
+      "alcance": null,
+      "tempo_medio_ms": 6881,
+      "interacoes": 0
+    },
+    {
+      "id": "1526220232903561",
+      "quando": "2026-12-07T17:01:29+0000",
+      "titulo": "A sonda que pousou no INFERNO de Vênus (e mandou foto de lá) 🌋",
+      "link": "https://www.facebook.com/reel/1526220232903561/",
+      "segundos": 36.083,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 3,
+      "alcance": null,
+      "tempo_medio_ms": 11540,
+      "interacoes": 0
+    },
+    {
+      "id": "2381613082691925",
+      "quando": "2026-12-07T11:01:16+0000",
+      "titulo": "A próxima Artemis NÃO vai pousar na Lua (vai treinar perto da Terra) 🚀",
+      "link": "https://www.facebook.com/reel/2381613082691925/",
+      "segundos": 40.166,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 292,
+      "alcance": null,
+      "tempo_medio_ms": 9410,
+      "interacoes": 0
+    },
+    {
+      "id": "1507603681245295",
+      "quando": "2026-12-06T21:05:18+0000",
+      "titulo": "Num céu escuro dá pra ver 2.500 ESTRELAS de uma vez (na cidade, umas 15) ✨",
+      "link": "https://www.facebook.com/reel/1507603681245295/",
+      "segundos": 41.833,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 215,
+      "alcance": null,
+      "tempo_medio_ms": 4425,
+      "interacoes": 0
+    },
+    {
+      "id": "3059852074349196",
+      "quando": "2026-12-06T17:27:43+0000",
+      "titulo": "A ÚLTIMA vez que alguém pisou na Lua (faz 54 anos nesta madrugada) 🌕",
+      "link": "https://www.facebook.com/reel/3059852074349196/",
+      "segundos": 40.458,
+      "curtidas": 5,
+      "comentarios": 2,
+      "views": 262,
+      "alcance": null,
+      "tempo_medio_ms": 5438,
+      "interacoes": 3
+    },
+    {
       "id": "1484297813837091",
       "quando": "2026-12-06T11:12:10+0000",
       "titulo": "Uma das MELHORES chuvas de meteoros do ano já começou (e o pico é sem Lua) ☄️",
@@ -1292,9 +1366,9 @@
       "segundos": 39.166,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 243,
+      "views": 256,
       "alcance": null,
-      "tempo_medio_ms": 3249,
+      "tempo_medio_ms": 3647,
       "interacoes": 0
     },
     {
@@ -1305,9 +1379,9 @@
       "segundos": 41.166,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 209,
+      "views": 213,
       "alcance": null,
-      "tempo_medio_ms": 6757,
+      "tempo_medio_ms": 6674,
       "interacoes": 0
     },
     {
@@ -1316,11 +1390,11 @@
       "titulo": "O robô que era pra durar 90 DIAS (e trabalhou 14 anos em Marte) 🤖",
       "link": "https://www.facebook.com/reel/2210499279553648/",
       "segundos": 41.666,
-      "curtidas": 17,
+      "curtidas": 19,
       "comentarios": 0,
-      "views": 1047,
+      "views": 1066,
       "alcance": null,
-      "tempo_medio_ms": 13160,
+      "tempo_medio_ms": 13041,
       "interacoes": 0
     },
     {
@@ -1331,9 +1405,9 @@
       "segundos": 39.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 291,
+      "views": 292,
       "alcance": null,
-      "tempo_medio_ms": 5825,
+      "tempo_medio_ms": 5807,
       "interacoes": 1
     },
     {
@@ -1344,9 +1418,9 @@
       "segundos": 28.875,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 1,
+      "views": 2,
       "alcance": null,
-      "tempo_medio_ms": 16381,
+      "tempo_medio_ms": 9210,
       "interacoes": 0
     },
     {
@@ -1357,9 +1431,9 @@
       "segundos": 40.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 253,
+      "views": 255,
       "alcance": null,
-      "tempo_medio_ms": 6716,
+      "tempo_medio_ms": 6816,
       "interacoes": 0
     },
     {
@@ -1370,9 +1444,9 @@
       "segundos": 38.583,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 279,
+      "views": 280,
       "alcance": null,
-      "tempo_medio_ms": 8265,
+      "tempo_medio_ms": 8370,
       "interacoes": 0
     },
     {
@@ -1383,9 +1457,9 @@
       "segundos": 39.25,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 222,
+      "views": 223,
       "alcance": null,
-      "tempo_medio_ms": 7952,
+      "tempo_medio_ms": 7923,
       "interacoes": 0
     },
     {
@@ -1396,9 +1470,9 @@
       "segundos": 42.666,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 260,
+      "views": 261,
       "alcance": null,
-      "tempo_medio_ms": 7428,
+      "tempo_medio_ms": 7417,
       "interacoes": 0
     },
     {
@@ -1409,9 +1483,9 @@
       "segundos": 43.333,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 259,
+      "views": 260,
       "alcance": null,
-      "tempo_medio_ms": 6561,
+      "tempo_medio_ms": 6699,
       "interacoes": 0
     },
     {
@@ -1461,9 +1535,9 @@
       "segundos": 14.916,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 4,
+      "views": 5,
       "alcance": null,
-      "tempo_medio_ms": 16201,
+      "tempo_medio_ms": 13212,
       "interacoes": 0
     },
     {
@@ -1474,9 +1548,9 @@
       "segundos": 17.21,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 1,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 10309,
       "interacoes": 0
     },
     {
@@ -1487,9 +1561,9 @@
       "segundos": 16.42,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 2,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 1825,
       "interacoes": 0
     },
     {
@@ -1500,9 +1574,9 @@
       "segundos": 17.75,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 1,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 5224,
       "interacoes": 0
     },
     {
@@ -1799,9 +1873,9 @@
       "segundos": 18.17,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 320,
+      "views": 321,
       "alcance": null,
-      "tempo_medio_ms": 5607,
+      "tempo_medio_ms": 5590,
       "interacoes": 0
     },
     {
@@ -1812,9 +1886,9 @@
       "segundos": 18.125,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 276,
+      "views": 277,
       "alcance": null,
-      "tempo_medio_ms": 6307,
+      "tempo_medio_ms": 6287,
       "interacoes": 0
     },
     {
@@ -2033,9 +2107,9 @@
       "segundos": 16.75,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 1,
+      "views": 2,
       "alcance": null,
-      "tempo_medio_ms": 1901,
+      "tempo_medio_ms": 7607,
       "interacoes": 0
     },
     {
@@ -2070,11 +2144,11 @@
       "titulo": "A Lua nasceu de uma BATIDA 💥",
       "link": "https://www.facebook.com/reel/2206095246649556/",
       "segundos": 18.21,
-      "curtidas": 0,
+      "curtidas": 1,
       "comentarios": 0,
-      "views": 1,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 21,
+      "tempo_medio_ms": 10344,
       "interacoes": 0
     },
     {
@@ -2371,9 +2445,9 @@
       "segundos": 42.25,
       "curtidas": 9,
       "comentarios": 0,
-      "views": 502,
+      "views": 504,
       "alcance": null,
-      "tempo_medio_ms": 10146,
+      "tempo_medio_ms": 10124,
       "interacoes": 0
     },
     {
@@ -2813,9 +2887,9 @@
       "segundos": 36.791,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 267,
+      "views": 268,
       "alcance": null,
-      "tempo_medio_ms": 5687,
+      "tempo_medio_ms": 5666,
       "interacoes": 0
     },
     {
@@ -3307,9 +3381,9 @@
       "segundos": 43.868,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 1396,
+      "views": 1397,
       "alcance": null,
-      "tempo_medio_ms": 6296,
+      "tempo_medio_ms": 6291,
       "interacoes": 0
     },
     {
@@ -3320,7 +3394,7 @@
       "segundos": 36.666,
       "curtidas": 84,
       "comentarios": 0,
-      "views": 9088,
+      "views": 9089,
       "alcance": null,
       "tempo_medio_ms": 6587,
       "interacoes": 1
@@ -3817,71 +3891,6 @@
       "views": 1,
       "alcance": null,
       "tempo_medio_ms": 13304,
-      "interacoes": 0
-    },
-    {
-      "id": "2400187267453857",
-      "quando": "2026-10-27T17:11:08+0000",
-      "titulo": "Onde fica a montanha mais alta que não está num planeta? ⛰️",
-      "link": "https://www.facebook.com/reel/2400187267453857/",
-      "segundos": 33.458,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 30911,
-      "interacoes": 0
-    },
-    {
-      "id": "1146919438286110",
-      "quando": "2026-10-27T11:11:17+0000",
-      "titulo": "Esse desenho de ondas de rádio parece uma clave de sol, e quem fez foi um buraco negro. 🎼",
-      "link": "https://www.facebook.com/reel/1146919438286110/",
-      "segundos": 43.272,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 36414,
-      "interacoes": 0
-    },
-    {
-      "id": "1703402484551312",
-      "quando": "2026-10-26T21:11:18+0000",
-      "titulo": "As estrelas da bandeira do Brasil não foram desenhadas ao acaso: é o céu de verdade. 🇧🇷",
-      "link": "https://www.facebook.com/reel/1703402484551312/",
-      "segundos": 39.602,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 9,
-      "alcance": null,
-      "tempo_medio_ms": 3738,
-      "interacoes": 0
-    },
-    {
-      "id": "1144872154543933",
-      "quando": "2026-10-26T11:11:25+0000",
-      "titulo": "Esse arco de luz é uma galáxia inteira entortada por outra que está na frente. 🔭",
-      "link": "https://www.facebook.com/reel/1144872154543933/",
-      "segundos": 43.333,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 37542,
-      "interacoes": 0
-    },
-    {
-      "id": "2604303640327624",
-      "quando": "2026-10-25T21:11:21+0000",
-      "titulo": "Hoje à noite a Lua fica cheia, e ela tem nome: Lua do Caçador. 🌕",
-      "link": "https://www.facebook.com/reel/2604303640327624/",
-      "segundos": 45.466,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 3622,
       "interacoes": 0
     }
   ],
