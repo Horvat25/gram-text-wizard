@@ -8975,5 +8975,56 @@
     "legenda": "",
     "slug": "story-pergunta-2026-12-09",
     "status": "agendado"
+  },
+  {
+    "quando": "2026-12-10T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/70747029-346b-46c1-b80b-5c356616c4ae.mp4",
+    "legenda": "Saiu o maior mapa da nossa galáxia: quase 2 BILHÕES de estrelas 🌌\n\nEm 02/12, a Agência Espacial Europeia publicou o quarto pacote de dados da sonda Gaia: posição, brilho e movimento de quase dois bilhões de estrelas da Via Láctea. Tem até o primeiro mapa 3D direto da Grande Nuvem de Magalhães, aquela manchinha clara que a gente vê aqui do Hemisfério Sul. Hoje, lá pelas 22h, ela fica no céu do sul.\n\n🌌 Quer uma galáxia no teto do quarto? O link do projetor está na bio. #publi\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: ESA — \"Gaia unveils two-billion-star map of our galaxy and beyond\" (02/12/2026).\n\n(Link de afiliado: o perfil pode receber comissão pelas compras, sem custo extra pra você.)\n\n#gaia #vialactea #astronomia #neuralupdate",
+    "slug": "nw-gaia-o-maior-mapa-da-galaxia-saiu",
+    "status": "agendado",
+    "comentario": "🌌 Se você pudesse procurar uma coisa nesse mapa de 2 bilhões de estrelas, o que seria? 👇"
+  },
+  {
+    "quando": "2026-12-10T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/d725e406-cd7d-4a69-b3dd-eada56286705.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-10",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-10T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/66fed933-0d81-47f9-a709-ea676229d70f.mp4",
+    "legenda": "As fotos de Plutão levaram MAIS DE UM ANO pra chegar aqui 🐢\n\nEm 14/07/2015, a sonda New Horizons passou voando por Plutão, sem frear, depois de nove anos e meio de viagem. Gravou tudo na memória e foi mandando aos poucos: a quase 5 bilhões de km, o sinal chegava mais lento que internet discada. Cada foto vinha linha por linha, e os últimos dados só chegaram em outubro de 2016. Foi assim que conhecemos o coração de Plutão: uma planície de gelo de uns 1.600 km de largura.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA Science — New Horizons.\n\n#plutao #nasa #astronomia #neuralupdate",
+    "slug": "pl124-as-fotos-de-plutao-levaram-mais-de-um-ano-pra-chegar",
+    "status": "agendado",
+    "comentario": "🐢 Mais lento que internet discada! Você ainda lembra do barulhinho da conexão? 👇"
+  },
+  {
+    "quando": "2026-12-10T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/32047074-9ef6-41c1-b1ff-9d9d1ef22264.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-10",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-10T21:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/5626aa4f-2ce0-4087-8e60-b2fba2bcdf14.mp4",
+    "legenda": "Em São Paulo, a sua SOMBRA some ao meio-dia (e não é todo dia) ☀️\n\nA linha do Trópico de Capricórnio passa pela cidade de São Paulo. Em dezembro, o Sol do meio-dia sobe até essa linha. No dia 21/12, por volta do meio-dia, ele chega praticamente no alto da cabeça de quem está em SP, e a sombra fica toda escondida embaixo dos pés. Em junho é o contrário: ao meio-dia a sombra de uma pessoa passa de 1,80 m.\n\n📤 Manda pra alguém de São Paulo.\n\n📚 Fonte: posições do Sol calculadas com o astronomy-engine para São Paulo (21/06 e 21/12/2026).\n\n#saopaulo #sol #curiosidades #neuralupdate",
+    "slug": "viral-em-sao-paulo-a-sua-sombra-some-ao-meio-dia",
+    "status": "agendado",
+    "comentario": "☀️ Dia 21, ao meio-dia, o Sol fica no alto da cabeça de quem mora em São Paulo. Você é de qual cidade? 👇"
+  },
+  {
+    "quando": "2026-12-10T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/f79da2a8-3c56-44ff-8874-ad7452492db0.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-10",
+    "status": "agendado"
   }
 ]
