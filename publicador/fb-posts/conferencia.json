@@ -1,23 +1,32 @@
 {
-  "em": "2026-12-06T13:17:25.939Z",
-  "agendados": [
+  "em": "2026-12-07T00:09:16.636Z",
+  "agendados": [],
+  "ultimos_publicados": [
     {
       "id": "962589380261249_122163435921153806",
-      "quando": "2026-12-06T22:30:00.000Z",
+      "quando": "2026-12-06T22:30:00+0000",
       "inicio": "Por que a Lua não cai na Terra? Resposta curiosa: "
     },
     {
+      "id": "962589380261249_122164053243153806",
+      "quando": "2026-12-06T21:05:45+0000",
+      "inicio": "Num céu escuro dá pra ver 2.500 ESTRELAS de uma ve"
+    },
+    {
       "id": "962589380261249_122163435879153806",
-      "quando": "2026-12-06T18:30:00.000Z",
+      "quando": "2026-12-06T18:30:01+0000",
       "inicio": "Isso é o polo sul de Júpiter. Cada círculo dessa i"
     },
     {
+      "id": "962589380261249_122164030881153806",
+      "quando": "2026-12-06T17:28:13+0000",
+      "inicio": "A ÚLTIMA vez que alguém pisou na Lua (faz 54 anos "
+    },
+    {
       "id": "962589380261249_122163435657153806",
-      "quando": "2026-12-06T14:00:00.000Z",
+      "quando": "2026-12-06T14:00:11+0000",
       "inicio": "Agora, enquanto você lê isso, você está andando a "
-    }
-  ],
-  "ultimos_publicados": [
+    },
     {
       "id": "962589380261249_122163996855153806",
       "quando": "2026-12-06T11:12:38+0000",
@@ -52,31 +61,6 @@
       "id": "962589380261249_122163435147153806",
       "quando": "2026-12-05T14:00:01+0000",
       "inicio": "Tem um hexágono no polo norte de Saturno. Um hexág"
-    },
-    {
-      "id": "962589380261249_122163869679153806",
-      "quando": "2026-12-05T11:14:29+0000",
-      "inicio": "Uma estrela soltou um laço de gás GIGANTE (chega a"
-    },
-    {
-      "id": "962589380261249_122163435009153806",
-      "quando": "2026-12-05T10:00:00+0000",
-      "inicio": "O Ano-Novo chega no Brasil quatro vezes. O país te"
-    },
-    {
-      "id": "962589380261249_122163434973153806",
-      "quando": "2026-12-04T22:30:01+0000",
-      "inicio": "Hoje de madrugada tem três pontos brilhantes quase"
-    },
-    {
-      "id": "962589380261249_122163785571153806",
-      "quando": "2026-12-04T21:12:30+0000",
-      "inicio": "A estrela mais PERTO do céu do Brasil está mostran"
-    },
-    {
-      "id": "962589380261249_122163434943153806",
-      "quando": "2026-12-04T18:30:01+0000",
-      "inicio": "Já reparou que a Lua mostra sempre o mesmo \"rosto\""
     }
   ]
 }
