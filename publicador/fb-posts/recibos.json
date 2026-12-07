@@ -1429,5 +1429,10 @@
     "tentativas": 1,
     "id": "1448775030660080",
     "state": "PUBLICADO"
+  },
+  "fb-story-aula-2026-12-06": {
+    "quando": "2026-12-06T19:00:00.000Z",
+    "tipo": "story",
+    "state": "PERDIDO"
   }
 }
