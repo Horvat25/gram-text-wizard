@@ -1,29 +1,25 @@
 {
- "gerado_em": "2026-12-07T22:30:39.791Z",
+ "gerado_em": "2026-12-08T21:13:47.204Z",
  "conta": {
   "username": "neuralupdate",
-  "seguidores": 1323,
-  "publicacoes": 1283
+  "seguidores": 1321,
+  "publicacoes": 1285
  },
- "total_listado": 1212,
- "com_tempo_assistido": 599,
+ "total_listado": 1214,
+ "com_tempo_assistido": 601,
  "sem_insights": 0,
  "conta_insights": {
   "series": {
    "seguidores_por_dia": [
     {
-     "de": "2026-11-08",
-     "ate": "2026-12-06",
+     "de": "2026-11-09",
+     "ate": "2026-12-07",
      "data": [
       {
        "id": "17841478894893058/insights/follower_count/day",
        "name": "follower_count",
        "period": "day",
        "values": [
-        {
-         "value": 1,
-         "end_time": "2026-11-09T08:00:00+0000"
-        },
         {
          "value": 0,
          "end_time": "2026-11-10T08:00:00+0000"
@@ -131,6 +127,10 @@
         {
          "value": 4,
          "end_time": "2026-12-06T08:00:00+0000"
+        },
+        {
+         "value": 0,
+         "end_time": "2026-12-07T08:00:00+0000"
         }
        ],
        "title": "Número de seguidores",
@@ -322,7 +322,7 @@
     },
     {
      "de": "2026-11-09",
-     "ate": "2026-12-07",
+     "ate": "2026-12-08",
      "data": [
       {
        "id": "17841478894893058/insights/follows_and_unfollows/day",
@@ -347,8 +347,30 @@
             "dimension_values": [
              "NON_FOLLOWER"
             ],
-            "value": 25
+            "value": 27
            }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "de": "2026-12-08",
+     "ate": "2026-12-08",
+     "data": [
+      {
+       "id": "17841478894893058/insights/follows_and_unfollows/day",
+       "name": "follows_and_unfollows",
+       "period": "day",
+       "title": "Começaram a seguir e deixaram de seguir",
+       "description": "O número de contas que começaram a seguir você menos o número de contas que deixaram de seguir ou saíram do Instagram no período selecionado.",
+       "total_value": {
+        "breakdowns": [
+         {
+          "dimension_keys": [
+           "follow_type"
           ]
          }
         ]
@@ -590,7 +612,7 @@
     },
     {
      "de": "2026-11-09",
-     "ate": "2026-12-07",
+     "ate": "2026-12-08",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -599,7 +621,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 11403
+        "value": 11491
        }
       },
       {
@@ -609,7 +631,7 @@
        "title": "Visualizações",
        "description": "O número de vezes que seu conteúdo foi reproduzido ou exibido. O conteúdo inclui reels, posts e stories.",
        "total_value": {
-        "value": 22462
+        "value": 22650
        }
       },
       {
@@ -619,7 +641,7 @@
        "title": "Contas com engajamento",
        "description": "O número de contas que interagiram com seu conteúdo, inclusive em anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. As interações podem ser ações como curtir, salvar, comentar, compartilhar ou responder. Essas métricas são estimadas e estão em desenvolvimento.",
        "total_value": {
-        "value": 413
+        "value": 414
        }
       },
       {
@@ -629,7 +651,53 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 898
+        "value": 902
+       }
+      }
+     ]
+    },
+    {
+     "de": "2026-12-08",
+     "ate": "2026-12-08",
+     "data": [
+      {
+       "id": "17841478894893058/insights/reach/day",
+       "name": "reach",
+       "period": "day",
+       "title": "Contas alcançadas",
+       "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
+       "total_value": {
+        "value": 478
+       }
+      },
+      {
+       "id": "17841478894893058/insights/views/day",
+       "name": "views",
+       "period": "day",
+       "title": "Visualizações",
+       "description": "O número de vezes que seu conteúdo foi reproduzido ou exibido. O conteúdo inclui reels, posts e stories.",
+       "total_value": {
+        "value": 665
+       }
+      },
+      {
+       "id": "17841478894893058/insights/accounts_engaged/day",
+       "name": "accounts_engaged",
+       "period": "day",
+       "title": "Contas com engajamento",
+       "description": "O número de contas que interagiram com seu conteúdo, inclusive em anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. As interações podem ser ações como curtir, salvar, comentar, compartilhar ou responder. Essas métricas são estimadas e estão em desenvolvimento.",
+       "total_value": {
+        "value": 11
+       }
+      },
+      {
+       "id": "17841478894893058/insights/total_interactions/day",
+       "name": "total_interactions",
+       "period": "day",
+       "title": "Interações com o conteúdo",
+       "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
+       "total_value": {
+        "value": 14
        }
       }
      ]
@@ -656,15 +724,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 20744
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 224
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 20744
            }
           ]
          }
@@ -730,15 +798,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
-            ],
-            "value": 685
-           },
-           {
-            "dimension_values": [
              "NON_FOLLOWER"
             ],
             "value": 30185
+           },
+           {
+            "dimension_values": [
+             "FOLLOWER"
+            ],
+            "value": 685
            }
           ]
          }
@@ -767,15 +835,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
-            ],
-            "value": 654
-           },
-           {
-            "dimension_values": [
              "NON_FOLLOWER"
             ],
             "value": 20920
+           },
+           {
+            "dimension_values": [
+             "FOLLOWER"
+            ],
+            "value": 654
            }
           ]
          }
@@ -823,7 +891,7 @@
     },
     {
      "de": "2026-11-09",
-     "ate": "2026-12-07",
+     "ate": "2026-12-08",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -832,7 +900,44 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 11403,
+        "value": 11491,
+        "breakdowns": [
+         {
+          "dimension_keys": [
+           "follow_type"
+          ],
+          "results": [
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 11121
+           },
+           {
+            "dimension_values": [
+             "FOLLOWER"
+            ],
+            "value": 329
+           }
+          ]
+         }
+        ]
+       }
+      }
+     ]
+    },
+    {
+     "de": "2026-12-08",
+     "ate": "2026-12-08",
+     "data": [
+      {
+       "id": "17841478894893058/insights/reach/day",
+       "name": "reach",
+       "period": "day",
+       "title": "Contas alcançadas",
+       "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
+       "total_value": {
+        "value": 483,
         "breakdowns": [
          {
           "dimension_keys": [
@@ -843,13 +948,13 @@
             "dimension_values": [
              "FOLLOWER"
             ],
-            "value": 326
+            "value": 38
            },
            {
             "dimension_values": [
              "NON_FOLLOWER"
             ],
-            "value": 11038
+            "value": 448
            }
           ]
          }
@@ -882,7 +987,7 @@
             "dimension_values": [
              "13-17"
             ],
-            "value": 6
+            "value": 5
            },
            {
             "dimension_values": [
@@ -894,7 +999,7 @@
             "dimension_values": [
              "25-34"
             ],
-            "value": 303
+            "value": 302
            },
            {
             "dimension_values": [
@@ -953,7 +1058,7 @@
             "dimension_values": [
              "M"
             ],
-            "value": 1043
+            "value": 1041
            },
            {
             "dimension_values": [
@@ -1042,7 +1147,7 @@
             "dimension_values": [
              "BR"
             ],
-            "value": 1281
+            "value": 1279
            },
            {
             "dimension_values": [
@@ -1113,7 +1218,7 @@
             "dimension_values": [
              "São Paulo, São Paulo (state)"
             ],
-            "value": 101
+            "value": 99
            },
            {
             "dimension_values": [
@@ -1153,12 +1258,6 @@
            },
            {
             "dimension_values": [
-             "Camaçari, Bahia"
-            ],
-            "value": 5
-           },
-           {
-            "dimension_values": [
              "Maceió, Alagoas"
             ],
             "value": 10
@@ -1179,7 +1278,7 @@
             "dimension_values": [
              "Porto Alegre, Rio Grande do Sul"
             ],
-            "value": 12
+            "value": 13
            },
            {
             "dimension_values": [
@@ -1192,6 +1291,12 @@
              "Águas Lindas de Goiás, Goiás"
             ],
             "value": 6
+           },
+           {
+            "dimension_values": [
+             "Gama, Federal District"
+            ],
+            "value": 5
            },
            {
             "dimension_values": [
@@ -1245,7 +1350,7 @@
             "dimension_values": [
              "São Bernardo do Campo, São Paulo (state)"
             ],
-            "value": 8
+            "value": 9
            },
            {
             "dimension_values": [
@@ -1287,7 +1392,7 @@
             "dimension_values": [
              "Fortaleza, Ceará"
             ],
-            "value": 31
+            "value": 30
            },
            {
             "dimension_values": [
@@ -2617,13 +2722,29 @@
   "erros": [
    {
     "pedido": "seguidores_por_dia",
-    "janela": "2026-12-07",
+    "janela": "2026-12-08",
     "erro": "(#100) since param is not valid. Metrics data is available for the last 2 years"
    }
   ]
  },
  "comentarios": {
   "porMidia": {
+   "17963808630266494": [
+    {
+     "texto": "🚁 E aí, quem voou primeiro: Santos Dumont ou os irmãos Wright? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-08T17:01:21+0000",
+     "respostas": []
+    }
+   ],
+   "18141768799656525": [
+    {
+     "texto": "🚀 Ela só chega em 2030. Que idade você vai ter quando ela chegar em Júpiter? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-08T11:01:20+0000",
+     "respostas": []
+    }
+   ],
    "17984036193148140": [
     {
      "texto": "⚡ Na sua cidade essa época também é de muito raio? Conta de onde você é 👇",
@@ -2645,7 +2766,13 @@
      "texto": "Não devem ser humanos estes astronautas",
      "curtidas": 0,
      "quando": "2026-12-07T12:25:57+0000",
-     "respostas": []
+     "respostas": [
+      {
+       "texto": "Kkk são de carne e osso, Clóvis! 🚀 Mas treinam anos pra aguentar o foguete e o espaço. O pouso na Lua é que vai ter que esperar mais um pouco.",
+       "quando": "2026-12-08T15:24:19+0000",
+       "curtidas": 0
+      }
+     ]
     },
     {
      "texto": "🚀 Pouso marcado pra 2028 com a Artemis IV. Você aposta que sai nessa data ou atrasa de novo? 👇",
@@ -2883,7 +3010,13 @@
      "texto": "Buraco sem vergonha",
      "curtidas": 0,
      "quando": "2026-12-03T12:49:46+0000",
-     "respostas": []
+     "respostas": [
+      {
+       "texto": "Kkk sem vergonha mesmo, Clóvis! 😄 A boa notícia é que ele tá fechando aos poucos, desde que o mundo proibiu os gases que comiam o ozônio.",
+       "quando": "2026-12-08T14:46:50+0000",
+       "curtidas": 0
+      }
+     ]
     },
     {
      "texto": "🌍 Você sabia que esse buraco abre e fecha todo ano? 👇",
@@ -6779,6 +6912,50 @@
  "nota": "ig_reels_avg_watch_time vem em milissegundos. Dividir pela duração do Reel dá a retenção média.",
  "itens": [
   {
+   "id": "17963808630266494",
+   "quando": "2026-12-08T17:01:14+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dgsfc9whXBm/",
+   "titulo": "Como voar em MARTE se lá quase não tem ar? 🚁",
+   "legenda": "Como voar em MARTE se lá quase não tem ar? 🚁\n\nEm 19/04/2021, o Ingenuity, um helicóptero da NASA mais leve que um gato, fez o primeiro voo com motor em outro planeta. O ar de Marte é tão ralo que as hélices precisavam girar muito mais rápido que as de um helicóptero daqui. Ele levava até um pedacinho do tecido do avião dos irmãos Wright. Era pra ser só um teste de 5 voos: acabou voando 72 vezes e provou que dá pra voar até onde quase não tem ar.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA Science — Ingenuity Mars Helicopter; NASA/JPL.\n\n#marte #nasa #astronomia #neuralupdate",
+   "curtidas_campo": 5,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 265,
+   "reach": 201,
+   "likes": 5,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 6,
+   "ig_reels_avg_watch_time": 16600,
+   "ig_reels_video_view_total_time": 3469574,
+   "reels_skip_rate": 31.3,
+   "reposts": 0
+  },
+  {
+   "id": "18141768799656525",
+   "quando": "2026-12-08T11:01:13+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dgr2QOgttOt/",
+   "titulo": "Uma nave da NASA passou a 3 mil km da Terra (e saiu MAIS rápida) 🚀",
+   "legenda": "Uma nave da NASA passou a 3 mil km da Terra (e saiu MAIS rápida) 🚀\n\nNo dia 03/12, a Europa Clipper passou raspando na Terra, a uns 3 mil km de altura, sobre o Atlântico. Ela usou a nossa gravidade como estilingue: ganhou velocidade sem gastar combustível e seguiu rumo a Júpiter. O destino é Europa, uma lua coberta de gelo que esconde um oceano de água salgada por baixo, com mais água que todos os mares da Terra juntos. A chegada está prevista para 2030.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: NASA Science — Europa Clipper; Universe Today — \"Slingshot Earth\"; Sky & Telescope (dez/2026).\n\n#nasa #jupiter #europa #neuralupdate",
+   "curtidas_campo": 3,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 140,
+   "reach": 120,
+   "likes": 3,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 12699,
+   "ig_reels_video_view_total_time": 1549375,
+   "reels_skip_rate": 47.5,
+   "reposts": 0
+  },
+  {
    "id": "17984036193148140",
    "quando": "2026-12-07T21:01:07+0000",
    "tipo": "REELS",
@@ -6788,16 +6965,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 113,
-   "reach": 56,
+   "views": 312,
+   "reach": 254,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 8361,
-   "ig_reels_video_view_total_time": 459885,
-   "reels_skip_rate": 34.7,
+   "ig_reels_avg_watch_time": 10796,
+   "ig_reels_video_view_total_time": 2753017,
+   "reels_skip_rate": 56.8,
    "reposts": 0
   },
   {
@@ -6807,19 +6984,19 @@
    "link": "https://www.instagram.com/reel/Dgp6qoqq7s8/",
    "titulo": "A sonda que pousou no INFERNO de Vênus (e mandou foto de lá) 🌋",
    "legenda": "A sonda que pousou no INFERNO de Vênus (e mandou foto de lá) 🌋\n\nEm 01/03/1982, a sonda soviética Venera 13 pousou em Vênus. Lá embaixo fazia cerca de 457 °C, quente o bastante pra derreter chumbo, e a pressão do ar era quase 90 vezes a da Terra, como estar quase um quilômetro debaixo do mar. Ela foi feita pra durar uns 30 minutos e aguentou 127, mandando as primeiras fotos coloridas do chão de Vênus: placas de pedra achatada até o horizonte. Até hoje, as fotos mais nítidas do chão de Vênus são dessa época.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA NSSDCA — Venera 13 Descent Craft/Lander (1981-106D).\n\n#venus #astronomia #aula #neuralupdate",
-   "curtidas_campo": 1,
+   "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 19,
-   "reach": 12,
-   "likes": 1,
+   "views": 134,
+   "reach": 112,
+   "likes": 3,
    "comments": 1,
    "shares": 1,
    "saved": 0,
-   "total_interactions": 3,
-   "ig_reels_avg_watch_time": 13666,
-   "ig_reels_video_view_total_time": 177669,
-   "reels_skip_rate": 53.8,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 10416,
+   "ig_reels_video_view_total_time": 1218770,
+   "reels_skip_rate": 51.7,
    "reposts": 0
   },
   {
@@ -6829,19 +7006,19 @@
    "link": "https://www.instagram.com/reel/DgpRdRdMiKu/",
    "titulo": "A próxima Artemis NÃO vai pousar na Lua (vai treinar perto da Terra) 🚀",
    "legenda": "A próxima Artemis NÃO vai pousar na Lua (vai treinar perto da Terra) 🚀\n\nA NASA mudou o plano da Artemis III: em vez de descer na Lua, a missão com astronautas vai ficar em órbita perto da Terra em 2027, treinando o encontro da cápsula Orion com as naves que vão fazer o pouso. A tripulação já foi conhecer a Orion no Centro Espacial Kennedy. Um dos astronautas, Frank Rubio, tem 371 dias seguidos no espaço, o recorde americano. O pouso ficou para a Artemis IV, a partir de 2028.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: NASA — \"NASA's Artemis III Mission to Test Future Moon Lander Operations\" e \"Our Artemis III Crew\"; Lockheed Martin Space (02/12/2026); The Planetary Society.\n\n#artemis #nasa #lua #neuralupdate",
-   "curtidas_campo": 5,
-   "comentarios_campo": 2,
+   "curtidas_campo": 6,
+   "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 198,
-   "reach": 165,
-   "likes": 5,
-   "comments": 2,
+   "views": 235,
+   "reach": 199,
+   "likes": 6,
+   "comments": 3,
    "shares": 0,
-   "saved": 0,
-   "total_interactions": 8,
-   "ig_reels_avg_watch_time": 10240,
-   "ig_reels_video_view_total_time": 1771575,
-   "reels_skip_rate": 65.9,
+   "saved": 1,
+   "total_interactions": 11,
+   "ig_reels_avg_watch_time": 10000,
+   "ig_reels_video_view_total_time": 2080179,
+   "reels_skip_rate": 62.5,
    "reposts": 1
   },
   {
@@ -6854,8 +7031,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 24,
-   "reach": 14,
+   "views": 33,
+   "reach": 19,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -6873,16 +7050,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 29,
-   "reach": 23,
+   "views": 32,
+   "reach": 26,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 8958,
-   "ig_reels_video_view_total_time": 215011,
-   "reels_skip_rate": 70.8,
+   "ig_reels_avg_watch_time": 8092,
+   "ig_reels_video_view_total_time": 218485,
+   "reels_skip_rate": 74.1,
    "reposts": 0
   },
   {
@@ -6892,16 +7069,16 @@
    "link": "https://www.instagram.com/p/DgngnOOGk_4/",
    "titulo": "Isso é o polo sul de Júpiter. Cada círculo dessa imagem é um ciclone.",
    "legenda": "Isso é o polo sul de Júpiter. Cada círculo dessa imagem é um ciclone.\n\nSão seis: cinco girando em volta de um no centro, como uma roda. Ninguém sabia que eles existiam até a sonda Juno, da NASA, passar por cima dos polos de Júpiter, que nunca tinham sido vistos de perto.\n\nA imagem foi feita em 2 de fevereiro de 2017 com uma câmera de infravermelho, que mede o calor que sai do planeta. As partes mais claras são as mais quentes, onde dá pra enxergar mais fundo nas nuvens.\n\nE a figura muda: anos depois, a Juno viu um ciclone novo entrar na roda, que passou de cinco pra seis em volta do centro. Lá no polo, o vento de Júpiter se organiza em desenho geométrico. 🌀\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA/JPL-Caltech/SwRI/ASI/INAF/JIRAM (sonda Juno)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
-   "curtidas_campo": 0,
+   "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 42,
-   "reach": 14,
-   "likes": 0,
+   "views": 46,
+   "reach": 17,
+   "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 1,
+   "total_interactions": 2,
    "reposts": 0
   },
   {
@@ -6914,16 +7091,16 @@
    "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 141,
-   "reach": 122,
+   "views": 144,
+   "reach": 125,
    "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 6913,
-   "ig_reels_video_view_total_time": 864198,
-   "reels_skip_rate": 63.7,
+   "ig_reels_avg_watch_time": 6774,
+   "ig_reels_video_view_total_time": 873906,
+   "reels_skip_rate": 64.6,
    "reposts": 0
   },
   {
@@ -6936,8 +7113,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 35,
-   "reach": 17,
+   "views": 39,
+   "reach": 20,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -6955,16 +7132,16 @@
    "curtidas_campo": 15,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 267,
-   "reach": 230,
+   "views": 268,
+   "reach": 231,
    "likes": 15,
    "comments": 1,
    "shares": 5,
    "saved": 1,
    "total_interactions": 22,
-   "ig_reels_avg_watch_time": 6216,
-   "ig_reels_video_view_total_time": 1460909,
-   "reels_skip_rate": 71.2,
+   "ig_reels_avg_watch_time": 6168,
+   "ig_reels_video_view_total_time": 1461980,
+   "reels_skip_rate": 71.4,
    "reposts": 0
   },
   {
@@ -6977,8 +7154,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 26,
-   "reach": 10,
+   "views": 32,
+   "reach": 13,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -6996,8 +7173,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 35,
-   "reach": 19,
+   "views": 36,
+   "reach": 20,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7015,16 +7192,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 128,
-   "reach": 104,
+   "views": 129,
+   "reach": 105,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 4755,
-   "ig_reels_video_view_total_time": 523054,
-   "reels_skip_rate": 82.6,
+   "ig_reels_avg_watch_time": 4718,
+   "ig_reels_video_view_total_time": 523713,
+   "reels_skip_rate": 82.7,
    "reposts": 1
   },
   {
@@ -7037,8 +7214,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 18,
-   "reach": 9,
+   "views": 20,
+   "reach": 11,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7056,16 +7233,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 133,
-   "reach": 117,
+   "views": 134,
+   "reach": 118,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 11493,
-   "ig_reels_video_view_total_time": 1379228,
-   "reels_skip_rate": 45,
+   "ig_reels_avg_watch_time": 11406,
+   "ig_reels_video_view_total_time": 1380211,
+   "reels_skip_rate": 45.5,
    "reposts": 0
   },
   {
@@ -7078,8 +7255,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 41,
-   "reach": 15,
+   "views": 43,
+   "reach": 17,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7097,16 +7274,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 125,
-   "reach": 107,
+   "views": 126,
+   "reach": 108,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 8907,
-   "ig_reels_video_view_total_time": 988689,
-   "reels_skip_rate": 64.2,
+   "ig_reels_avg_watch_time": 8835,
+   "ig_reels_video_view_total_time": 989564,
+   "reels_skip_rate": 64.5,
    "reposts": 0
   },
   {
@@ -7119,8 +7296,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 16,
-   "reach": 9,
+   "views": 17,
+   "reach": 10,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7138,8 +7315,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 29,
-   "reach": 13,
+   "views": 30,
+   "reach": 14,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7179,8 +7356,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 47,
-   "reach": 18,
+   "views": 49,
+   "reach": 20,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -7217,16 +7394,16 @@
    "link": "https://www.instagram.com/p/Dgh6aCWkXqp/",
    "titulo": "Essa é a Nebulosa Cabeça de Cavalo. E ela fica bem do lado das Três Marias.",
    "legenda": "Essa é a Nebulosa Cabeça de Cavalo. E ela fica bem do lado das Três Marias.\n\nEla é uma nuvem gigante de gás e poeira na constelação de Órion, a uns 1.500 anos-luz daqui. Com luz comum, ela aparece como uma silhueta escura, recortada contra um fundo brilhante, e daí vem o nome.\n\nEssa foto foi feita pelo telescópio espacial Hubble em luz infravermelha, que atravessa a poeira. Por isso a \"cabeça\" parece transparente, quase de fumaça, e dá pra ver estrelas atrás dela. A imagem foi divulgada em 2013, no aniversário de 23 anos do Hubble.\n\nPra ver a nebulosa de verdade é preciso telescópio e foto de longa exposição. Mas o lugar onde ela está você acha a olho nu: as Três Marias já aparecem no leste depois das 21h nesta época do ano. 🐴\n\n🔖 Salva pra mostrar pra alguém depois.\n📤 Manda pra quem curte céu.\n\n📷 NASA, ESA e Hubble Heritage Team (STScI/AURA)\n\n#astronomia #espaco #ciencia #universo #neuralupdate",
-   "curtidas_campo": 0,
+   "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 17,
-   "reach": 11,
-   "likes": 0,
+   "views": 19,
+   "reach": 13,
+   "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 1,
+   "total_interactions": 2,
    "reposts": 0
   },
   {
@@ -7261,8 +7438,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 18,
-   "reach": 6,
+   "views": 19,
+   "reach": 7,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7280,8 +7457,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 21,
-   "reach": 8,
+   "views": 31,
+   "reach": 10,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7321,8 +7498,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 21,
-   "reach": 10,
+   "views": 22,
+   "reach": 11,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7340,16 +7517,16 @@
    "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 257,
+   "views": 258,
    "reach": 216,
    "likes": 4,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 12755,
-   "ig_reels_video_view_total_time": 2895428,
-   "reels_skip_rate": 46.5,
+   "ig_reels_avg_watch_time": 12705,
+   "ig_reels_video_view_total_time": 2896844,
+   "reels_skip_rate": 46.7,
    "reposts": 0
   },
   {
@@ -7362,8 +7539,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 62,
-   "reach": 32,
+   "views": 66,
+   "reach": 35,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7381,8 +7558,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 16,
-   "reach": 6,
+   "views": 18,
+   "reach": 8,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7417,18 +7594,18 @@
    "titulo": "O buraco na camada de ozônio deste ano foi do tamanho de mais de 3 BRASIS 🌍",
    "legenda": "O buraco na camada de ozônio deste ano foi do tamanho de mais de 3 BRASIS 🌍\n\nSegundo a ESA (26/11/2026), o buraco na camada de ozônio sobre a Antártida em 2026 foi um dos maiores em 48 anos: em 20/09 chegou a 27,3 milhões de km², cerca de 31% acima da média dos últimos 20 anos e mais de 3 vezes a área do Brasil (8,5 milhões de km²). A causa foi um vórtice polar forte e persistente. Apesar da área grande, a profundidade ficou perto da média, e a recuperação de longo prazo da camada de ozônio continua no caminho certo. O buraco se forma todo ano em agosto e costuma fechar até o fim de dezembro. Os dados são do satélite europeu Sentinel-5P (Copernicus).\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: ESA — \"Ozone hole one of the largest in decades\" (26/11/2026), dados do Copernicus Sentinel-5P; área do Brasil: IBGE.\n\n#ozonio #ciencia #meioambiente #neuralupdate",
    "curtidas_campo": 3,
-   "comentarios_campo": 2,
+   "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 138,
-   "reach": 120,
+   "views": 139,
+   "reach": 121,
    "likes": 3,
-   "comments": 2,
+   "comments": 3,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 6,
-   "ig_reels_avg_watch_time": 12169,
-   "ig_reels_video_view_total_time": 1496874,
-   "reels_skip_rate": 50.4,
+   "total_interactions": 7,
+   "ig_reels_avg_watch_time": 12085,
+   "ig_reels_video_view_total_time": 1498640,
+   "reels_skip_rate": 50.8,
    "reposts": 1
   },
   {
@@ -7460,8 +7637,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 29,
-   "reach": 11,
+   "views": 30,
+   "reach": 12,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7621,8 +7798,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 55,
-   "reach": 30,
+   "views": 56,
+   "reach": 31,
    "likes": 1,
    "comments": 3,
    "shares": 0,
@@ -14954,16 +15131,16 @@
    "link": "https://www.instagram.com/reel/DcmuNvSkdTg/",
    "titulo": "Três buracos negros supermassivos na mesma galáxia: anunciado em 12 de agosto de 2026 pelo Instituto Max Planck de Física Extraterrestre, co",
    "legenda": "Três buracos negros supermassivos na mesma galáxia: anunciado em 12 de agosto de 2026 pelo Instituto Max Planck de Física Extraterrestre, com dados do telescópio James Webb. A galáxia J0148-4214 está a mais de 12,5 bilhões de anos-luz, e a vemos como era cerca de 1,2 bilhão de anos depois do Big Bang. Os três estão ativos, devorando matéria. Dois ficam perto do centro, separados por apenas 620 anos-luz, e devem se fundir em algumas centenas de milhões de anos. O terceiro está a cerca de 5.500 anos-luz do centro. É a primeira vez que três buracos negros supermassivos são detectados numa única galáxia, e sugere que fusões foram um atalho para eles crescerem tão rápido no universo jovem.\n\n#buraconegro #astronomia #neuralupdate",
-   "curtidas_campo": 51,
+   "curtidas_campo": 50,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 1615,
    "reach": 1307,
-   "likes": 51,
+   "likes": 50,
    "comments": 1,
    "shares": 4,
    "saved": 3,
-   "total_interactions": 59,
+   "total_interactions": 58,
    "ig_reels_avg_watch_time": 20528,
    "ig_reels_video_view_total_time": 27406057,
    "reels_skip_rate": 35.1,
@@ -15221,15 +15398,15 @@
    "curtidas_campo": 32,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1164,
-   "reach": 870,
+   "views": 1165,
+   "reach": 872,
    "likes": 32,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 33,
-   "ig_reels_avg_watch_time": 16655,
-   "ig_reels_video_view_total_time": 15506206,
+   "ig_reels_avg_watch_time": 16680,
+   "ig_reels_video_view_total_time": 15546261,
    "reels_skip_rate": 37.4,
    "reposts": 0
   },
