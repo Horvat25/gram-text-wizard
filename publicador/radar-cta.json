@@ -1,5 +1,5 @@
 {
- "gerado_em": "2026-12-07T22:45:50.366Z",
+ "gerado_em": "2026-12-08T21:20:51.125Z",
  "contas_lidas": 7,
  "contas_invalidas": [
   "canaldoschwarza: Invalid user id",
@@ -14,19 +14,19 @@
    "usuario": "spacetoday",
    "grupo": "astronomia-grande",
    "ok": true,
-   "seguidores": 2567933,
+   "seguidores": 2567339,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
    "comentarios_por_curtida_com_pedido": null,
-   "comentarios_por_curtida_sem_pedido": 0.014,
+   "comentarios_por_curtida_sem_pedido": 0.013,
    "melhores_pedidos": []
   },
   {
    "usuario": "cienciatododia",
    "grupo": "ciencia-grande",
    "ok": true,
-   "seguidores": 17738,
+   "seguidores": 17754,
    "posts_lidos": 0,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -44,12 +44,12 @@
    "usuario": "olhardigital",
    "grupo": "ciencia-tech",
    "ok": true,
-   "seguidores": 594305,
+   "seguidores": 594467,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
    "comentarios_por_curtida_com_pedido": null,
-   "comentarios_por_curtida_sem_pedido": 0.04,
+   "comentarios_por_curtida_sem_pedido": 0.047,
    "melhores_pedidos": []
   },
   {
@@ -146,7 +146,7 @@
    "usuario": "intrinseca",
    "grupo": "livros",
    "ok": true,
-   "seguidores": 1059399,
+   "seguidores": 1059526,
    "posts_lidos": 50,
    "pct_posts_pedindo": 0,
    "palavras": {},
@@ -163,13 +163,148 @@
   },
   {
    "hashtag": "achadinhosdashopee",
-   "ok": false,
-   "erro": "Please reduce the amount of data you're asking for, then retry your request"
+   "ok": true,
+   "posts": 10,
+   "pct_pedindo": 0.8,
+   "palavras": {
+    "EMBALAGEM": 1,
+    "QUERO": 1,
+    "EU": 2,
+    "AQUI": 1
+   },
+   "comentarios_por_curtida_com_pedido": 0.715,
+   "comentarios_por_curtida_sem_pedido": 0.073,
+   "melhores_pedidos": [
+    {
+     "pede": true,
+     "palavra": "EMBALAGEM",
+     "trecho": "💬Comenta EMBALAGEM que envio o link na hora ♥️",
+     "comentarios": 5196,
+     "curtidas": 3138,
+     "link": "https://www.instagram.com/p/Dfmxanem1Q5/"
+    },
+    {
+     "pede": true,
+     "palavra": null,
+     "trecho": "",
+     "comentarios": 3178,
+     "curtidas": 2713,
+     "link": "https://www.instagram.com/p/DcuHB0RjHk7/"
+    },
+    {
+     "pede": true,
+     "palavra": "QUERO",
+     "trecho": "Tudo barato amiga!!! Comenta QUERO pra receber os links 🫶🏼",
+     "comentarios": 1937,
+     "curtidas": 1984,
+     "link": "https://www.instagram.com/p/DWsE5cFlvb4/"
+    },
+    {
+     "pede": true,
+     "palavra": null,
+     "trecho": "♥️ Comente: \"Eu Quero\" para Receber o Link pelo Direct ",
+     "comentarios": 892,
+     "curtidas": 838,
+     "link": "https://www.instagram.com/p/DZhWJBBEV1b/"
+    },
+    {
+     "pede": true,
+     "palavra": null,
+     "trecho": "Quer conferir o preço e o frete na Shopee? Comente **QUERO** ou deixe um emoji 💛 que eu te mando o link no direct.",
+     "comentarios": 698,
+     "curtidas": 1115,
+     "link": "https://www.instagram.com/p/DgTeyEPETFS/"
+    },
+    {
+     "pede": true,
+     "palavra": "EU",
+     "trecho": "Se quiserem o link de algum produto, comente “EU QUERO” que eu te envio o link!✨",
+     "comentarios": 265,
+     "curtidas": 1603,
+     "link": "https://www.instagram.com/p/DRpdC7mgC0D/"
+    },
+    {
+     "pede": true,
+     "palavra": "AQUI",
+     "trecho": "Comenta aqui embaixo 👇 e marca alguém que AMA deixar a casa cada vez mais bonita! ❤️",
+     "comentarios": 217,
+     "curtidas": 5454,
+     "link": "https://www.instagram.com/p/DdCkIsPFsKE/"
+    },
+    {
+     "pede": true,
+     "palavra": "EU",
+     "trecho": "Se você também ama deixar seu cantinho mais lindo, me fala aqui que eu te envio o link desses achadinhos! 💖 Comenta “EU QUERO” e já te passo! ",
+     "comentarios": 39,
+     "curtidas": 2117,
+     "link": "https://www.instagram.com/p/DJz-oYoyrnz/"
+    }
+   ]
   },
   {
    "hashtag": "achadosshopee",
-   "ok": false,
-   "erro": "Please reduce the amount of data you're asking for, then retry your request"
+   "ok": true,
+   "posts": 10,
+   "pct_pedindo": 0.6,
+   "palavras": {
+    "LINK": 1,
+    "CASA": 1,
+    "TERMÔMETRO": 1,
+    "AQUI": 1,
+    "QUERO": 1
+   },
+   "comentarios_por_curtida_com_pedido": 0.622,
+   "comentarios_por_curtida_sem_pedido": 0.546,
+   "melhores_pedidos": [
+    {
+     "pede": true,
+     "palavra": "LINK",
+     "trecho": "Comenta LINK que envio 🤍",
+     "comentarios": 11161,
+     "curtidas": 15539,
+     "link": "https://www.instagram.com/p/DdFJBBNlish/"
+    },
+    {
+     "pede": true,
+     "palavra": "CASA",
+     "trecho": "Já siga casadeliso pra ficar por dentro de tudo e comenta “CASA” que te envio os Links (tem que seguir o perfil pra receber direitinho) ✨",
+     "comentarios": 2784,
+     "curtidas": 7094,
+     "link": "https://www.instagram.com/p/DeUWbMrkZJ-/"
+    },
+    {
+     "pede": true,
+     "palavra": "QUERO",
+     "trecho": "Se quiser os links, tamanhos e cupons, comente “QUERO” ✨",
+     "comentarios": 1740,
+     "curtidas": 1213,
+     "link": "https://www.instagram.com/p/DX9uFf1DurH/"
+    },
+    {
+     "pede": true,
+     "palavra": null,
+     "trecho": "se quiser algo, só comentar aqui! 🥹",
+     "comentarios": 947,
+     "curtidas": null,
+     "link": "https://www.instagram.com/p/Dgi3CSzEsuB/"
+    },
+    {
+     "pede": true,
+     "palavra": "AQUI",
+     "trecho": "Quer o link de algo? Comenta aqui! ",
+     "comentarios": 581,
+     "curtidas": 2458,
+     "link": "https://www.instagram.com/p/Dc_8YpRI4wa/"
+    },
+    {
+     "pede": true,
+     "palavra": "TERMÔMETRO",
+     "trecho": "Toda mamãe precisa disso 🥹✨ Segue larii.indica pra receber o link . O link é enviado automaticamente, se você não segue tem que ir nas configurações do seu ins",
+     "comentarios": 169,
+     "curtidas": 515,
+     "link": "https://www.instagram.com/p/DeNgZ25gpXb/"
+    }
+   ]
   },
   {
    "hashtag": "projetorgalaxia",
@@ -192,29 +327,37 @@
   },
   {
    "hashtag": "astronomia",
-   "ok": true,
-   "posts": 10,
-   "pct_pedindo": 0.1,
-   "palavras": {
-    "EU": 1
-   },
-   "comentarios_por_curtida_com_pedido": 0.029,
-   "comentarios_por_curtida_sem_pedido": 0.013,
-   "melhores_pedidos": [
-    {
-     "pede": true,
-     "palavra": "EU",
-     "trecho": "Às vezes, a gente se preocupa tanto com o amanhã que acaba esquecendo de admirar o que está diante dos nossos olhos.",
-     "comentarios": 325,
-     "curtidas": 11045,
-     "link": "https://www.instagram.com/p/Df3PpEToL6b/"
-    }
-   ]
+   "ok": false,
+   "erro": "Please reduce the amount of data you're asking for, then retry your request"
   },
   {
    "hashtag": "livros",
-   "ok": false,
-   "erro": "Please reduce the amount of data you're asking for, then retry your request"
+   "ok": true,
+   "posts": 10,
+   "pct_pedindo": 0.2,
+   "palavras": {
+    "LIVRO": 1
+   },
+   "comentarios_por_curtida_com_pedido": 1.071,
+   "comentarios_por_curtida_sem_pedido": 0.071,
+   "melhores_pedidos": [
+    {
+     "pede": true,
+     "palavra": "LIVRO",
+     "trecho": "Comenta “LIVRO” pra receber no Direct o link do e-book Desliga e Lê onde ensino como estimular seu filho a amar livros além da lista com os melhores livros por ",
+     "comentarios": 3928,
+     "curtidas": 3668,
+     "link": "https://www.instagram.com/p/DglQfyEGgCA/"
+    },
+    {
+     "pede": true,
+     "palavra": null,
+     "trecho": "Quanto mais você comentar, tem mais chances de ganhar! ",
+     "comentarios": 3422,
+     "curtidas": null,
+     "link": "https://www.instagram.com/p/DgVHx5GRBin/"
+    }
+   ]
   }
  ]
 }
