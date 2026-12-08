@@ -337,5 +337,21 @@
     "em": "2026-12-02T23:54:21.610Z",
     "origem": "postada_agora",
     "verificada": true
+  },
+  {
+    "id_comentario": "18132507245488254",
+    "chave": "18132507245488254",
+    "id_resposta": "18653216272037233",
+    "em": "2026-12-08T14:46:54.672Z",
+    "origem": "postada_agora",
+    "verificada": true
+  },
+  {
+    "id_comentario": "122164030881153806_1713252017038006",
+    "chave": "122164030881153806_1713252017038006",
+    "id_resposta": "122164030881153806_1747859343449224",
+    "origem": "postada_agora",
+    "verificada": true,
+    "em": "2026-12-08T14:53:49.517Z"
   }
 ]
