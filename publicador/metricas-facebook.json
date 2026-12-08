@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-07T23:00:14.035Z",
+  "gerado_em": "2026-12-08T21:31:47.923Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 173,
-    "curtidas": 173
+    "seguidores": 176,
+    "curtidas": 176
   },
   "pagina_diaria": [
     {
@@ -701,11 +701,15 @@
     },
     {
       "d": "2026-12-06",
-      "views": 797
+      "views": 798
     },
     {
       "d": "2026-12-07",
-      "views": 455
+      "views": 556
+    },
+    {
+      "d": "2026-12-08",
+      "views": 870
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1282,7 +1286,12 @@
     },
     {
       "d": "2026-12-07",
-      "valor": 0,
+      "valor": 0.01,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-08",
+      "valor": 0.02,
       "moeda": "USD"
     }
   ],
@@ -1294,16 +1303,55 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1167899072650680",
+      "quando": "2026-12-08T21:01:38+0000",
+      "titulo": "O Brasil NÃO está livre de furacão (Santa Catarina já teve um) 🌀",
+      "link": "https://www.facebook.com/reel/1167899072650680/",
+      "segundos": 40.5,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 181,
+      "alcance": null,
+      "tempo_medio_ms": 0,
+      "interacoes": 0
+    },
+    {
+      "id": "1158554959878038",
+      "quando": "2026-12-08T17:01:24+0000",
+      "titulo": "Como voar em MARTE se lá quase não tem ar? 🚁",
+      "link": "https://www.facebook.com/reel/1158554959878038/",
+      "segundos": 41.958,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 202,
+      "alcance": null,
+      "tempo_medio_ms": 9906,
+      "interacoes": 0
+    },
+    {
+      "id": "1874906413544208",
+      "quando": "2026-12-08T11:01:22+0000",
+      "titulo": "Uma nave da NASA passou a 3 mil km da Terra (e saiu MAIS rápida) 🚀",
+      "link": "https://www.facebook.com/reel/1874906413544208/",
+      "segundos": 41.333,
+      "curtidas": 13,
+      "comentarios": 0,
+      "views": 654,
+      "alcance": null,
+      "tempo_medio_ms": 14566,
+      "interacoes": 0
+    },
+    {
       "id": "29329478520054472",
       "quando": "2026-12-07T21:01:14+0000",
       "titulo": "Raio cai SIM duas vezes no mesmo lugar (o Cristo Redentor leva uns 6 por ano) ⚡",
       "link": "https://www.facebook.com/reel/29329478520054472/",
       "segundos": 35.583,
-      "curtidas": 1,
+      "curtidas": 2,
       "comentarios": 0,
-      "views": 142,
+      "views": 235,
       "alcance": null,
-      "tempo_medio_ms": 6881,
+      "tempo_medio_ms": 8498,
       "interacoes": 0
     },
     {
@@ -1314,9 +1362,9 @@
       "segundos": 36.083,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 3,
+      "views": 4,
       "alcance": null,
-      "tempo_medio_ms": 11540,
+      "tempo_medio_ms": 8662,
       "interacoes": 0
     },
     {
@@ -1327,9 +1375,9 @@
       "segundos": 40.166,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 292,
+      "views": 298,
       "alcance": null,
-      "tempo_medio_ms": 9410,
+      "tempo_medio_ms": 9505,
       "interacoes": 0
     },
     {
@@ -1340,9 +1388,9 @@
       "segundos": 41.833,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 215,
+      "views": 219,
       "alcance": null,
-      "tempo_medio_ms": 4425,
+      "tempo_medio_ms": 4360,
       "interacoes": 0
     },
     {
@@ -1353,10 +1401,10 @@
       "segundos": 40.458,
       "curtidas": 5,
       "comentarios": 2,
-      "views": 262,
+      "views": 263,
       "alcance": null,
-      "tempo_medio_ms": 5438,
-      "interacoes": 3
+      "tempo_medio_ms": 5447,
+      "interacoes": 5
     },
     {
       "id": "1484297813837091",
@@ -1366,9 +1414,9 @@
       "segundos": 39.166,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 256,
+      "views": 257,
       "alcance": null,
-      "tempo_medio_ms": 3647,
+      "tempo_medio_ms": 3645,
       "interacoes": 0
     },
     {
@@ -1392,9 +1440,9 @@
       "segundos": 41.666,
       "curtidas": 19,
       "comentarios": 0,
-      "views": 1066,
+      "views": 1068,
       "alcance": null,
-      "tempo_medio_ms": 13041,
+      "tempo_medio_ms": 13019,
       "interacoes": 0
     },
     {
@@ -1457,9 +1505,9 @@
       "segundos": 39.25,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 223,
+      "views": 224,
       "alcance": null,
-      "tempo_medio_ms": 7923,
+      "tempo_medio_ms": 7896,
       "interacoes": 0
     },
     {
@@ -1483,9 +1531,9 @@
       "segundos": 43.333,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 260,
+      "views": 261,
       "alcance": null,
-      "tempo_medio_ms": 6699,
+      "tempo_medio_ms": 6691,
       "interacoes": 0
     },
     {
@@ -1977,9 +2025,9 @@
       "segundos": 42.5,
       "curtidas": 12,
       "comentarios": 0,
-      "views": 536,
+      "views": 537,
       "alcance": null,
-      "tempo_medio_ms": 11903,
+      "tempo_medio_ms": 11882,
       "interacoes": 0
     },
     {
@@ -2016,9 +2064,9 @@
       "segundos": 39.708,
       "curtidas": 7,
       "comentarios": 0,
-      "views": 325,
+      "views": 327,
       "alcance": null,
-      "tempo_medio_ms": 8987,
+      "tempo_medio_ms": 8958,
       "interacoes": 0
     },
     {
@@ -2562,9 +2610,9 @@
       "segundos": 42.833,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 334,
+      "views": 335,
       "alcance": null,
-      "tempo_medio_ms": 7264,
+      "tempo_medio_ms": 7241,
       "interacoes": 0
     },
     {
@@ -2913,9 +2961,9 @@
       "segundos": 36.38,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 360,
+      "views": 362,
       "alcance": null,
-      "tempo_medio_ms": 6857,
+      "tempo_medio_ms": 6830,
       "interacoes": 0
     },
     {
@@ -2950,7 +2998,7 @@
       "titulo": "A Lua nascendo parece enorme, mas ela não aumentou nada.",
       "link": "https://www.facebook.com/reel/4192705441028093/",
       "segundos": 34.041,
-      "curtidas": 3,
+      "curtidas": 2,
       "comentarios": 0,
       "views": 323,
       "alcance": null,
@@ -3316,9 +3364,9 @@
       "segundos": 36.75,
       "curtidas": 67,
       "comentarios": 0,
-      "views": 5281,
+      "views": 5282,
       "alcance": null,
-      "tempo_medio_ms": 6482,
+      "tempo_medio_ms": 6481,
       "interacoes": 1
     },
     {
@@ -3381,9 +3429,9 @@
       "segundos": 43.868,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 1397,
+      "views": 1398,
       "alcance": null,
-      "tempo_medio_ms": 6291,
+      "tempo_medio_ms": 6287,
       "interacoes": 0
     },
     {
@@ -3852,45 +3900,6 @@
       "views": 2,
       "alcance": null,
       "tempo_medio_ms": 4304,
-      "interacoes": 0
-    },
-    {
-      "id": "1337038728405814",
-      "quando": "2026-10-28T17:11:13+0000",
-      "titulo": "Como é a coisa mais distante que uma sonda já visitou? ⛄",
-      "link": "https://www.facebook.com/reel/1337038728405814/",
-      "segundos": 35.96,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 35957,
-      "interacoes": 0
-    },
-    {
-      "id": "1653839669867057",
-      "quando": "2026-10-28T11:11:33+0000",
-      "titulo": "Três fantasmas novos apareceram no céu, perto da constelação de Cassiopeia. 👻",
-      "link": "https://www.facebook.com/reel/1653839669867057/",
-      "segundos": 41.833,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 33889,
-      "interacoes": 0
-    },
-    {
-      "id": "1141318052177536",
-      "quando": "2026-10-27T21:11:07+0000",
-      "titulo": "Do Brasil você vê o coração da nossa galáxia melhor do que quem mora nos Estados Unidos. 🌌",
-      "link": "https://www.facebook.com/reel/1141318052177536/",
-      "segundos": 40.933,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 13304,
       "interacoes": 0
     }
   ],
