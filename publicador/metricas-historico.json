@@ -1,29 +1,25 @@
 {
- "gerado_em": "2026-12-08T21:13:47.204Z",
+ "gerado_em": "2026-12-09T23:59:56.340Z",
  "conta": {
   "username": "neuralupdate",
-  "seguidores": 1321,
-  "publicacoes": 1285
+  "seguidores": 1322,
+  "publicacoes": 1289
  },
- "total_listado": 1214,
- "com_tempo_assistido": 601,
+ "total_listado": 1218,
+ "com_tempo_assistido": 605,
  "sem_insights": 0,
  "conta_insights": {
   "series": {
    "seguidores_por_dia": [
     {
-     "de": "2026-11-09",
-     "ate": "2026-12-07",
+     "de": "2026-11-10",
+     "ate": "2026-12-08",
      "data": [
       {
        "id": "17841478894893058/insights/follower_count/day",
        "name": "follower_count",
        "period": "day",
        "values": [
-        {
-         "value": 0,
-         "end_time": "2026-11-10T08:00:00+0000"
-        },
         {
          "value": 1,
          "end_time": "2026-11-11T08:00:00+0000"
@@ -131,6 +127,10 @@
         {
          "value": 0,
          "end_time": "2026-12-07T08:00:00+0000"
+        },
+        {
+         "value": 3,
+         "end_time": "2026-12-08T08:00:00+0000"
         }
        ],
        "title": "Número de seguidores",
@@ -358,7 +358,7 @@
     },
     {
      "de": "2026-12-08",
-     "ate": "2026-12-08",
+     "ate": "2026-12-09",
      "data": [
       {
        "id": "17841478894893058/insights/follows_and_unfollows/day",
@@ -371,6 +371,20 @@
          {
           "dimension_keys": [
            "follow_type"
+          ],
+          "results": [
+           {
+            "dimension_values": [
+             "FOLLOWER"
+            ],
+            "value": 3
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 2
+           }
           ]
          }
         ]
@@ -658,7 +672,7 @@
     },
     {
      "de": "2026-12-08",
-     "ate": "2026-12-08",
+     "ate": "2026-12-09",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -667,7 +681,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 478
+        "value": 901
        }
       },
       {
@@ -677,7 +691,7 @@
        "title": "Visualizações",
        "description": "O número de vezes que seu conteúdo foi reproduzido ou exibido. O conteúdo inclui reels, posts e stories.",
        "total_value": {
-        "value": 665
+        "value": 1404
        }
       },
       {
@@ -687,7 +701,7 @@
        "title": "Contas com engajamento",
        "description": "O número de contas que interagiram com seu conteúdo, inclusive em anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. As interações podem ser ações como curtir, salvar, comentar, compartilhar ou responder. Essas métricas são estimadas e estão em desenvolvimento.",
        "total_value": {
-        "value": 11
+        "value": 21
        }
       },
       {
@@ -697,7 +711,7 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 14
+        "value": 34
        }
       }
      ]
@@ -761,15 +775,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 24395
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 404
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 24395
            }
           ]
          }
@@ -798,15 +812,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 30185
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 685
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 30185
            }
           ]
          }
@@ -835,15 +849,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 20920
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 654
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 20920
            }
           ]
          }
@@ -909,15 +923,15 @@
           "results": [
            {
             "dimension_values": [
-             "NON_FOLLOWER"
-            ],
-            "value": 11121
-           },
-           {
-            "dimension_values": [
              "FOLLOWER"
             ],
             "value": 329
+           },
+           {
+            "dimension_values": [
+             "NON_FOLLOWER"
+            ],
+            "value": 11121
            }
           ]
          }
@@ -928,7 +942,7 @@
     },
     {
      "de": "2026-12-08",
-     "ate": "2026-12-08",
+     "ate": "2026-12-09",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -937,7 +951,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 483,
+        "value": 901,
         "breakdowns": [
          {
           "dimension_keys": [
@@ -946,15 +960,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
+             "NON_FOLLOWER"
             ],
-            "value": 38
+            "value": 825
            },
            {
             "dimension_values": [
-             "NON_FOLLOWER"
+             "FOLLOWER"
             ],
-            "value": 448
+            "value": 74
            }
           ]
          }
@@ -1005,13 +1019,13 @@
             "dimension_values": [
              "35-44"
             ],
-            "value": 392
+            "value": 391
            },
            {
             "dimension_values": [
              "45-54"
             ],
-            "value": 297
+            "value": 299
            },
            {
             "dimension_values": [
@@ -1058,13 +1072,13 @@
             "dimension_values": [
              "M"
             ],
-            "value": 1041
+            "value": 1043
            },
            {
             "dimension_values": [
              "U"
             ],
-            "value": 164
+            "value": 163
            }
           ]
          }
@@ -1147,7 +1161,7 @@
             "dimension_values": [
              "BR"
             ],
-            "value": 1279
+            "value": 1280
            },
            {
             "dimension_values": [
@@ -1218,7 +1232,7 @@
             "dimension_values": [
              "São Paulo, São Paulo (state)"
             ],
-            "value": 99
+            "value": 101
            },
            {
             "dimension_values": [
@@ -1248,13 +1262,19 @@
             "dimension_values": [
              "Contagem, Minas Gerais"
             ],
-            "value": 8
+            "value": 7
            },
            {
             "dimension_values": [
              "Osasco, São Paulo (state)"
             ],
             "value": 6
+           },
+           {
+            "dimension_values": [
+             "Camaçari, Bahia"
+            ],
+            "value": 5
            },
            {
             "dimension_values": [
@@ -1278,7 +1298,7 @@
             "dimension_values": [
              "Porto Alegre, Rio Grande do Sul"
             ],
-            "value": 13
+            "value": 12
            },
            {
             "dimension_values": [
@@ -1291,12 +1311,6 @@
              "Águas Lindas de Goiás, Goiás"
             ],
             "value": 6
-           },
-           {
-            "dimension_values": [
-             "Gama, Federal District"
-            ],
-            "value": 5
            },
            {
             "dimension_values": [
@@ -1428,7 +1442,7 @@
             "dimension_values": [
              "Joinville, Santa Catarina"
             ],
-            "value": 7
+            "value": 8
            },
            {
             "dimension_values": [
@@ -1446,13 +1460,13 @@
             "dimension_values": [
              "Santo André, São Paulo (state)"
             ],
-            "value": 8
+            "value": 9
            },
            {
             "dimension_values": [
              "Taguatinga, Federal District"
             ],
-            "value": 14
+            "value": 15
            },
            {
             "dimension_values": [
@@ -1476,7 +1490,7 @@
             "dimension_values": [
              "Campinas, São Paulo (state)"
             ],
-            "value": 7
+            "value": 8
            }
           ]
          }
@@ -2722,13 +2736,45 @@
   "erros": [
    {
     "pedido": "seguidores_por_dia",
-    "janela": "2026-12-08",
+    "janela": "2026-12-09",
     "erro": "(#100) since param is not valid. Metrics data is available for the last 2 years"
    }
   ]
  },
  "comentarios": {
   "porMidia": {
+   "18156395425541267": [
+    {
+     "texto": "🏔️ Everest ou Chimborazo: qual dos dois merece o título de topo do mundo? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-09T21:01:15+0000",
+     "respostas": []
+    }
+   ],
+   "18020056751967759": [
+    {
+     "texto": "👓 Um erro menor que um fio de cabelo quase estragou o telescópio mais famoso do mundo. Você conhecia essa história? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-09T17:02:11+0000",
+     "respostas": []
+    }
+   ],
+   "17932481556432523": [
+    {
+     "texto": "🛰️ Céu mais cheio de satélite em troca de internet no celular: vale a pena ou não? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-09T11:02:20+0000",
+     "respostas": []
+    }
+   ],
+   "18385326595209092": [
+    {
+     "texto": "🌀 Você lembra do Catarina, em 2004, ou alguém da família contou a história? Conta de qual cidade você é 👇",
+     "curtidas": 0,
+     "quando": "2026-12-08T21:01:36+0000",
+     "respostas": []
+    }
+   ],
    "17963808630266494": [
     {
      "texto": "🚁 E aí, quem voou primeiro: Santos Dumont ou os irmãos Wright? 👇",
@@ -6912,25 +6958,113 @@
  "nota": "ig_reels_avg_watch_time vem em milissegundos. Dividir pela duração do Reel dá a retenção média.",
  "itens": [
   {
+   "id": "18156395425541267",
+   "quando": "2026-12-09T21:01:09+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgvftjavyeN/",
+   "titulo": "O topo do mundo NÃO é o Everest (é uma montanha aqui na América do Sul) 🏔️",
+   "legenda": "O topo do mundo NÃO é o Everest (é uma montanha aqui na América do Sul) 🏔️\n\nO Everest é a montanha mais alta contando do nível do mar. Mas a Terra não é uma bola perfeita: ela é um pouco mais larga no meio, como uma barriga. E o vulcão Chimborazo, no Equador, fica bem nessa barriga. Medindo do centro da Terra, o topo dele fica uns 2 km mais longe que o do Everest. É o ponto do planeta mais perto do espaço.\n\n📤 Manda pra quem jura que o Everest é o topo do mundo.\n\n📚 Fonte: NOAA — \"What is the highest point on Earth as measured from Earth's center?\"; Instituto Geofísico do Equador.\n\n#everest #curiosidades #terra #neuralupdate",
+   "curtidas_campo": 1,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 3,
+   "reach": 3,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 22584,
+   "ig_reels_video_view_total_time": 45168,
+   "reels_skip_rate": 100,
+   "reposts": 0
+  },
+  {
+   "id": "18020056751967759",
+   "quando": "2026-12-09T17:02:06+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgvEWr7zJb5/",
+   "titulo": "O Hubble foi lançado MÍOPE (e ganhou óculos no espaço) 👓",
+   "legenda": "O Hubble foi lançado MÍOPE (e ganhou óculos no espaço) 👓\n\nO telescópio Hubble subiu em 24/04/1990 e as primeiras fotos chegaram borradas. O espelho principal tinha um errinho na borda, dezenas de vezes mais fino que um fio de cabelo. Não dava pra trocar o espelho lá em cima, então a solução foi a mesma da miopia: óculos. Em dezembro de 1993, astronautas instalaram espelhinhos corretores em pleno espaço. Depois disso vieram as fotos mais famosas do universo, como os Pilares da Criação.\n\n🔭 Quer ver a Lua de perto com um telescópio seu? O link do telescópio está na bio. #publi\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA — Hubble Space Telescope history; NASA/JSC — STS-61 (1993).\n\n(Link de afiliado: o perfil pode receber comissão pelas compras, sem custo extra pra você.)\n\n#hubble #nasa #astronomia #neuralupdate",
+   "curtidas_campo": 4,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 120,
+   "reach": 102,
+   "likes": 4,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 7990,
+   "ig_reels_video_view_total_time": 854950,
+   "reels_skip_rate": 58.9,
+   "reposts": 0
+  },
+  {
+   "id": "17932481556432523",
+   "quando": "2026-12-09T11:02:13+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgubJlcRlhM/",
+   "titulo": "A Amazon vai lançar mais 5 MIL satélites (e o céu vai ficar mais cheio) 🛰️",
+   "legenda": "A Amazon vai lançar mais 5 MIL satélites (e o céu vai ficar mais cheio) 🛰️\n\nEm 03/12, a Amazon fechou 120 lançamentos com o foguete New Glenn, da Blue Origin, pra pôr em órbita mais de 5 mil satélites da Amazon Leo, a rede de internet dela, a partir de 2029. Parte deles vai mandar internet direto pro celular. Sabe aquele pontinho que cruza o céu sem piscar, logo depois do pôr do sol? Muitas vezes é satélite. Pros astrônomos, cada um que passa na frente do telescópio pode virar um risco na foto.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: Amazon — \"Amazon Leo and Blue Origin launch agreement\" (03/12/2026).\n\n#satelites #espaco #ceu #neuralupdate",
+   "curtidas_campo": 2,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 29,
+   "reach": 26,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 5327,
+   "ig_reels_video_view_total_time": 149171,
+   "reels_skip_rate": 70.4,
+   "reposts": 0
+  },
+  {
+   "id": "18385326595209092",
+   "quando": "2026-12-08T21:01:31+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dgs67kYzOmH/",
+   "titulo": "O Brasil NÃO está livre de furacão (Santa Catarina já teve um) 🌀",
+   "legenda": "O Brasil NÃO está livre de furacão (Santa Catarina já teve um) 🌀\n\nEm março de 2004, um ciclone no Atlântico Sul virou furacão e chegou ao litoral de Santa Catarina, com ventos acima de 150 km/h. Foi o primeiro furacão registrado no Atlântico Sul na era dos satélites, e ganhou o nome de Catarina. Aqui no Sul, eles giram no sentido do relógio; no Norte, ao contrário, por causa da rotação da Terra. Mas na pia de casa isso não manda nada: o redemoinho depende do formato da pia.\n\n📤 Manda pra quem ainda acredita na história do ralo.\n\n📚 Fonte: NASA Earth Observatory — \"Hurricane Catarina\"; NOAA.\n\n#furacao #santacatarina #ciencia #neuralupdate",
+   "curtidas_campo": 2,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 149,
+   "reach": 119,
+   "likes": 2,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 11238,
+   "ig_reels_video_view_total_time": 1416035,
+   "reels_skip_rate": 42.4,
+   "reposts": 0
+  },
+  {
    "id": "17963808630266494",
    "quando": "2026-12-08T17:01:14+0000",
    "tipo": "REELS",
    "link": "https://www.instagram.com/reel/Dgsfc9whXBm/",
    "titulo": "Como voar em MARTE se lá quase não tem ar? 🚁",
    "legenda": "Como voar em MARTE se lá quase não tem ar? 🚁\n\nEm 19/04/2021, o Ingenuity, um helicóptero da NASA mais leve que um gato, fez o primeiro voo com motor em outro planeta. O ar de Marte é tão ralo que as hélices precisavam girar muito mais rápido que as de um helicóptero daqui. Ele levava até um pedacinho do tecido do avião dos irmãos Wright. Era pra ser só um teste de 5 voos: acabou voando 72 vezes e provou que dá pra voar até onde quase não tem ar.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA Science — Ingenuity Mars Helicopter; NASA/JPL.\n\n#marte #nasa #astronomia #neuralupdate",
-   "curtidas_campo": 5,
+   "curtidas_campo": 10,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 265,
-   "reach": 201,
-   "likes": 5,
+   "views": 547,
+   "reach": 428,
+   "likes": 10,
    "comments": 1,
    "shares": 0,
-   "saved": 0,
-   "total_interactions": 6,
-   "ig_reels_avg_watch_time": 16600,
-   "ig_reels_video_view_total_time": 3469574,
-   "reels_skip_rate": 31.3,
+   "saved": 1,
+   "total_interactions": 12,
+   "ig_reels_avg_watch_time": 15667,
+   "ig_reels_video_view_total_time": 7191493,
+   "reels_skip_rate": 35.6,
    "reposts": 0
   },
   {
@@ -6940,19 +7074,19 @@
    "link": "https://www.instagram.com/reel/Dgr2QOgttOt/",
    "titulo": "Uma nave da NASA passou a 3 mil km da Terra (e saiu MAIS rápida) 🚀",
    "legenda": "Uma nave da NASA passou a 3 mil km da Terra (e saiu MAIS rápida) 🚀\n\nNo dia 03/12, a Europa Clipper passou raspando na Terra, a uns 3 mil km de altura, sobre o Atlântico. Ela usou a nossa gravidade como estilingue: ganhou velocidade sem gastar combustível e seguiu rumo a Júpiter. O destino é Europa, uma lua coberta de gelo que esconde um oceano de água salgada por baixo, com mais água que todos os mares da Terra juntos. A chegada está prevista para 2030.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: NASA Science — Europa Clipper; Universe Today — \"Slingshot Earth\"; Sky & Telescope (dez/2026).\n\n#nasa #jupiter #europa #neuralupdate",
-   "curtidas_campo": 3,
+   "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 140,
-   "reach": 120,
-   "likes": 3,
+   "views": 142,
+   "reach": 122,
+   "likes": 4,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 12699,
-   "ig_reels_video_view_total_time": 1549375,
-   "reels_skip_rate": 47.5,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 12842,
+   "ig_reels_video_view_total_time": 1579658,
+   "reels_skip_rate": 46.8,
    "reposts": 0
   },
   {
@@ -6965,16 +7099,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 312,
-   "reach": 254,
+   "views": 326,
+   "reach": 258,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 10796,
-   "ig_reels_video_view_total_time": 2753017,
-   "reels_skip_rate": 56.8,
+   "ig_reels_avg_watch_time": 10682,
+   "ig_reels_video_view_total_time": 2852349,
+   "reels_skip_rate": 57.7,
    "reposts": 0
   },
   {
@@ -6987,16 +7121,16 @@
    "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 134,
-   "reach": 112,
+   "views": 137,
+   "reach": 115,
    "likes": 3,
    "comments": 1,
    "shares": 1,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 10416,
-   "ig_reels_video_view_total_time": 1218770,
-   "reels_skip_rate": 51.7,
+   "ig_reels_avg_watch_time": 10275,
+   "ig_reels_video_view_total_time": 1222744,
+   "reels_skip_rate": 52.1,
    "reposts": 0
   },
   {
@@ -7031,8 +7165,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 33,
-   "reach": 19,
+   "views": 35,
+   "reach": 20,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7072,8 +7206,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 46,
-   "reach": 17,
+   "views": 51,
+   "reach": 19,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -7113,8 +7247,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 39,
-   "reach": 20,
+   "views": 52,
+   "reach": 22,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -7154,8 +7288,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 32,
-   "reach": 13,
+   "views": 33,
+   "reach": 14,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -7173,7 +7307,7 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 36,
+   "views": 38,
    "reach": 20,
    "likes": 0,
    "comments": 1,
@@ -7214,7 +7348,7 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 20,
+   "views": 21,
    "reach": 11,
    "likes": 0,
    "comments": 1,
@@ -7233,16 +7367,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 134,
-   "reach": 118,
+   "views": 138,
+   "reach": 120,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 11406,
-   "ig_reels_video_view_total_time": 1380211,
-   "reels_skip_rate": 45.5,
+   "ig_reels_avg_watch_time": 11265,
+   "ig_reels_video_view_total_time": 1396867,
+   "reels_skip_rate": 46,
    "reposts": 0
   },
   {
@@ -7255,8 +7389,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 43,
-   "reach": 17,
+   "views": 45,
+   "reach": 18,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7274,16 +7408,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 126,
-   "reach": 108,
+   "views": 127,
+   "reach": 109,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 8835,
-   "ig_reels_video_view_total_time": 989564,
-   "reels_skip_rate": 64.5,
+   "ig_reels_avg_watch_time": 8788,
+   "ig_reels_video_view_total_time": 993129,
+   "reels_skip_rate": 64,
    "reposts": 0
   },
   {
@@ -7296,8 +7430,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 17,
-   "reach": 10,
+   "views": 20,
+   "reach": 11,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7315,8 +7449,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 30,
-   "reach": 14,
+   "views": 31,
+   "reach": 15,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7356,8 +7490,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 49,
-   "reach": 20,
+   "views": 51,
+   "reach": 22,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -7397,8 +7531,8 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 19,
-   "reach": 13,
+   "views": 21,
+   "reach": 14,
    "likes": 1,
    "comments": 1,
    "shares": 0,
@@ -7438,7 +7572,7 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 19,
+   "views": 20,
    "reach": 7,
    "likes": 0,
    "comments": 1,
@@ -7457,7 +7591,7 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 31,
+   "views": 32,
    "reach": 10,
    "likes": 0,
    "comments": 1,
@@ -7498,7 +7632,7 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 22,
+   "views": 23,
    "reach": 11,
    "likes": 0,
    "comments": 1,
@@ -7558,8 +7692,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 18,
-   "reach": 8,
+   "views": 21,
+   "reach": 9,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7596,16 +7730,16 @@
    "curtidas_campo": 3,
    "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 139,
-   "reach": 121,
+   "views": 140,
+   "reach": 123,
    "likes": 3,
    "comments": 3,
    "shares": 0,
    "saved": 0,
    "total_interactions": 7,
-   "ig_reels_avg_watch_time": 12085,
-   "ig_reels_video_view_total_time": 1498640,
-   "reels_skip_rate": 50.8,
+   "ig_reels_avg_watch_time": 12010,
+   "ig_reels_video_view_total_time": 1501304,
+   "reels_skip_rate": 51.2,
    "reposts": 1
   },
   {
@@ -7719,8 +7853,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 20,
-   "reach": 9,
+   "views": 22,
+   "reach": 10,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7738,8 +7872,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 28,
-   "reach": 14,
+   "views": 30,
+   "reach": 16,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -8009,8 +8143,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 52,
-   "reach": 18,
+   "views": 54,
+   "reach": 19,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -9083,15 +9217,15 @@
    "curtidas_campo": 24,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1390,
+   "views": 1391,
    "reach": 1202,
    "likes": 24,
    "comments": 1,
    "shares": 2,
    "saved": 1,
    "total_interactions": 29,
-   "ig_reels_avg_watch_time": 16451,
-   "ig_reels_video_view_total_time": 20350654,
+   "ig_reels_avg_watch_time": 16467,
+   "ig_reels_video_view_total_time": 20387013,
    "reels_skip_rate": 32.6,
    "reposts": 1
   },
@@ -9106,7 +9240,7 @@
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
    "views": 45,
-   "reach": 22,
+   "reach": 23,
    "likes": 2,
    "comments": 1,
    "shares": 0,
