@@ -25,3 +25,8 @@ dist-ssr
 
 # log do gatilho local (maquina do Marcelo)
 publicador/gatilho-local.log
+
+# segredos locais (nunca versionar)
+.env
+.env.*
+!.env.example
