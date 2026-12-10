@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-08T21:31:47.923Z",
+  "gerado_em": "2026-12-10T00:13:34.037Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 176,
-    "curtidas": 176
+    "seguidores": 184,
+    "curtidas": 184
   },
   "pagina_diaria": [
     {
@@ -705,11 +705,15 @@
     },
     {
       "d": "2026-12-07",
-      "views": 556
+      "views": 557
     },
     {
       "d": "2026-12-08",
-      "views": 870
+      "views": 1660
+    },
+    {
+      "d": "2026-12-09",
+      "views": 451
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1291,7 +1295,12 @@
     },
     {
       "d": "2026-12-08",
-      "valor": 0.02,
+      "valor": 0.0401,
+      "moeda": "USD"
+    },
+    {
+      "d": "2026-12-09",
+      "valor": 0.01,
       "moeda": "USD"
     }
   ],
@@ -1303,17 +1312,56 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "2051511922187619",
+      "quando": "2026-12-09T21:01:17+0000",
+      "titulo": "O topo do mundo NÃO é o Everest (é uma montanha aqui na América do Sul) 🏔️",
+      "link": "https://www.facebook.com/reel/2051511922187619/",
+      "segundos": 38.208,
+      "curtidas": 5,
+      "comentarios": 0,
+      "views": 220,
+      "alcance": null,
+      "tempo_medio_ms": 10735,
+      "interacoes": 0
+    },
+    {
+      "id": "2294306327797628",
+      "quando": "2026-12-09T17:02:13+0000",
+      "titulo": "O Hubble foi lançado MÍOPE (e ganhou óculos no espaço) 👓",
+      "link": "https://www.facebook.com/reel/2294306327797628/",
+      "segundos": 42.458,
+      "curtidas": 3,
+      "comentarios": 1,
+      "views": 208,
+      "alcance": null,
+      "tempo_medio_ms": 4090,
+      "interacoes": 1
+    },
+    {
+      "id": "2067275413939345",
+      "quando": "2026-12-09T11:02:23+0000",
+      "titulo": "A Amazon vai lançar mais 5 MIL satélites (e o céu vai ficar mais cheio) 🛰️",
+      "link": "https://www.facebook.com/reel/2067275413939345/",
+      "segundos": 40.791,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 1,
+      "alcance": null,
+      "tempo_medio_ms": 5221,
+      "interacoes": 0
+    },
+    {
       "id": "1167899072650680",
       "quando": "2026-12-08T21:01:38+0000",
       "titulo": "O Brasil NÃO está livre de furacão (Santa Catarina já teve um) 🌀",
       "link": "https://www.facebook.com/reel/1167899072650680/",
       "segundos": 40.5,
-      "curtidas": 2,
+      "curtidas": 11,
       "comentarios": 0,
-      "views": 181,
+      "views": 713,
       "alcance": null,
-      "tempo_medio_ms": 0,
-      "interacoes": 0
+      "tempo_medio_ms": 9231,
+      "interacoes": 1
     },
     {
       "id": "1158554959878038",
@@ -1321,11 +1369,11 @@
       "titulo": "Como voar em MARTE se lá quase não tem ar? 🚁",
       "link": "https://www.facebook.com/reel/1158554959878038/",
       "segundos": 41.958,
-      "curtidas": 3,
+      "curtidas": 4,
       "comentarios": 0,
-      "views": 202,
+      "views": 229,
       "alcance": null,
-      "tempo_medio_ms": 9906,
+      "tempo_medio_ms": 10422,
       "interacoes": 0
     },
     {
@@ -1334,11 +1382,11 @@
       "titulo": "Uma nave da NASA passou a 3 mil km da Terra (e saiu MAIS rápida) 🚀",
       "link": "https://www.facebook.com/reel/1874906413544208/",
       "segundos": 41.333,
-      "curtidas": 13,
+      "curtidas": 15,
       "comentarios": 0,
-      "views": 654,
+      "views": 712,
       "alcance": null,
-      "tempo_medio_ms": 14566,
+      "tempo_medio_ms": 14271,
       "interacoes": 0
     },
     {
@@ -1349,9 +1397,9 @@
       "segundos": 35.583,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 235,
+      "views": 243,
       "alcance": null,
-      "tempo_medio_ms": 8498,
+      "tempo_medio_ms": 8297,
       "interacoes": 0
     },
     {
@@ -1375,9 +1423,9 @@
       "segundos": 40.166,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 298,
+      "views": 299,
       "alcance": null,
-      "tempo_medio_ms": 9505,
+      "tempo_medio_ms": 9473,
       "interacoes": 0
     },
     {
@@ -1440,9 +1488,9 @@
       "segundos": 41.666,
       "curtidas": 19,
       "comentarios": 0,
-      "views": 1068,
+      "views": 1070,
       "alcance": null,
-      "tempo_medio_ms": 13019,
+      "tempo_medio_ms": 12993,
       "interacoes": 0
     },
     {
@@ -2155,9 +2203,9 @@
       "segundos": 16.75,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 2,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 7607,
+      "tempo_medio_ms": 5668,
       "interacoes": 0
     },
     {
@@ -2961,9 +3009,9 @@
       "segundos": 36.38,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 362,
+      "views": 363,
       "alcance": null,
-      "tempo_medio_ms": 6830,
+      "tempo_medio_ms": 6811,
       "interacoes": 0
     },
     {
@@ -3078,9 +3126,9 @@
       "segundos": 39.791,
       "curtidas": 23,
       "comentarios": 0,
-      "views": 2585,
+      "views": 2586,
       "alcance": null,
-      "tempo_medio_ms": 13061,
+      "tempo_medio_ms": 13056,
       "interacoes": 1
     },
     {
@@ -3861,45 +3909,6 @@
       "views": 1,
       "alcance": null,
       "tempo_medio_ms": 16171,
-      "interacoes": 0
-    },
-    {
-      "id": "1143095808232475",
-      "quando": "2026-10-29T17:11:22+0000",
-      "titulo": "Onde tem mais água, na Terra ou numa lua de Júpiter? 🌊",
-      "link": "https://www.facebook.com/reel/1143095808232475/",
-      "segundos": 33.833,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 31149,
-      "interacoes": 0
-    },
-    {
-      "id": "1917494485899691",
-      "quando": "2026-10-29T11:11:25+0000",
-      "titulo": "Essa é uma galáxia vista de lado, como um disco olhado pela borda. 🌌",
-      "link": "https://www.facebook.com/reel/1917494485899691/",
-      "segundos": 42.51,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 3,
-      "alcance": null,
-      "tempo_medio_ms": 19447,
-      "interacoes": 0
-    },
-    {
-      "id": "2249363095795948",
-      "quando": "2026-10-28T21:11:07+0000",
-      "titulo": "Um dia o Sol vai crescer tanto que vai engolir Mercúrio e Vênus. 🔥",
-      "link": "https://www.facebook.com/reel/2249363095795948/",
-      "segundos": 41.266,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 2,
-      "alcance": null,
-      "tempo_medio_ms": 4304,
       "interacoes": 0
     }
   ],
