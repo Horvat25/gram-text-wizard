@@ -9037,7 +9037,8 @@
     "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/d725e406-cd7d-4a69-b3dd-eada56286705.png",
     "legenda": "",
     "slug": "story-noticia-2026-12-10",
-    "status": "agendado"
+    "status": "falhou",
+    "erro": "publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar a mídia com 17.886.328.371.629.830.\",\"error_user_title\":\"Mídia não encontrada\",\"fbtrace_id\":\"ASZmyFOeVR0j490a2o56K2B\"}}"
   },
   {
     "quando": "2026-12-10T17:00:00.000Z",
