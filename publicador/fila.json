@@ -9088,5 +9088,13 @@
     "slug": "viral-uma-nuvem-pesa-cem-elefantes",
     "status": "agendado",
     "comentario": "☁️ Da próxima vez que olhar pra uma nuvem dessas, lembra: são uns 100 elefantes flutuando. Qual a nuvem mais estranha que você já viu? 👇"
+  },
+  {
+    "quando": "2026-12-11T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/8fc944d4-6cc8-4938-9edd-f9652d84db4b.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-11",
+    "status": "agendado"
   }
 ]
