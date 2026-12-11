@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-11T02:44:51.565Z",
+  "gerado_em": "2026-12-11T16:05:44.185Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 188,
-    "curtidas": 188
+    "seguidores": 189,
+    "curtidas": 189
   },
   "pagina_diaria": [
     {
@@ -717,7 +717,11 @@
     },
     {
       "d": "2026-12-10",
-      "views": 709
+      "views": 799
+    },
+    {
+      "d": "2026-12-11",
+      "views": 200
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1311,6 +1315,11 @@
       "d": "2026-12-10",
       "valor": 0.01,
       "moeda": "USD"
+    },
+    {
+      "d": "2026-12-11",
+      "valor": 0,
+      "moeda": "USD"
     }
   ],
   "ganhos_metrica": "content_monetization_earnings",
@@ -1321,6 +1330,19 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "1784213665977697",
+      "quando": "2026-12-11T11:01:14+0000",
+      "titulo": "As primeiras fotos do telescópio Roman saíram (e não cabem na tela) 🔭",
+      "link": "https://www.facebook.com/reel/1784213665977697/",
+      "segundos": 40.791,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 187,
+      "alcance": null,
+      "tempo_medio_ms": 6140,
+      "interacoes": 0
+    },
+    {
       "id": "1789583008799125",
       "quando": "2026-12-10T21:01:20+0000",
       "titulo": "Em São Paulo, a sua SOMBRA some ao meio-dia (e não é todo dia) ☀️",
@@ -1328,9 +1350,9 @@
       "segundos": 36.125,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 184,
+      "views": 268,
       "alcance": null,
-      "tempo_medio_ms": 4211,
+      "tempo_medio_ms": 4688,
       "interacoes": 0
     },
     {
@@ -1341,9 +1363,9 @@
       "segundos": 37.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 239,
+      "views": 245,
       "alcance": null,
-      "tempo_medio_ms": 8140,
+      "tempo_medio_ms": 8166,
       "interacoes": 0
     },
     {
@@ -1380,9 +1402,9 @@
       "segundos": 42.458,
       "curtidas": 3,
       "comentarios": 1,
-      "views": 208,
+      "views": 209,
       "alcance": null,
-      "tempo_medio_ms": 4090,
+      "tempo_medio_ms": 4256,
       "interacoes": 2
     },
     {
@@ -1406,9 +1428,9 @@
       "segundos": 40.5,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 718,
+      "views": 721,
       "alcance": null,
-      "tempo_medio_ms": 9172,
+      "tempo_medio_ms": 9197,
       "interacoes": 1
     },
     {
@@ -1419,9 +1441,9 @@
       "segundos": 41.958,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 230,
+      "views": 231,
       "alcance": null,
-      "tempo_medio_ms": 10390,
+      "tempo_medio_ms": 10528,
       "interacoes": 0
     },
     {
@@ -1471,9 +1493,9 @@
       "segundos": 40.166,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 300,
+      "views": 301,
       "alcance": null,
-      "tempo_medio_ms": 9541,
+      "tempo_medio_ms": 9508,
       "interacoes": 0
     },
     {
@@ -1536,9 +1558,9 @@
       "segundos": 41.666,
       "curtidas": 19,
       "comentarios": 0,
-      "views": 1071,
+      "views": 1072,
       "alcance": null,
-      "tempo_medio_ms": 12990,
+      "tempo_medio_ms": 12976,
       "interacoes": 0
     },
     {
@@ -1705,9 +1727,9 @@
       "segundos": 16.42,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 2,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 1825,
+      "tempo_medio_ms": 1065,
       "interacoes": 0
     },
     {
@@ -1757,9 +1779,9 @@
       "segundos": 20.21,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 0,
+      "views": 3,
       "alcance": null,
-      "tempo_medio_ms": 0,
+      "tempo_medio_ms": 22786,
       "interacoes": 0
     },
     {
@@ -2251,9 +2273,9 @@
       "segundos": 16.75,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 3,
+      "views": 4,
       "alcance": null,
-      "tempo_medio_ms": 5668,
+      "tempo_medio_ms": 4297,
       "interacoes": 0
     },
     {
@@ -3445,7 +3467,7 @@
       "titulo": "Na madrugada de terça pra quarta, dia dezessete, tem chuva de meteoros. São as Leônidas: pedaços de um cometa ",
       "link": "https://www.facebook.com/reel/1130067386542232/",
       "segundos": 33.51,
-      "curtidas": 33,
+      "curtidas": 32,
       "comentarios": 0,
       "views": 2075,
       "alcance": null,
@@ -3525,9 +3547,9 @@
       "segundos": 43.868,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 1399,
+      "views": 1400,
       "alcance": null,
-      "tempo_medio_ms": 6283,
+      "tempo_medio_ms": 6282,
       "interacoes": 0
     },
     {
@@ -3905,19 +3927,6 @@
       "views": 2,
       "alcance": null,
       "tempo_medio_ms": 4819,
-      "interacoes": 0
-    },
-    {
-      "id": "1018094651310904",
-      "quando": "2026-10-30T21:02:37+0000",
-      "titulo": "No Maranhão, o chão gira a 1.600 km por hora, e isso ajuda foguete a subir. 🚀",
-      "link": "https://www.facebook.com/reel/1018094651310904/",
-      "segundos": 40.88,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 3290,
       "interacoes": 0
     }
   ],
