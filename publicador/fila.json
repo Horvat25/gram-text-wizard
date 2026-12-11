@@ -9136,5 +9136,22 @@
     "legenda": "",
     "slug": "story-pergunta-2026-12-12",
     "status": "agendado"
+  },
+  {
+    "quando": "2026-12-12T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/f19eb5cf-c19d-4720-a9c2-bd4f546e93e5.mp4",
+    "legenda": "A nave que se jogou em Saturno DE PROPÓSITO (pra salvar uma lua) 🪐\n\nA sonda Cassini passou 13 anos dando voltas em Saturno. Ela descobriu jatos de água saindo de Encélado, uma lua gelada com um oceano escondido debaixo do gelo. Onde tem água, pode ter vida. Quando o combustível estava acabando, a NASA não quis arriscar: sem controle, a nave podia um dia cair nessa lua e levar micróbios da Terra pra lá. Então, em 15 de setembro de 2017, a Cassini mergulhou de propósito em Saturno, mandando dados até o último instante.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA Science — Cassini, Grand Finale (15/09/2017).\n\n#cassini #saturno #nasa #aula #neuralupdate",
+    "slug": "pl126-a-nave-que-se-jogou-em-saturno-de-proposito",
+    "status": "agendado",
+    "comentario": "🪐 Você sacrificaria a nave pra proteger a lua? Conta aqui 👇"
+  },
+  {
+    "quando": "2026-12-12T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/b368f420-4b31-4ad4-bb96-93da2f14c203.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-12",
+    "status": "agendado"
   }
 ]
