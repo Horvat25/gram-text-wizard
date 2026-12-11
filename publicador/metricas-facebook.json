@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T00:13:29.641Z",
+  "gerado_em": "2026-12-11T02:44:51.565Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
@@ -717,7 +717,7 @@
     },
     {
       "d": "2026-12-10",
-      "views": 623
+      "views": 709
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1309,7 +1309,7 @@
     },
     {
       "d": "2026-12-10",
-      "valor": 0,
+      "valor": 0.01,
       "moeda": "USD"
     }
   ],
@@ -1328,9 +1328,9 @@
       "segundos": 36.125,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 172,
+      "views": 184,
       "alcance": null,
-      "tempo_medio_ms": 4265,
+      "tempo_medio_ms": 4211,
       "interacoes": 0
     },
     {
@@ -1341,9 +1341,9 @@
       "segundos": 37.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 167,
+      "views": 239,
       "alcance": null,
-      "tempo_medio_ms": 8287,
+      "tempo_medio_ms": 8140,
       "interacoes": 0
     },
     {
@@ -1354,9 +1354,9 @@
       "segundos": 41.333,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 271,
+      "views": 272,
       "alcance": null,
-      "tempo_medio_ms": 6171,
+      "tempo_medio_ms": 6150,
       "interacoes": 0
     },
     {
@@ -1383,7 +1383,7 @@
       "views": 208,
       "alcance": null,
       "tempo_medio_ms": 4090,
-      "interacoes": 1
+      "interacoes": 2
     },
     {
       "id": "2067275413939345",
@@ -1432,9 +1432,9 @@
       "segundos": 41.333,
       "curtidas": 15,
       "comentarios": 0,
-      "views": 713,
+      "views": 714,
       "alcance": null,
-      "tempo_medio_ms": 14249,
+      "tempo_medio_ms": 14260,
       "interacoes": 0
     },
     {
@@ -3525,9 +3525,9 @@
       "segundos": 43.868,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 1398,
+      "views": 1399,
       "alcance": null,
-      "tempo_medio_ms": 6287,
+      "tempo_medio_ms": 6283,
       "interacoes": 0
     },
     {
