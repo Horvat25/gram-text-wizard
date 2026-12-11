@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-11T00:07:17.319Z",
+  "gerado_em": "2026-12-11T00:12:10.619Z",
   "conta": {
     "username": "neuralupdate",
     "seguidores": 1320,
@@ -839,7 +839,7 @@
       "views": 269
     }
   ],
-  "conta_diaria_modo": "total por dia",
+  "conta_diaria_modo": null,
   "conta_diaria_erro": "(#100) The following metrics (views) should be specified with parameter metric_type=total_value",
   "itens": [
     {
@@ -850,18 +850,18 @@
       "titulo": "Em São Paulo, a sua SOMBRA some ao meio-dia (e não é todo dia) ☀️",
       "pede_quero": false,
       "views": 18,
-      "reach": 11,
+      "reach": 14,
       "likes": 1,
       "comments": 1,
       "shares": 0,
       "saved": 0,
       "total_interactions": 2,
       "pedidos_dm": 0,
-      "ig_reels_avg_watch_time": 5476,
-      "ig_reels_video_view_total_time": 60243,
-      "reels_skip_rate": 53.3,
+      "ig_reels_avg_watch_time": 4646,
+      "ig_reels_video_view_total_time": 65048,
+      "reels_skip_rate": 66.7,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z"
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "17919053133592496",
@@ -882,7 +882,7 @@
       "ig_reels_video_view_total_time": 159168,
       "reels_skip_rate": 62.5,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z"
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18120731273522328",
@@ -903,7 +903,7 @@
       "ig_reels_video_view_total_time": 1397387,
       "reels_skip_rate": 59.2,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z"
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18156395425541267",
@@ -924,7 +924,7 @@
       "ig_reels_video_view_total_time": 130809,
       "reels_skip_rate": 66.7,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z"
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18020056751967759",
@@ -945,7 +945,7 @@
       "ig_reels_video_view_total_time": 938815,
       "reels_skip_rate": 59.8,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z"
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "17932481556432523",
@@ -966,7 +966,7 @@
       "ig_reels_video_view_total_time": 286433,
       "reels_skip_rate": 65.9,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z"
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18385326595209092",
@@ -987,7 +987,7 @@
       "ig_reels_video_view_total_time": 1422559,
       "reels_skip_rate": 43.3,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z"
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "17963808630266494",
@@ -1008,7 +1008,7 @@
       "ig_reels_video_view_total_time": 7191493,
       "reels_skip_rate": 35.6,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z"
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18141768799656525",
@@ -1029,7 +1029,7 @@
       "ig_reels_video_view_total_time": 1619492,
       "reels_skip_rate": 46.8,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z"
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "17984036193148140",
@@ -1050,7 +1050,7 @@
       "ig_reels_video_view_total_time": 2852349,
       "reels_skip_rate": 57.7,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z"
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18105068024529293",
@@ -1786,7 +1786,7 @@
       "link": "https://www.instagram.com/p/DZr7UQ4DaCs/",
       "titulo": "A verdade virou commodity. Em 2026, o consumo de notícias migrou para o campo de batalha da informação: as red",
       "views": 8,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 4,
       "shares": 0,
       "likes": 0,
@@ -1800,7 +1800,7 @@
       "link": "https://www.instagram.com/p/DZsWyUCDE3T/",
       "titulo": "A Cursor, um nome que rapidamente se tornou sinônimo de produtividade para desenvolvedores com sua IA integrad",
       "views": 23,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 8,
       "shares": 0,
       "likes": 0,
@@ -1814,7 +1814,7 @@
       "link": "https://www.instagram.com/reel/DZsYY2bHA9q/",
       "titulo": "O sistema operacional da IA está deixando de ser promessa e virando fluxo de trabalho real. Quem entender essa",
       "views": 41,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 34,
       "shares": 0,
       "likes": 2,
@@ -1833,7 +1833,7 @@
       "link": "https://www.instagram.com/p/DZsy7MMHO5a/",
       "titulo": "O futuro já chegou e o G7 está moldando as regras do jogo da IA.",
       "views": 7,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 4,
       "shares": 0,
       "likes": 0,
@@ -1847,7 +1847,7 @@
       "link": "https://www.instagram.com/reel/DZtOh4BjlrR/",
       "titulo": "O futuro não chega. Ele é construído — frame a frame.",
       "views": 95,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 79,
       "shares": 0,
       "likes": 4,
@@ -1866,7 +1866,7 @@
       "link": "https://www.instagram.com/p/DZugHIyiV7C/",
       "titulo": "Você tem uma ideia incrível de aplicativo, mas a barreira do código o impede de tirá-la do papel? 🤯 Em 2026, ",
       "views": 5,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 3,
       "shares": 0,
       "likes": 0,
@@ -1880,7 +1880,7 @@
       "link": "https://www.instagram.com/p/DZvygwLiG4t/",
       "titulo": "💡 SpaceX estreia na bolsa com números que desafiam a lógica não é só mais um movimento isolado no radar da te",
       "views": 18,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 9,
       "shares": 0,
       "likes": 0,
@@ -1894,7 +1894,7 @@
       "link": "https://www.instagram.com/reel/DZxd5KWhbJL/",
       "titulo": "Cair num buraco negro não te mata rápido... te apaga do tempo. ⏳🕳️",
       "views": 196,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 167,
       "shares": 0,
       "likes": 7,
@@ -2536,7 +2536,7 @@
       "likes": 37,
       "saved": 2,
       "comments": 0,
-      "retencao_atualizado": "2026-11-15T16:26:03.976Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 22452,
       "ig_reels_video_view_total_time": 20453986,
       "reels_skip_rate": 33.6,
@@ -2569,7 +2569,7 @@
       "likes": 8,
       "saved": 0,
       "comments": 1,
-      "retencao_atualizado": "2026-11-15T16:26:03.976Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 7364,
       "ig_reels_video_view_total_time": 1598092,
       "reels_skip_rate": 54.2,
@@ -2602,7 +2602,7 @@
       "likes": 9,
       "saved": 1,
       "comments": 0,
-      "retencao_atualizado": "2026-11-15T16:26:03.976Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 9190,
       "ig_reels_video_view_total_time": 1599219,
       "reels_skip_rate": 46.2,
@@ -2635,7 +2635,7 @@
       "likes": 7,
       "saved": 3,
       "comments": 0,
-      "retencao_atualizado": "2026-11-15T16:26:03.976Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 17499,
       "ig_reels_video_view_total_time": 5022336,
       "reels_skip_rate": 61.4,
@@ -2724,7 +2724,7 @@
       "likes": 6,
       "saved": 1,
       "comments": 0,
-      "retencao_atualizado": "2026-11-15T16:26:03.976Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 9428,
       "ig_reels_video_view_total_time": 1329420,
       "reels_skip_rate": 65,
@@ -2743,7 +2743,7 @@
       "likes": 2,
       "saved": 0,
       "comments": 1,
-      "retencao_atualizado": "2026-11-15T16:26:03.976Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 4323,
       "ig_reels_video_view_total_time": 332928,
       "reels_skip_rate": 73,
@@ -2762,7 +2762,7 @@
       "likes": 60,
       "saved": 4,
       "comments": 0,
-      "retencao_atualizado": "2026-11-15T16:26:03.976Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 22572,
       "ig_reels_video_view_total_time": 27222988,
       "reels_skip_rate": 31.4,
@@ -5089,7 +5089,7 @@
       "link": "https://www.instagram.com/reel/DbeLl8GFBZr/",
       "titulo": "O centro da Terra tem ferro a cerca de 5.000 graus — quase a temperatura da superfície do Sol. E está a 6.400 ",
       "views": 146,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 124,
       "shares": 0,
       "likes": 2,
@@ -5108,7 +5108,7 @@
       "link": "https://www.instagram.com/reel/Dbfrr7hAkp3/",
       "titulo": "Estudo novo aponta onde procurar uma esfera de Dyson: anãs vermelhas e anãs brancas são as estrelas mais promi",
       "views": 182,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 153,
       "shares": 0,
       "likes": 9,
@@ -5127,7 +5127,7 @@
       "link": "https://www.instagram.com/reel/DbgU2iWlJAA/",
       "titulo": "Você pode descobrir um planeta hoje, de graça, do seu computador. Os telescópios geram muito mais dado do que ",
       "views": 131,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 111,
       "shares": 0,
       "likes": 3,
@@ -5146,7 +5146,7 @@
       "link": "https://www.instagram.com/reel/DbgwUDqGPmg/",
       "titulo": "Nos primeiros minutos do universo só existia hidrogênio e hélio. Todo elemento mais pesado foi fabricado dentr",
       "views": 162,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 130,
       "shares": 0,
       "likes": 5,
@@ -5165,7 +5165,7 @@
       "link": "https://www.instagram.com/reel/DbiQc_aCpNa/",
       "titulo": "VLA e MeerKAT fizeram juntas uma varredura de rádio no K2-18b, o exoplaneta onde foi detectada uma molécula qu",
       "views": 420,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 346,
       "shares": 0,
       "likes": 8,
@@ -5184,7 +5184,7 @@
       "link": "https://www.instagram.com/reel/Dbi5rLiDgHp/",
       "titulo": "As equações de Einstein não proíbem um buraco branco: um objeto que cospe matéria e onde nada pode entrar. Nin",
       "views": 320,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 272,
       "shares": 0,
       "likes": 16,
@@ -5203,7 +5203,7 @@
       "link": "https://www.instagram.com/reel/DbjVHPSDqkt/",
       "titulo": "A luz do Sol leva 8 minutos e 20 segundos pra chegar. E antes disso, levou dezenas de milhares de anos pra esc",
       "views": 426,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 346,
       "shares": 0,
       "likes": 13,
@@ -5222,7 +5222,7 @@
       "link": "https://www.instagram.com/reel/Dbk1Pt5iaLZ/",
       "titulo": "Cientistas reproduziram em laboratório o processo de Penrose: um buraco negro em rotação arrasta o espaço em v",
       "views": 830,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 695,
       "shares": 4,
       "likes": 30,
@@ -5241,7 +5241,7 @@
       "link": "https://www.instagram.com/reel/Dbleb_UjliR/",
       "titulo": "ÚLTIMA AULA do curso básico. Astronomia é olhar: mapear onde as coisas estão e como se movem. Astrofísica é ex",
       "views": 142,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 126,
       "shares": 0,
       "likes": 3,
@@ -5260,7 +5260,7 @@
       "link": "https://www.instagram.com/reel/Dbl56pUia5O/",
       "titulo": "Estrela comum não fabrica ouro — falta energia. O ouro nasce na colisão de duas estrelas de nêutrons, num even",
       "views": 253,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 205,
       "shares": 0,
       "likes": 13,
@@ -5279,7 +5279,7 @@
       "link": "https://www.instagram.com/reel/DbnbyCXAB-W/",
       "titulo": "O James Webb fez a imagem mais detalhada já obtida do gás que alimenta o buraco negro supermassivo no centro d",
       "views": 339,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 270,
       "shares": 0,
       "likes": 17,
@@ -5298,7 +5298,7 @@
       "link": "https://www.instagram.com/reel/DboFCA6j7Fs/",
       "titulo": "O universo não acaba com explosão, acaba com esquecimento. Sem diferença de temperatura não existe energia úti",
       "views": 304,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "reach": 256,
       "shares": 0,
       "likes": 13,
@@ -6766,7 +6766,7 @@
       "likes": 34,
       "saved": 3,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-21T16:50:08.747Z",
       "ig_reels_avg_watch_time": 15472,
       "ig_reels_video_view_total_time": 11975689,
@@ -6785,7 +6785,7 @@
       "likes": 3,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-21T16:50:08.747Z",
       "ig_reels_avg_watch_time": 13431,
       "ig_reels_video_view_total_time": 1638666,
@@ -6804,7 +6804,7 @@
       "likes": 50,
       "saved": 2,
       "comments": 7,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-21T16:50:08.747Z",
       "ig_reels_avg_watch_time": 18315,
       "ig_reels_video_view_total_time": 21429054,
@@ -7298,7 +7298,7 @@
       "likes": 4,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-19T12:23:04.537Z",
       "ig_reels_avg_watch_time": 16791,
       "ig_reels_video_view_total_time": 1091479,
@@ -7814,7 +7814,7 @@
       "likes": 6,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-17T18:37:59.153Z",
       "ig_reels_avg_watch_time": 12618,
       "ig_reels_video_view_total_time": 3659242,
@@ -7833,7 +7833,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18118793527936665",
@@ -7847,7 +7847,7 @@
       "likes": 5,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-17T18:37:59.153Z",
       "ig_reels_avg_watch_time": 10331,
       "ig_reels_video_view_total_time": 2293512,
@@ -8287,7 +8287,7 @@
       "likes": 5,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-23T04:48:32.395Z",
       "ig_reels_avg_watch_time": 13586,
       "ig_reels_video_view_total_time": 2336854,
@@ -8306,7 +8306,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-23T04:48:32.395Z",
       "ig_reels_avg_watch_time": 8110,
       "ig_reels_video_view_total_time": 575874,
@@ -8325,7 +8325,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-22T17:13:48.577Z",
       "ig_reels_avg_watch_time": 10600,
       "ig_reels_video_view_total_time": 1462898,
@@ -8837,7 +8837,7 @@
       "likes": 6,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-30T14:45:10.094Z",
       "ig_reels_avg_watch_time": 11843,
       "ig_reels_video_view_total_time": 2546343,
@@ -8856,7 +8856,7 @@
       "likes": 18,
       "saved": 4,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-30T14:45:10.094Z",
       "ig_reels_avg_watch_time": 13994,
       "ig_reels_video_view_total_time": 10929673,
@@ -8875,7 +8875,7 @@
       "likes": 9,
       "saved": 2,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-30T22:41:35.582Z",
       "ig_reels_avg_watch_time": 12205,
       "ig_reels_video_view_total_time": 3295411,
@@ -9370,10 +9370,10 @@
       "saved": 3,
       "comments": 1,
       "atualizado": "2026-12-10T00:11:27.212Z",
-      "retencao_atualizado": "2026-11-15T16:26:03.976Z",
-      "ig_reels_avg_watch_time": 12599,
-      "ig_reels_video_view_total_time": 11163560,
-      "reels_skip_rate": 50.2,
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
+      "ig_reels_avg_watch_time": 12586,
+      "ig_reels_video_view_total_time": 11164008,
+      "reels_skip_rate": 50.3,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
     },
     {
@@ -9389,10 +9389,10 @@
       "saved": 3,
       "comments": 1,
       "atualizado": "2026-12-11T00:06:50.478Z",
-      "retencao_atualizado": "2026-11-15T16:26:03.976Z",
-      "ig_reels_avg_watch_time": 9078,
-      "ig_reels_video_view_total_time": 3595283,
-      "reels_skip_rate": 51.3,
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
+      "ig_reels_avg_watch_time": 9047,
+      "ig_reels_video_view_total_time": 3600765,
+      "reels_skip_rate": 51.5,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
     },
     {
@@ -9408,7 +9408,7 @@
       "saved": 0,
       "comments": 1,
       "atualizado": "2026-12-11T00:06:50.478Z",
-      "retencao_atualizado": "2026-11-15T16:26:03.976Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 9691,
       "ig_reels_video_view_total_time": 3905842,
       "reels_skip_rate": 54.6,
@@ -9996,7 +9996,7 @@
       "likes": 7,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-22T17:13:48.577Z",
       "ig_reels_avg_watch_time": 8006,
       "ig_reels_video_view_total_time": 1489122,
@@ -10015,7 +10015,7 @@
       "likes": 6,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-22T17:13:48.577Z",
       "ig_reels_avg_watch_time": 8732,
       "ig_reels_video_view_total_time": 1676610,
@@ -10034,7 +10034,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-23T16:49:42.156Z",
       "ig_reels_avg_watch_time": 8570,
       "ig_reels_video_view_total_time": 1191302,
@@ -10465,13 +10465,13 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DfIgD79BV62/",
       "titulo": "No Maranhão, o chão gira a 1.600 km por hora, e isso ajuda foguete a subir. 🚀",
-      "views": 769,
+      "views": 771,
       "reach": 668,
       "shares": 0,
       "likes": 14,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-01T14:03:00.919Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-27T19:02:42.500Z",
       "ig_reels_avg_watch_time": 13705,
       "ig_reels_video_view_total_time": 9922675,
@@ -11263,13 +11263,13 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DfvI8bbuoL6/",
       "titulo": "Na escola ensinaram que, quando é dia no Brasil, a Lua tá lá na China.",
-      "views": 368,
-      "reach": 300,
+      "views": 369,
+      "reach": 301,
       "shares": 0,
       "likes": 11,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-11-30T22:41:35.582Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-18T00:08:49.703Z",
       "ig_reels_avg_watch_time": 11550,
       "ig_reels_video_view_total_time": 3557488,
@@ -11282,13 +11282,13 @@
       "tipo": "REELS",
       "link": "https://www.instagram.com/reel/DfwpNJ3TipQ/",
       "titulo": "A água do mar pode ter nascido do fogo, e não de cometa.",
-      "views": 158,
-      "reach": 142,
+      "views": 159,
+      "reach": 143,
       "shares": 0,
       "likes": 4,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-11-30T22:41:35.582Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-11-18T12:20:02.036Z",
       "ig_reels_avg_watch_time": 8872,
       "ig_reels_video_view_total_time": 1251010,
@@ -11944,7 +11944,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-11-30T22:41:35.582Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18135815347774354",
@@ -12800,7 +12800,7 @@
       "likes": 5,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-05T12:20:04.745Z",
       "ig_reels_avg_watch_time": 8798,
       "ig_reels_video_view_total_time": 1328536,
@@ -12819,7 +12819,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "17956308036302250",
@@ -12833,7 +12833,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18108911033456704",
@@ -12847,7 +12847,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "17926753440452820",
@@ -12861,7 +12861,7 @@
       "likes": 2,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-05T18:07:16.294Z",
       "ig_reels_avg_watch_time": 9660,
       "ig_reels_video_view_total_time": 1371764,
@@ -12880,7 +12880,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18095195210242239",
@@ -12894,7 +12894,7 @@
       "likes": 3,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-05T18:07:16.294Z",
       "ig_reels_avg_watch_time": 15424,
       "ig_reels_video_view_total_time": 2977000,
@@ -12913,7 +12913,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18147785116606730",
@@ -12927,7 +12927,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18089229749545573",
@@ -12941,7 +12941,7 @@
       "likes": 3,
       "saved": 0,
       "comments": 3,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-06T12:09:39.335Z",
       "ig_reels_avg_watch_time": 12169,
       "ig_reels_video_view_total_time": 1496874,
@@ -12960,7 +12960,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18048960566827630",
@@ -12974,7 +12974,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18169659466489225",
@@ -12988,7 +12988,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "17985764451131522",
@@ -13002,7 +13002,7 @@
       "likes": 4,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-06T12:09:39.335Z",
       "ig_reels_avg_watch_time": 12755,
       "ig_reels_video_view_total_time": 2895428,
@@ -13021,7 +13021,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18150886483576022",
@@ -13035,7 +13035,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-06T12:09:39.335Z",
       "ig_reels_avg_watch_time": 5868,
       "ig_reels_video_view_total_time": 645542,
@@ -13054,7 +13054,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18078662867482201",
@@ -13068,7 +13068,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18107889176081560",
@@ -13082,7 +13082,7 @@
       "likes": 9,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-06T12:09:39.335Z",
       "ig_reels_avg_watch_time": 12549,
       "ig_reels_video_view_total_time": 3262965,
@@ -13101,7 +13101,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18174203398484643",
@@ -13115,7 +13115,7 @@
       "likes": 7,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-06T12:09:39.335Z",
       "ig_reels_avg_watch_time": 11594,
       "ig_reels_video_view_total_time": 2852198,
@@ -13134,7 +13134,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "17935795647424779",
@@ -13148,7 +13148,7 @@
       "likes": 4,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-07T22:58:04.351Z",
       "ig_reels_avg_watch_time": 10205,
       "ig_reels_video_view_total_time": 1143025,
@@ -13167,7 +13167,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "17962628562015619",
@@ -13181,7 +13181,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "17905164180609639",
@@ -13195,7 +13195,7 @@
       "likes": 2,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-07T22:58:04.351Z",
       "ig_reels_avg_watch_time": 8907,
       "ig_reels_video_view_total_time": 988689,
@@ -13214,7 +13214,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18107593220361236",
@@ -13228,7 +13228,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-07T22:58:04.351Z",
       "ig_reels_avg_watch_time": 11493,
       "ig_reels_video_view_total_time": 1379228,
@@ -13247,7 +13247,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18020421530965939",
@@ -13261,7 +13261,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-08T21:27:59.261Z",
       "ig_reels_avg_watch_time": 4718,
       "ig_reels_video_view_total_time": 523713,
@@ -13280,7 +13280,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "17958262359323201",
@@ -13294,7 +13294,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18122070395073086",
@@ -13308,7 +13308,7 @@
       "likes": 15,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-08T21:27:59.261Z",
       "ig_reels_avg_watch_time": 6168,
       "ig_reels_video_view_total_time": 1461980,
@@ -13327,7 +13327,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18129713152852644",
@@ -13341,7 +13341,7 @@
       "likes": 3,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-08T21:27:59.261Z",
       "ig_reels_avg_watch_time": 6774,
       "ig_reels_video_view_total_time": 873906,
@@ -13360,7 +13360,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "18078773690786443",
@@ -13374,7 +13374,7 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-10T00:11:27.212Z",
       "ig_reels_avg_watch_time": 8092,
       "ig_reels_video_view_total_time": 218485,
@@ -13393,7 +13393,7 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z"
+      "atualizado": "2026-12-11T00:11:45.396Z"
     },
     {
       "id": "17890581921686445",
@@ -13407,7 +13407,7 @@
       "likes": 6,
       "saved": 1,
       "comments": 3,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-10T00:11:27.212Z",
       "ig_reels_avg_watch_time": 10000,
       "ig_reels_video_view_total_time": 2080179,
@@ -13426,7 +13426,7 @@
       "likes": 3,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
       "retencao_atualizado": "2026-12-10T00:11:27.212Z",
       "ig_reels_avg_watch_time": 10254,
       "ig_reels_video_view_total_time": 1230563,
@@ -13445,8 +13445,8 @@
       "likes": 2,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 10682,
       "ig_reels_video_view_total_time": 2852349,
       "reels_skip_rate": 57.7,
@@ -13464,8 +13464,8 @@
       "likes": 4,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 13060,
       "ig_reels_video_view_total_time": 1619492,
       "reels_skip_rate": 46.8,
@@ -13483,8 +13483,8 @@
       "likes": 10,
       "saved": 1,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 15667,
       "ig_reels_video_view_total_time": 7191493,
       "reels_skip_rate": 35.6,
@@ -13502,8 +13502,8 @@
       "likes": 2,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 11113,
       "ig_reels_video_view_total_time": 1422559,
       "reels_skip_rate": 43.3,
@@ -13521,8 +13521,8 @@
       "likes": 2,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 6819,
       "ig_reels_video_view_total_time": 286433,
       "reels_skip_rate": 65.9,
@@ -13540,8 +13540,8 @@
       "likes": 6,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 8024,
       "ig_reels_video_view_total_time": 938815,
       "reels_skip_rate": 59.8,
@@ -13559,8 +13559,8 @@
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 7267,
       "ig_reels_video_view_total_time": 130809,
       "reels_skip_rate": 66.7,
@@ -13578,8 +13578,8 @@
       "likes": 7,
       "saved": 0,
       "comments": 2,
-      "atualizado": "2026-12-11T00:06:50.478Z",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 10749,
       "ig_reels_video_view_total_time": 1397387,
       "reels_skip_rate": 59.2,
@@ -13597,8 +13597,8 @@
       "likes": 0,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z",
+      "atualizado": "2026-12-11T00:11:45.396Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
       "ig_reels_avg_watch_time": 19896,
       "ig_reels_video_view_total_time": 159168,
       "reels_skip_rate": 62.5,
@@ -13611,16 +13611,16 @@
       "link": "https://www.instagram.com/reel/DgyEglqNAPg/",
       "titulo": "Em São Paulo, a sua SOMBRA some ao meio-dia (e não é todo dia) ☀️",
       "views": 18,
-      "reach": 11,
+      "reach": 14,
       "shares": 0,
       "likes": 1,
       "saved": 0,
       "comments": 1,
-      "atualizado": "2026-12-11T00:06:50.478Z",
-      "retencao_atualizado": "2026-12-11T00:06:50.478Z",
-      "ig_reels_avg_watch_time": 5476,
-      "ig_reels_video_view_total_time": 60243,
-      "reels_skip_rate": 53.3,
+      "atualizado": "2026-12-11T00:11:45.396Z",
+      "retencao_atualizado": "2026-12-11T00:11:45.396Z",
+      "ig_reels_avg_watch_time": 4646,
+      "ig_reels_video_view_total_time": 65048,
+      "reels_skip_rate": 66.7,
       "retencao_metricas": "ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate"
     }
   ],
