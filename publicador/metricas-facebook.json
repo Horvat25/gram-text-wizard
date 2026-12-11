@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-10T00:13:34.037Z",
+  "gerado_em": "2026-12-11T00:08:57.858Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 184,
-    "curtidas": 184
+    "seguidores": 188,
+    "curtidas": 188
   },
   "pagina_diaria": [
     {
@@ -365,7 +365,7 @@
     },
     {
       "d": "2026-09-13",
-      "views": 10
+      "views": 2
     },
     {
       "d": "2026-09-14",
@@ -381,7 +381,7 @@
     },
     {
       "d": "2026-09-17",
-      "views": 8
+      "views": 1
     },
     {
       "d": "2026-09-18",
@@ -389,27 +389,27 @@
     },
     {
       "d": "2026-09-19",
-      "views": 41
+      "views": 0
     },
     {
       "d": "2026-09-20",
-      "views": 9
+      "views": 0
     },
     {
       "d": "2026-09-21",
-      "views": 2
+      "views": 0
     },
     {
       "d": "2026-09-22",
-      "views": 6
+      "views": 0
     },
     {
       "d": "2026-09-23",
-      "views": 2
+      "views": 0
     },
     {
       "d": "2026-09-24",
-      "views": 2
+      "views": 1
     },
     {
       "d": "2026-09-25",
@@ -569,154 +569,158 @@
     },
     {
       "d": "2026-11-03",
-      "views": 791
+      "views": 263
     },
     {
       "d": "2026-11-04",
-      "views": 1011
+      "views": 381
     },
     {
       "d": "2026-11-05",
-      "views": 723
+      "views": 181
     },
     {
       "d": "2026-11-06",
-      "views": 928
+      "views": 292
     },
     {
       "d": "2026-11-07",
-      "views": 518
+      "views": 170
     },
     {
       "d": "2026-11-08",
-      "views": 40
+      "views": 17
     },
     {
       "d": "2026-11-09",
-      "views": 838
+      "views": 270
     },
     {
       "d": "2026-11-10",
-      "views": 19065
+      "views": 5488
     },
     {
       "d": "2026-11-11",
-      "views": 9922
+      "views": 3087
     },
     {
       "d": "2026-11-12",
-      "views": 15388
+      "views": 5225
     },
     {
       "d": "2026-11-13",
-      "views": 1742
+      "views": 668
     },
     {
       "d": "2026-11-14",
-      "views": 2049
+      "views": 665
     },
     {
       "d": "2026-11-15",
-      "views": 3172
+      "views": 1630
     },
     {
       "d": "2026-11-16",
-      "views": 1143
+      "views": 403
     },
     {
       "d": "2026-11-17",
-      "views": 1028
+      "views": 294
     },
     {
       "d": "2026-11-18",
-      "views": 596
+      "views": 146
     },
     {
       "d": "2026-11-19",
-      "views": 929
+      "views": 288
     },
     {
       "d": "2026-11-20",
-      "views": 2173
+      "views": 686
     },
     {
       "d": "2026-11-21",
-      "views": 1222
+      "views": 460
     },
     {
       "d": "2026-11-22",
-      "views": 1682
+      "views": 835
     },
     {
       "d": "2026-11-23",
-      "views": 1043
+      "views": 302
     },
     {
       "d": "2026-11-24",
-      "views": 1180
+      "views": 431
     },
     {
       "d": "2026-11-25",
-      "views": 1742
+      "views": 519
     },
     {
       "d": "2026-11-26",
-      "views": 892
+      "views": 321
     },
     {
       "d": "2026-11-27",
-      "views": 24
+      "views": 8
     },
     {
       "d": "2026-11-28",
-      "views": 19
+      "views": 1
     },
     {
       "d": "2026-11-29",
-      "views": 18
+      "views": 8
     },
     {
       "d": "2026-11-30",
-      "views": 1049
+      "views": 440
     },
     {
       "d": "2026-12-01",
-      "views": 1307
+      "views": 453
     },
     {
       "d": "2026-12-02",
-      "views": 569
+      "views": 167
     },
     {
       "d": "2026-12-03",
-      "views": 746
+      "views": 245
     },
     {
       "d": "2026-12-04",
-      "views": 550
+      "views": 178
     },
     {
       "d": "2026-12-05",
-      "views": 1564
+      "views": 726
     },
     {
       "d": "2026-12-06",
-      "views": 798
+      "views": 213
     },
     {
       "d": "2026-12-07",
-      "views": 557
+      "views": 206
     },
     {
       "d": "2026-12-08",
-      "views": 1660
+      "views": 831
     },
     {
       "d": "2026-12-09",
-      "views": 451
+      "views": 164
+    },
+    {
+      "d": "2026-12-10",
+      "views": 185
     }
   ],
-  "pagina_diaria_metrica": "page_media_view",
+  "pagina_diaria_metrica": "page_video_views",
   "ganhos_diarios": [
     {
       "d": "2026-08-15",
@@ -1304,13 +1308,49 @@
       "moeda": "USD"
     }
   ],
-  "ganhos_metrica": "content_monetization_earnings",
-  "ganhos_resposta_crua": {
-    "currency": "USD",
-    "microAmount": 137400
-  },
+  "ganhos_metrica": null,
+  "ganhos_resposta_crua": null,
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
+    {
+      "id": "1789583008799125",
+      "quando": "2026-12-10T21:01:20+0000",
+      "titulo": "Em São Paulo, a sua SOMBRA some ao meio-dia (e não é todo dia) ☀️",
+      "link": "https://www.facebook.com/reel/1789583008799125/",
+      "segundos": 36.125,
+      "curtidas": 1,
+      "comentarios": 0,
+      "views": 171,
+      "alcance": null,
+      "tempo_medio_ms": 4265,
+      "interacoes": 0
+    },
+    {
+      "id": "1829130411648676",
+      "quando": "2026-12-10T17:02:01+0000",
+      "titulo": "As fotos de Plutão levaram MAIS DE UM ANO pra chegar aqui 🐢",
+      "link": "https://www.facebook.com/reel/1829130411648676/",
+      "segundos": 37.416,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 167,
+      "alcance": null,
+      "tempo_medio_ms": 8287,
+      "interacoes": 0
+    },
+    {
+      "id": "2478931632870741",
+      "quando": "2026-12-10T11:01:41+0000",
+      "titulo": "Saiu o maior mapa da nossa galáxia: quase 2 BILHÕES de estrelas 🌌",
+      "link": "https://www.facebook.com/reel/2478931632870741/",
+      "segundos": 41.333,
+      "curtidas": 2,
+      "comentarios": 0,
+      "views": 271,
+      "alcance": null,
+      "tempo_medio_ms": 6171,
+      "interacoes": 0
+    },
     {
       "id": "2051511922187619",
       "quando": "2026-12-09T21:01:17+0000",
@@ -1319,9 +1359,9 @@
       "segundos": 38.208,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 220,
+      "views": 232,
       "alcance": null,
-      "tempo_medio_ms": 10735,
+      "tempo_medio_ms": 10628,
       "interacoes": 0
     },
     {
@@ -1345,9 +1385,9 @@
       "segundos": 40.791,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 1,
+      "views": 4,
       "alcance": null,
-      "tempo_medio_ms": 5221,
+      "tempo_medio_ms": 8673,
       "interacoes": 0
     },
     {
@@ -1358,9 +1398,9 @@
       "segundos": 40.5,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 713,
+      "views": 718,
       "alcance": null,
-      "tempo_medio_ms": 9231,
+      "tempo_medio_ms": 9172,
       "interacoes": 1
     },
     {
@@ -1371,9 +1411,9 @@
       "segundos": 41.958,
       "curtidas": 4,
       "comentarios": 0,
-      "views": 229,
+      "views": 230,
       "alcance": null,
-      "tempo_medio_ms": 10422,
+      "tempo_medio_ms": 10390,
       "interacoes": 0
     },
     {
@@ -1384,9 +1424,9 @@
       "segundos": 41.333,
       "curtidas": 15,
       "comentarios": 0,
-      "views": 712,
+      "views": 713,
       "alcance": null,
-      "tempo_medio_ms": 14271,
+      "tempo_medio_ms": 14249,
       "interacoes": 0
     },
     {
@@ -1423,9 +1463,9 @@
       "segundos": 40.166,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 299,
+      "views": 300,
       "alcance": null,
-      "tempo_medio_ms": 9473,
+      "tempo_medio_ms": 9541,
       "interacoes": 0
     },
     {
@@ -1488,9 +1528,9 @@
       "segundos": 41.666,
       "curtidas": 19,
       "comentarios": 0,
-      "views": 1070,
+      "views": 1071,
       "alcance": null,
-      "tempo_medio_ms": 12993,
+      "tempo_medio_ms": 12990,
       "interacoes": 0
     },
     {
@@ -1501,9 +1541,9 @@
       "segundos": 39.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 292,
+      "views": 293,
       "alcance": null,
-      "tempo_medio_ms": 5807,
+      "tempo_medio_ms": 5792,
       "interacoes": 1
     },
     {
@@ -1579,9 +1619,9 @@
       "segundos": 43.333,
       "curtidas": 0,
       "comentarios": 0,
-      "views": 261,
+      "views": 262,
       "alcance": null,
-      "tempo_medio_ms": 6691,
+      "tempo_medio_ms": 6680,
       "interacoes": 0
     },
     {
@@ -3386,9 +3426,9 @@
       "segundos": 39.625,
       "curtidas": 6,
       "comentarios": 0,
-      "views": 348,
+      "views": 349,
       "alcance": null,
-      "tempo_medio_ms": 7559,
+      "tempo_medio_ms": 7538,
       "interacoes": 0
     },
     {
@@ -3527,7 +3567,7 @@
       "titulo": "Escola de Astronomia Neural Update · Sistema Solar. Existe uma lua que parece uma esponja de lavar louça. É Hi",
       "link": "https://www.facebook.com/reel/1513211240897962/",
       "segundos": 38.5,
-      "curtidas": 51,
+      "curtidas": 50,
       "comentarios": 1,
       "views": 5603,
       "alcance": null,
@@ -3685,9 +3725,9 @@
       "segundos": 37.5,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 274,
+      "views": 275,
       "alcance": null,
-      "tempo_medio_ms": 4343,
+      "tempo_medio_ms": 4327,
       "interacoes": 0
     },
     {
@@ -3871,46 +3911,9 @@
       "alcance": null,
       "tempo_medio_ms": 3290,
       "interacoes": 0
-    },
-    {
-      "id": "1602123654999385",
-      "quando": "2026-10-30T17:11:15+0000",
-      "titulo": "E se a Terra girasse deitada, rolando em volta do Sol? 🪐",
-      "link": "https://www.facebook.com/reel/1602123654999385/",
-      "segundos": 35.083,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 31288,
-      "interacoes": 0
-    },
-    {
-      "id": "1714920763540085",
-      "quando": "2026-10-30T11:11:35+0000",
-      "titulo": "Um telescópio que passou 22 anos caçando as maiores explosões do universo acabou de se despedir. 🛰️",
-      "link": "https://www.facebook.com/reel/1714920763540085/",
-      "segundos": 44.8,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 2,
-      "alcance": null,
-      "tempo_medio_ms": 18803,
-      "interacoes": 0
-    },
-    {
-      "id": "1527583439129888",
-      "quando": "2026-10-29T21:11:17+0000",
-      "titulo": "Saturno é tão leve pro tamanho dele que flutuaria na água. 🛁",
-      "link": "https://www.facebook.com/reel/1527583439129888/",
-      "segundos": 38.433,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 1,
-      "alcance": null,
-      "tempo_medio_ms": 16171,
-      "interacoes": 0
     }
   ],
-  "erros": []
+  "erros": [
+    "ganhos: content_monetization_earnings: An unknown error has occurred. | monetization_approximate_earnings: An unknown error has occurred."
+  ]
 }
