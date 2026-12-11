@@ -9128,7 +9128,8 @@
     "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/9b5d1065-ef47-442c-9da8-528d5b458509.png",
     "legenda": "",
     "slug": "story-aula-2026-12-11",
-    "status": "agendado"
+    "status": "falhou",
+    "erro": "publish: {\"error\":{\"message\":\"The requested resource does not exist\",\"code\":24,\"type\":\"OAuthException\",\"error_subcode\":2207006,\"is_transient\":false,\"error_user_msg\":\"Não foi possível encontrar a mídia com 17.886.454.914.629.830.\",\"error_user_title\":\"Mídia não encontrada\",\"fbtrace_id\":\"AjqVYn5A4h8x1f6-6kGTWi0\"}}"
   },
   {
     "quando": "2026-12-11T21:00:00.000Z",
