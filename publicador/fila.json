@@ -9102,5 +9102,22 @@
     "legenda": "",
     "slug": "story-pergunta-2026-12-11",
     "status": "agendado"
+  },
+  {
+    "quando": "2026-12-12T21:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/8fd915af-fff8-4ad1-ac02-8806b5467115.mp4",
+    "legenda": "A água do seu copo é MAIS VELHA que o Sol (não é exagero) 💧\n\nAntes do Sol nascer, existia só uma nuvem fria de gás e poeira. Naquele frio, a água congelou grudada nos grãos de poeira. Quando a nuvem desabou e o Sol acendeu, parte desse gelo sobreviveu escondida em pedras, que depois caíram na Terra. Um estudo publicado na revista Science calculou que boa parte da água dos oceanos pode ter mais de 4,6 bilhões de anos: é mais antiga que o próprio Sol.\n\n📤 Manda pra quem tá bebendo água agora.\n\n📚 Fonte: Cleeves et al., Science (2014), \"The ancient heritage of water ice in the solar system\".\n\n#agua #universo #ciencia #neuralupdate",
+    "slug": "viral-a-agua-do-seu-copo-e-mais-velha-que-o-sol",
+    "status": "agendado",
+    "comentario": "💧 Da próxima vez que beber um copo d’água, lembra: parte dela é mais velha que o Sol. O que mais te surpreendeu? 👇"
+  },
+  {
+    "quando": "2026-12-12T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/72d91c52-349b-4e7e-bbcb-f1cd144e496c.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-12",
+    "status": "agendado"
   }
 ]
