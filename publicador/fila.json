@@ -9119,5 +9119,22 @@
     "legenda": "",
     "slug": "story-pergunta-2026-12-12",
     "status": "agendado"
+  },
+  {
+    "quando": "2026-12-11T11:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/578fd689-ad0d-405b-a67e-65f0a0bcce8d.mp4",
+    "legenda": "As primeiras fotos do telescópio Roman saíram (e não cabem na tela) 🔭\n\nA NASA divulgou as primeiras imagens do telescópio espacial Nancy Grace Roman. A maior mostra a Nebulosa de Carina com milhões de estrelas, e foi montada em só 9 horas de observação. Tem também os Penhascos Cósmicos, onde estrelas novas estão nascendo dentro da poeira, a Caixinha de Joias e a Nebulosa de Órion. As pontas de luz em volta das estrelas mais fortes são a assinatura do Roman.\n\n🔭 Quer ver o céu de perto? O link do telescópio está na bio. #publi\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: NASA — primeiras imagens do telescópio Nancy Grace Roman (dez/2026).\n\n(Link de afiliado: o perfil pode receber comissão pelas compras, sem custo extra pra você.)\n\n#roman #nasa #telescopio #astronomia #neuralupdate",
+    "slug": "nw-as-primeiras-fotos-do-telescopio-roman",
+    "status": "agendado",
+    "comentario": "🔭 Qual dessas fotos do Roman você achou mais bonita: Carina, a Caixinha de Joias ou Órion? 👇"
+  },
+  {
+    "quando": "2026-12-11T11:05:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/c8d50283-8c5b-4d5c-af04-9ac52d368527.png",
+    "legenda": "",
+    "slug": "story-noticia-2026-12-11",
+    "status": "agendado"
   }
 ]
