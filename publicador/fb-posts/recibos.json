@@ -1577,5 +1577,18 @@
       "id": "122164861227153806"
     },
     "state": "AGENDADO"
+  },
+  "15dez-tritao-a-lua-que-anda-ao-contrario": {
+    "quando": "2026-12-15T22:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122164861365153806",
+    "foto_id": "122164861365153806",
+    "readback": {
+      "created_time": "2026-12-12T02:55:16+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122164861365153806&set=p.122164861365153806&type=3",
+      "id": "122164861365153806"
+    },
+    "state": "AGENDADO"
   }
 }
