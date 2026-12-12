@@ -1,4 +1,4 @@
-// Posts de foto e texto de 13, 14 e 15/12/2026 (volta do feed depois da pausa de 07–12/12; Marcelo escolheu "4 por dia" em 12/12).
+// Posts de foto e texto de 13 a 16/12/2026 (volta do feed depois da pausa de 07–12/12; Marcelo escolheu "4 por dia" em 12/12).
 // Rodar: node publicador/fb-posts/gera-13a15dez.mjs
 // 4 por dia, horários em UTC (BRT = Z − 3): 07h, 11h, 15h30 e 19h30 BRT, longe dos Reels da grade (08h, 14h, 18h).
 // Fotos inéditas no canal (images-api.nasa.gov, domínio público), nenhuma com pessoas.
@@ -22,7 +22,7 @@ Repara no buraquinho no chão, na frente das rodas. É ali que o Curiosity fura 
 📷 NASA/JPL-Caltech/MSSS (jipe-robô Curiosity)
 `, 'curiosity-selfie-buckskin.jpg');
 
-add('2026-12-13T14:00:00Z', 'foto', '13dez-quantas-terras-cabem-no-sol', `
+add('2026-12-16T10:00:00Z', 'foto', '16dez-quantas-terras-cabem-no-sol', `
 Cabem cerca de 1,3 milhão de Terras dentro do Sol.
 
 Pra comparar o tamanho: o Sol tem uns 1,4 milhão de km de largura, 109 vezes a largura da Terra. Se a Terra fosse uma ervilha, o Sol seria uma bola de mais de 1 metro.
@@ -81,7 +81,7 @@ A pedra que fez esse estrago era um meteorito de ferro com uns 50 metros de larg
 📷 NASA/GSFC/METI/ERSDAC/JAROS e equipe ASTER EUA/Japão
 `, 'cratera-do-meteoro-arizona.jpg');
 
-add('2026-12-14T14:00:00Z', 'foto', '14dez-io-a-lua-dos-vulcoes', `
+add('2026-12-16T18:30:00Z', 'foto', '16dez-io-a-lua-dos-vulcoes', `
 Esse é o lugar com mais vulcões ativos de todo o Sistema Solar. E ele é uma lua.
 
 É Io, uma das luas de Júpiter, quase do tamanho da nossa Lua. Ela tem centenas de vulcões em atividade, alguns cuspindo material a centenas de quilômetros de altura. Essas cores amarelas, laranjas e brancas são principalmente enxofre, que cobre o chão inteiro.
@@ -132,7 +132,7 @@ Ou seja: até num "asteroide" gelado, longe do Sol, tem água escondida por baix
 📷 NASA/JPL-Caltech/UCLA/MPS/DLR/IDA (sonda Dawn)
 `, 'ceres-occator-dawn.jpg');
 
-add('2026-12-15T14:00:00Z', 'foto', '15dez-por-que-planeta-e-redondo', `
+add('2026-12-16T22:30:00Z', 'foto', '16dez-por-que-planeta-e-redondo', `
 Por que a Terra é uma bola, mas essa lua de Marte parece uma batata?
 
 Essa batata é Fobos, uma das duas luas de Marte. Ela tem só uns 27 km no lado mais comprido, é menor que a cidade de São Paulo.
@@ -169,6 +169,59 @@ A explicação mais aceita é que Tritão não nasceu ali. Ela seria um objeto d
 
 📷 NASA/JPL/USGS (sonda Voyager 2)
 `, 'tritao-voyager2.jpg');
+
+// ── Roman (Marcelo, 12/12: "faz das imagem tbm do roman"): 1 por dia às 11h BRT. Fonte: NASA, release 26-101 de 07/12/2026.
+add('2026-12-13T14:00:00Z', 'foto', '13dez-roman-carina-um-bilhao-de-pixels', `
+Essa foto tem mais de 1 bilhão de pixels. É uma das primeiras do telescópio espacial Roman, da NASA.
+
+O Roman foi lançado em 30 de agosto deste ano, e a NASA mostrou as primeiras imagens dele no dia 7 de dezembro. Essa aqui é um pedaço do Complexo da Nebulosa de Carina, uma região enorme de gás e poeira a uns 7.500 anos-luz daqui.
+
+O que impressiona é a velocidade. O Roman montou esse mosaico em 9 horas. Os telescópios de antes levariam mais de um mês pra cobrir uma área desse tamanho com esse nível de detalhe.
+
+E ele enxerga em infravermelho, uma luz que atravessa a poeira. Por isso dá pra ver estrelas que ficam escondidas pra telescópios comuns: tem estrela nascendo, estrela jovem e estrela perto do fim, tudo na mesma foto.
+
+As estrelas gigantes do meio sopram tanta energia que cavaram uma bolha no gás, chamada Gum 31. E Carina fica no céu do hemisfério sul, pertinho do Cruzeiro do Sul. Daqui do Brasil, ela é nossa. 🔭
+
+📷 NASA, STScI, Caltech/IPAC (telescópio espacial Roman)
+`, 'roman-carina.jpg');
+
+add('2026-12-14T14:00:00Z', 'foto', '14dez-roman-nebulosa-de-orion', `
+Essa é a Nebulosa de Órion vista pelo telescópio novo da NASA. E você consegue achar ela no céu hoje à noite.
+
+É uma das primeiras imagens do telescópio espacial Roman, divulgadas no dia 7 de dezembro. Ele juntou 8 fotos em só 10 horas. Os telescópios de antes levariam algumas semanas pra fazer a mesma área com esse detalhe.
+
+A Nebulosa de Órion é a fábrica de estrelas grandes mais perto da Terra, a uns 1.500 anos-luz. O Roman enxergou até discos de gás e poeira em volta de estrelas bebês. É desses discos que podem nascer planetas.
+
+Como achar: depois das 21h, olha pro leste e procura as Três Marias. Pertinho delas tem uma fileira de estrelas mais fracas, e no meio dessa fileira, uma manchinha embaçada. É essa nebulosa. Com binóculo, fica ainda melhor. ✨
+
+📷 NASA, STScI, Caltech/IPAC (telescópio espacial Roman)
+`, 'roman-orion.jpg');
+
+add('2026-12-15T14:00:00Z', 'foto', '15dez-roman-grande-nuvem-de-magalhaes', `
+De 10 a 15 milhões de estrelas numa foto só. E essa galáxia dá pra ver a olho nu do Brasil.
+
+É a Grande Nuvem de Magalhães, uma galáxia pequena que dá voltas em torno da nossa Via Láctea. Ela tem uns 10% do tamanho da nossa galáxia e fica a uns 160 mil anos-luz daqui. A imagem mostra a barra do meio dela, a parte mais lotada de estrelas.
+
+É mais uma das primeiras fotos do telescópio espacial Roman, da NASA. Ele passou umas 28 horas fotografando essa região e juntou 2,5 terabytes de dados. Isso é mais ou menos a memória de uns 20 celulares cheios.
+
+No céu, ela é tão grande que ocupa o espaço de várias Luas cheias lado a lado. Por isso os telescópios com visão estreita sofrem pra fotografar ela inteira.
+
+Quem mora longe das luzes da cidade pode ver a Grande Nuvem como uma mancha clara, parecida com um pedaço de nuvem que não se mexe, no céu do sul. Os povos do hemisfério sul conhecem essa mancha há milhares de anos. 🌌
+
+📷 NASA, STScI, Caltech/IPAC (telescópio espacial Roman)
+`, 'roman-grande-nuvem-de-magalhaes.jpg');
+
+add('2026-12-16T14:00:00Z', 'foto', '16dez-roman-centro-da-via-lactea', `
+300 milhões de estrelas numa imagem só. Esse é o centro da nossa galáxia.
+
+É mais uma das primeiras fotos do telescópio espacial Roman, da NASA, divulgadas no dia 7 de dezembro. Ela junta 28 fotos lado a lado e mostra o miolo da Via Láctea, a região mais lotada de estrelas da galáxia onde a gente mora.
+
+E isso é só o começo. O Roman vai voltar a essa região muitas vezes e vigiar centenas de milhões de estrelas ao mesmo tempo. Quando um planeta passa na frente de uma estrela, ou perto dela, a luz da estrela muda um pouquinho. O Roman vai caçar essas piscadas pra achar milhares de planetas.
+
+A missão científica completa começa no dia 1º de janeiro de 2027. E tudo que ele fotografar vai ser público, pra qualquer pessoa do mundo poder olhar. 🔭
+
+📷 NASA, STScI, Caltech/IPAC (telescópio espacial Roman)
+`, 'roman-centro-da-via-lactea.jpg');
 
 const FILA = 'publicador/fb-posts/fila.json';
 const atual = fs.existsSync(FILA) ? JSON.parse(fs.readFileSync(FILA, 'utf8')) : [];
