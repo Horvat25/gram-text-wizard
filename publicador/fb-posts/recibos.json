@@ -1629,5 +1629,18 @@
       "id": "122164861797153806"
     },
     "state": "AGENDADO"
+  },
+  "16dez-por-que-planeta-e-redondo": {
+    "quando": "2026-12-16T22:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122164861851153806",
+    "foto_id": "122164861851153806",
+    "readback": {
+      "created_time": "2026-12-12T02:55:30+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122164861851153806&set=p.122164861851153806&type=3",
+      "id": "122164861851153806"
+    },
+    "state": "AGENDADO"
   }
 }
