@@ -1512,5 +1512,18 @@
       "id": "122164860681153806"
     },
     "state": "AGENDADO"
+  },
+  "14dez-por-que-a-noite-e-escura": {
+    "quando": "2026-12-14T18:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122164860843153806",
+    "foto_id": "122164860843153806",
+    "readback": {
+      "created_time": "2026-12-12T02:54:59+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122164860843153806&set=p.122164860843153806&type=3",
+      "id": "122164860843153806"
+    },
+    "state": "AGENDADO"
   }
 }
