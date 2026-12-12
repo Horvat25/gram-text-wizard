@@ -1473,5 +1473,18 @@
       "id": "122164860519153806"
     },
     "state": "AGENDADO"
+  },
+  "13dez-geminideas-hoje-como-ver": {
+    "quando": "2026-12-13T22:30:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122164860567153806",
+    "foto_id": "122164860567153806",
+    "readback": {
+      "created_time": "2026-12-12T02:54:48+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122164860567153806&set=p.122164860567153806&type=3",
+      "id": "122164860567153806"
+    },
+    "state": "AGENDADO"
   }
 }
