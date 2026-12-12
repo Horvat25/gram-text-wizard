@@ -1,10 +1,10 @@
 {
-  "gerado_em": "2026-12-11T16:05:44.185Z",
+  "gerado_em": "2026-12-12T02:35:55.052Z",
   "pagina": {
     "id": "962589380261249",
     "nome": "Neural Update",
-    "seguidores": 189,
-    "curtidas": 189
+    "seguidores": 193,
+    "curtidas": 193
   },
   "pagina_diaria": [
     {
@@ -721,7 +721,7 @@
     },
     {
       "d": "2026-12-11",
-      "views": 200
+      "views": 908
     }
   ],
   "pagina_diaria_metrica": "page_media_view",
@@ -1318,7 +1318,7 @@
     },
     {
       "d": "2026-12-11",
-      "valor": 0,
+      "valor": 0.01,
       "moeda": "USD"
     }
   ],
@@ -1330,16 +1330,55 @@
   "metricas_usadas": "fb_reels_total_plays,blue_reels_play_count,fb_reels_replay_count,post_video_avg_time_watched,post_video_view_time,post_video_social_actions,post_video_likes_by_reaction_type",
   "itens": [
     {
+      "id": "2953043071737926",
+      "quando": "2026-12-11T21:02:17+0000",
+      "titulo": "Essa nuvem pesa o mesmo que 100 ELEFANTES (e não cai) ☁️",
+      "link": "https://www.facebook.com/reel/2953043071737926/",
+      "segundos": 35.875,
+      "curtidas": 0,
+      "comentarios": 0,
+      "views": 240,
+      "alcance": null,
+      "tempo_medio_ms": 7811,
+      "interacoes": 0
+    },
+    {
+      "id": "1748837789907241",
+      "quando": "2026-12-11T21:02:01+0000",
+      "titulo": "Essa nuvem pesa o mesmo que 100 ELEFANTES (e não cai) ☁️",
+      "link": "https://www.facebook.com/reel/1748837789907241/",
+      "segundos": 35.875,
+      "curtidas": 5,
+      "comentarios": 0,
+      "views": 213,
+      "alcance": null,
+      "tempo_medio_ms": 7581,
+      "interacoes": 0
+    },
+    {
+      "id": "2601949430284315",
+      "quando": "2026-12-11T17:01:17+0000",
+      "titulo": "A nave que viveu 25 anos em Marte (sem marcador de gasolina) ⛽",
+      "link": "https://www.facebook.com/reel/2601949430284315/",
+      "segundos": 42.333,
+      "curtidas": 3,
+      "comentarios": 0,
+      "views": 213,
+      "alcance": null,
+      "tempo_medio_ms": 8053,
+      "interacoes": 0
+    },
+    {
       "id": "1784213665977697",
       "quando": "2026-12-11T11:01:14+0000",
       "titulo": "As primeiras fotos do telescópio Roman saíram (e não cabem na tela) 🔭",
       "link": "https://www.facebook.com/reel/1784213665977697/",
       "segundos": 40.791,
-      "curtidas": 2,
+      "curtidas": 4,
       "comentarios": 0,
-      "views": 187,
+      "views": 212,
       "alcance": null,
-      "tempo_medio_ms": 6140,
+      "tempo_medio_ms": 6870,
       "interacoes": 0
     },
     {
@@ -1350,9 +1389,9 @@
       "segundos": 36.125,
       "curtidas": 1,
       "comentarios": 0,
-      "views": 268,
+      "views": 269,
       "alcance": null,
-      "tempo_medio_ms": 4688,
+      "tempo_medio_ms": 4707,
       "interacoes": 0
     },
     {
@@ -1363,9 +1402,9 @@
       "segundos": 37.416,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 245,
+      "views": 248,
       "alcance": null,
-      "tempo_medio_ms": 8166,
+      "tempo_medio_ms": 8128,
       "interacoes": 0
     },
     {
@@ -1376,9 +1415,9 @@
       "segundos": 41.333,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 272,
+      "views": 274,
       "alcance": null,
-      "tempo_medio_ms": 6150,
+      "tempo_medio_ms": 6137,
       "interacoes": 0
     },
     {
@@ -1389,9 +1428,9 @@
       "segundos": 38.208,
       "curtidas": 5,
       "comentarios": 0,
-      "views": 232,
+      "views": 233,
       "alcance": null,
-      "tempo_medio_ms": 10628,
+      "tempo_medio_ms": 10603,
       "interacoes": 0
     },
     {
@@ -1428,9 +1467,9 @@
       "segundos": 40.5,
       "curtidas": 11,
       "comentarios": 0,
-      "views": 721,
+      "views": 723,
       "alcance": null,
-      "tempo_medio_ms": 9197,
+      "tempo_medio_ms": 9172,
       "interacoes": 1
     },
     {
@@ -1467,9 +1506,9 @@
       "segundos": 35.583,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 243,
+      "views": 244,
       "alcance": null,
-      "tempo_medio_ms": 8297,
+      "tempo_medio_ms": 8270,
       "interacoes": 0
     },
     {
@@ -1558,9 +1597,9 @@
       "segundos": 41.666,
       "curtidas": 19,
       "comentarios": 0,
-      "views": 1072,
+      "views": 1074,
       "alcance": null,
-      "tempo_medio_ms": 12976,
+      "tempo_medio_ms": 12964,
       "interacoes": 0
     },
     {
@@ -1636,9 +1675,9 @@
       "segundos": 42.666,
       "curtidas": 3,
       "comentarios": 0,
-      "views": 261,
+      "views": 262,
       "alcance": null,
-      "tempo_medio_ms": 7417,
+      "tempo_medio_ms": 7386,
       "interacoes": 0
     },
     {
@@ -3729,9 +3768,9 @@
       "segundos": 49.006,
       "curtidas": 2,
       "comentarios": 0,
-      "views": 269,
+      "views": 270,
       "alcance": null,
-      "tempo_medio_ms": 7602,
+      "tempo_medio_ms": 7615,
       "interacoes": 0
     },
     {
@@ -3888,45 +3927,6 @@
       "views": 5,
       "alcance": null,
       "tempo_medio_ms": 25735,
-      "interacoes": 0
-    },
-    {
-      "id": "2202672580652588",
-      "quando": "2026-10-31T21:11:02+0000",
-      "titulo": "No Halloween de 2015, um asteroide com cara de caveira passou perto da Terra. 💀",
-      "link": "https://www.facebook.com/reel/2202672580652588/",
-      "segundos": 41.84,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 4,
-      "alcance": null,
-      "tempo_medio_ms": 14512,
-      "interacoes": 0
-    },
-    {
-      "id": "1738483740589802",
-      "quando": "2026-10-31T17:11:19+0000",
-      "titulo": "Essa lua de Júpiter está quase igual há 4 bilhões de anos. 🌑",
-      "link": "https://www.facebook.com/reel/1738483740589802/",
-      "segundos": 34.75,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 7,
-      "alcance": null,
-      "tempo_medio_ms": 63030,
-      "interacoes": 0
-    },
-    {
-      "id": "1432210255109904",
-      "quando": "2026-10-31T11:11:25+0000",
-      "titulo": "A NASA vai mandar um drone pra uma lua de Saturno, e ele já fez o primeiro voo, num computador. 🚁",
-      "link": "https://www.facebook.com/reel/1432210255109904/",
-      "segundos": 44.342,
-      "curtidas": 0,
-      "comentarios": 0,
-      "views": 2,
-      "alcance": null,
-      "tempo_medio_ms": 4819,
       "interacoes": 0
     }
   ],
