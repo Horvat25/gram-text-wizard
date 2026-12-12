@@ -1551,5 +1551,18 @@
       "id": "122164860963153806"
     },
     "state": "AGENDADO"
+  },
+  "15dez-roman-grande-nuvem-de-magalhaes": {
+    "quando": "2026-12-15T14:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122164861173153806",
+    "foto_id": "122164861173153806",
+    "readback": {
+      "created_time": "2026-12-12T02:55:09+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122164861173153806&set=p.122164861173153806&type=3",
+      "id": "122164861173153806"
+    },
+    "state": "AGENDADO"
   }
 }
