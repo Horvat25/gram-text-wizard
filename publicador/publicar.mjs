@@ -246,8 +246,25 @@ async function tokenDaPagina() {
 // robô repostaria o acervo inteiro do Insta de uma vez.
 const FB_DESDE = '2026-09-13T20:00:00.000Z';
 // Uma tentativa por Reel: se falhou, o erro fica no item e ele não é tentado de novo sozinho.
-const pendenteFb = i => Boolean(PAGINA_FB) && (i.tipo === 'reels' || i.tipo === 'video')
+const pendenteFb = i => Boolean(PAGINA_FB) && (i.tipo === 'reels' || i.tipo === 'video' || pendenteFbStory(i))
   && i.status === 'publicado' && !i.id_facebook && !i.erro_facebook && (i.publicado_em || '') >= FB_DESDE;
+
+// 12/12/2026 (pedido do Marcelo): os Stories saíam só no Insta — esta parte só levava Reels pra
+// Página. Agora o Story também vai, pela API de Stories da Página (foto sem publicar → photo_stories).
+// Só Stories publicados a partir de STORY_FB_DESDE e há no máximo 3h: Story some em 24h, então
+// mandar o acervo velho de uma vez seria lixo na Página.
+const STORY_FB_DESDE = '2026-12-12T13:00:00.000Z';
+const pendenteFbStory = i => i.tipo === 'story' && (i.publicado_em || '') >= STORY_FB_DESDE
+  && Date.now() - Date.parse(i.publicado_em) < 3 * 3600 * 1000;
+
+async function publicaStoryNoFacebook(item) {
+  const tk = await tokenDaPagina();
+  const foto = await post(`${API}/${PAGINA_FB}/photos`, { url: item.midia, published: 'false', access_token: tk });
+  if (!foto.id) throw new Error(`foto do story: ${JSON.stringify(foto).slice(0, 200)}`);
+  const st = await post(`${API}/${PAGINA_FB}/photo_stories`, { photo_id: foto.id, access_token: tk });
+  if (!st.post_id && !st.id) throw new Error(`photo_stories: ${JSON.stringify(st).slice(0, 200)}`);
+  return st.post_id || st.id;
+}
 
 // 17/09/2026: os 11 primeiros Reels publicaram com success:true e ficaram TODOS em 0
 // visualizacoes (nem 1 de 3s) mesmo com a Pagina "Recomendavel". A colecao oficial da Meta
@@ -441,7 +458,7 @@ for (const item of vencidos) {
 // sem ter ido pro Facebook (foi assim que o Reel das 18h de 13/09 virou o primeiro).
 for (const item of fila.filter(pendenteFb)) {
   try {
-    item.id_facebook = await publicaNoFacebook(item);
+    item.id_facebook = item.tipo === 'story' ? await publicaStoryNoFacebook(item) : await publicaNoFacebook(item);
     console.log(`  FACEBOOK: ${item.slug} → ${item.id_facebook}`);
   } catch (e) {
     item.erro_facebook = String(e.message || e).slice(0, 300);
