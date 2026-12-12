@@ -1538,5 +1538,18 @@
       "id": "122164860909153806"
     },
     "state": "AGENDADO"
+  },
+  "15dez-ceres-os-pontos-brilhantes": {
+    "quando": "2026-12-15T10:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122164860963153806",
+    "foto_id": "122164860963153806",
+    "readback": {
+      "created_time": "2026-12-12T02:55:06+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122164860963153806&set=p.122164860963153806&type=3",
+      "id": "122164860963153806"
+    },
+    "state": "AGENDADO"
   }
 }
