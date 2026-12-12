@@ -1590,5 +1590,18 @@
       "id": "122164861365153806"
     },
     "state": "AGENDADO"
+  },
+  "16dez-quantas-terras-cabem-no-sol": {
+    "quando": "2026-12-16T10:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122164861545153806",
+    "foto_id": "122164861545153806",
+    "readback": {
+      "created_time": "2026-12-12T02:55:20+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122164861545153806&set=p.122164861545153806&type=3",
+      "id": "122164861545153806"
+    },
+    "state": "AGENDADO"
   }
 }
