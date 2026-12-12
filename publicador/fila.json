@@ -9260,6 +9260,15 @@
     "comentario": "Dá zoom no celular e me conta o que você achou no meio das estrelas 👇"
   },
   {
+    "quando": "2026-12-13T17:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/7d33414d-8816-4acd-8f77-90ebd011ad6f.mp4",
+    "legenda": "A primeira foto de Marte foi pintada com GIZ DE CERA (e está emoldurada até hoje) 🖍️\n\nEm julho de 1965, a sonda Mariner 4 passou perto de Marte e mandou a primeira foto de outro planeta tirada do espaço. Só que a foto chegou em números, bem devagar. A equipe da NASA não aguentou esperar o computador: imprimiu os números em tiras de papel, colou na parede e pintou cada um com uma cor de giz. O desenho está emoldurado até hoje no laboratório da NASA.\n\n🔖 Salva pra mostrar pra alguém que curte história do espaço.\n👉 Segue pra não perder a próxima aula.\n\n#marte #nasa #astronomia #ciencia #neuralupdate",
+    "slug": "pl127-a-primeira-foto-de-marte-foi-pintada-com-giz",
+    "status": "agendado",
+    "comentario": "🖍️ Desenho de giz ou foto do computador: qual ficou mais bonita? 👇"
+  },
+  {
     "quando": "2026-12-13T18:30:00.000Z",
     "tipo": "carrossel",
     "midia": [
@@ -9273,6 +9282,23 @@
     "status": "agendado",
     "origem": "carrossel/de-facebook.js",
     "comentario": "Se tiver vida, você acha que é em Encélado ou em Europa? 👇"
+  },
+  {
+    "quando": "2026-12-13T19:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/37467286-ac26-46ac-b052-0bf7d5d10d92.png",
+    "legenda": "",
+    "slug": "story-aula-2026-12-13",
+    "status": "agendado"
+  },
+  {
+    "quando": "2026-12-13T21:00:00.000Z",
+    "tipo": "reels",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/e73e24d9-890c-41e5-8dc7-21c28783bbcd.mp4",
+    "legenda": "HOJE à noite (13/12) vai chover ESTRELA CADENTE no céu do Brasil ☄️\n\nÉ o pico das Geminídeas, a chuva de meteoros mais forte do ano. A Lua se põe cedo (umas 22h20 em São Paulo), então o resto da noite fica escuro.\n\n🔭 Como ver: depois da meia-noite, vá pra longe das luzes, olhe pro NORTE e espere uns 20 minutos pro olho acostumar. O melhor horário é perto das 2h da manhã. Não precisa de telescópio.\n\n📤 Manda pra quem vai ficar acordado hoje.\n👉 Segue pra não perder o próximo evento no céu.\n\n#geminideas #chuvademeteoros #estrelacadente #astronomia #neuralupdate",
+    "slug": "viral-hoje-a-noite-vai-chover-estrela-cadente-no-brasil",
+    "status": "agendado",
+    "comentario": "☄️ Você vai olhar à meia-noite ou às duas? Conta de qual cidade 👇"
   },
   {
     "quando": "2026-12-13T22:30:00.000Z",
@@ -9289,6 +9315,14 @@
     "status": "agendado",
     "origem": "carrossel/de-facebook.js",
     "comentario": "Vai olhar o céu hoje de madrugada? Conta aqui quantos meteoros você viu ☄️👇"
+  },
+  {
+    "quando": "2026-12-13T23:00:00.000Z",
+    "tipo": "story",
+    "midia": "https://d2ol7oe51mr4n9.cloudfront.net/user_3FEgp6kMSvGt3fNBef4FRA7wKUO/bbb91662-a2c1-4803-af88-f284cd72bf7d.png",
+    "legenda": "",
+    "slug": "story-pergunta-2026-12-13",
+    "status": "agendado"
   },
   {
     "quando": "2026-12-14T10:00:00.000Z",
