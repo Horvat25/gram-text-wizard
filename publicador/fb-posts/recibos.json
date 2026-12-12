@@ -1603,5 +1603,18 @@
       "id": "122164861545153806"
     },
     "state": "AGENDADO"
+  },
+  "16dez-roman-centro-da-via-lactea": {
+    "quando": "2026-12-16T14:00:00Z",
+    "tipo": "foto",
+    "tentativas": 1,
+    "id": "122164861731153806",
+    "foto_id": "122164861731153806",
+    "readback": {
+      "created_time": "2026-12-12T02:55:23+0000",
+      "link": "https://www.facebook.com/photo.php?fbid=122164861731153806&set=p.122164861731153806&type=3",
+      "id": "122164861731153806"
+    },
+    "state": "AGENDADO"
   }
 }
