@@ -226,5 +226,5 @@ A missão científica completa começa no dia 1º de janeiro de 2027. E tudo que
 const FILA = 'publicador/fb-posts/fila.json';
 const atual = fs.existsSync(FILA) ? JSON.parse(fs.readFileSync(FILA, 'utf8')) : [];
 const novos = P.filter(p => !atual.some(a => a.slug === p.slug));
-fs.writeFileSync(FILA, JSON.stringify([...atual, ...novos], null, 2).replace(/\n/g, '\r\n') + '\r\n');
+fs.writeFileSync(FILA, JSON.stringify([...atual, ...novos], null, 2) + '\n');
 console.log('adicionados', novos.length, 'total', atual.length + novos.length);
