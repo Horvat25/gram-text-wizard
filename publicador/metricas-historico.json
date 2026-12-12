@@ -1,29 +1,25 @@
 {
- "gerado_em": "2026-12-11T02:26:03.920Z",
+ "gerado_em": "2026-12-12T02:17:01.901Z",
  "conta": {
   "username": "neuralupdate",
   "seguidores": 1320,
-  "publicacoes": 1292
+  "publicacoes": 1295
  },
- "total_listado": 1221,
- "com_tempo_assistido": 608,
- "sem_insights": 0,
+ "total_listado": 1224,
+ "com_tempo_assistido": 610,
+ "sem_insights": 1,
  "conta_insights": {
   "series": {
    "seguidores_por_dia": [
     {
-     "de": "2026-11-12",
-     "ate": "2026-12-10",
+     "de": "2026-11-13",
+     "ate": "2026-12-11",
      "data": [
       {
        "id": "17841478894893058/insights/follower_count/day",
        "name": "follower_count",
        "period": "day",
        "values": [
-        {
-         "value": 4,
-         "end_time": "2026-11-12T08:00:00+0000"
-        },
         {
          "value": 3,
          "end_time": "2026-11-13T08:00:00+0000"
@@ -131,6 +127,10 @@
         {
          "value": 0,
          "end_time": "2026-12-09T08:00:00+0000"
+        },
+        {
+         "value": 1,
+         "end_time": "2026-12-10T08:00:00+0000"
         }
        ],
        "title": "Número de seguidores",
@@ -358,7 +358,7 @@
     },
     {
      "de": "2026-12-08",
-     "ate": "2026-12-11",
+     "ate": "2026-12-12",
      "data": [
       {
        "id": "17841478894893058/insights/follows_and_unfollows/day",
@@ -377,13 +377,13 @@
             "dimension_values": [
              "FOLLOWER"
             ],
-            "value": 3
+            "value": 4
            },
            {
             "dimension_values": [
              "NON_FOLLOWER"
             ],
-            "value": 3
+            "value": 5
            }
           ]
          }
@@ -435,7 +435,7 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 2658
+        "value": 2310
        }
       }
      ]
@@ -481,7 +481,7 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 2673
+        "value": 2541
        }
       }
      ]
@@ -527,7 +527,7 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 3421
+        "value": 3265
        }
       }
      ]
@@ -573,7 +573,7 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 1739
+        "value": 1668
        }
       }
      ]
@@ -619,7 +619,7 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 1096
+        "value": 1046
        }
       }
      ]
@@ -665,14 +665,14 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 902
+        "value": 837
        }
       }
      ]
     },
     {
      "de": "2026-12-08",
-     "ate": "2026-12-11",
+     "ate": "2026-12-12",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -681,7 +681,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 1028
+        "value": 1177
        }
       },
       {
@@ -691,7 +691,7 @@
        "title": "Visualizações",
        "description": "O número de vezes que seu conteúdo foi reproduzido ou exibido. O conteúdo inclui reels, posts e stories.",
        "total_value": {
-        "value": 1751
+        "value": 2130
        }
       },
       {
@@ -701,7 +701,7 @@
        "title": "Contas com engajamento",
        "description": "O número de contas que interagiram com seu conteúdo, inclusive em anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. As interações podem ser ações como curtir, salvar, comentar, compartilhar ou responder. Essas métricas são estimadas e estão em desenvolvimento.",
        "total_value": {
-        "value": 29
+        "value": 39
        }
       },
       {
@@ -711,7 +711,7 @@
        "title": "Interações com o conteúdo",
        "description": "O número total de interações com posts, stories, reels, vídeos e vídeos ao vivo, incluindo todas as interações em conteúdo turbinado.",
        "total_value": {
-        "value": 50
+        "value": 81
        }
       }
      ]
@@ -849,15 +849,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
-            ],
-            "value": 654
-           },
-           {
-            "dimension_values": [
              "NON_FOLLOWER"
             ],
             "value": 20920
+           },
+           {
+            "dimension_values": [
+             "FOLLOWER"
+            ],
+            "value": 654
            }
           ]
          }
@@ -923,15 +923,15 @@
           "results": [
            {
             "dimension_values": [
-             "FOLLOWER"
-            ],
-            "value": 329
-           },
-           {
-            "dimension_values": [
              "NON_FOLLOWER"
             ],
             "value": 11121
+           },
+           {
+            "dimension_values": [
+             "FOLLOWER"
+            ],
+            "value": 329
            }
           ]
          }
@@ -942,7 +942,7 @@
     },
     {
      "de": "2026-12-08",
-     "ate": "2026-12-11",
+     "ate": "2026-12-12",
      "data": [
       {
        "id": "17841478894893058/insights/reach/day",
@@ -951,7 +951,7 @@
        "title": "Contas alcançadas",
        "description": "O número de contas únicas que viram seu conteúdo pelo menos uma vez, inclusive anúncios. O conteúdo inclui posts, stories, reels, vídeos e vídeos ao vivo. O alcance é diferente das impressões, que podem incluir várias visualizações do seu conteúdo pelas mesmas contas. Essa métrica é estimada e está em desenvolvimento.",
        "total_value": {
-        "value": 1028,
+        "value": 1177,
         "breakdowns": [
          {
           "dimension_keys": [
@@ -962,13 +962,13 @@
             "dimension_values": [
              "FOLLOWER"
             ],
-            "value": 100
+            "value": 120
            },
            {
             "dimension_values": [
              "NON_FOLLOWER"
             ],
-            "value": 936
+            "value": 1071
            }
           ]
          }
@@ -1019,7 +1019,7 @@
             "dimension_values": [
              "35-44"
             ],
-            "value": 390
+            "value": 389
            },
            {
             "dimension_values": [
@@ -1078,7 +1078,7 @@
             "dimension_values": [
              "U"
             ],
-            "value": 163
+            "value": 162
            }
           ]
          }
@@ -1161,7 +1161,7 @@
             "dimension_values": [
              "BR"
             ],
-            "value": 1279
+            "value": 1278
            },
            {
             "dimension_values": [
@@ -1232,7 +1232,7 @@
             "dimension_values": [
              "São Paulo, São Paulo (state)"
             ],
-            "value": 100
+            "value": 99
            },
            {
             "dimension_values": [
@@ -1320,12 +1320,6 @@
            },
            {
             "dimension_values": [
-             "Uberaba, Minas Gerais"
-            ],
-            "value": 6
-           },
-           {
-            "dimension_values": [
              "Londrina, Paraná"
             ],
             "value": 9
@@ -1340,7 +1334,13 @@
             "dimension_values": [
              "Recife, Pernambuco"
             ],
-            "value": 12
+            "value": 11
+           },
+           {
+            "dimension_values": [
+             "Brasília, Federal District"
+            ],
+            "value": 5
            },
            {
             "dimension_values": [
@@ -1353,6 +1353,12 @@
              "Sorocaba, São Paulo (state)"
             ],
             "value": 6
+           },
+           {
+            "dimension_values": [
+             "Santarém, Pará"
+            ],
+            "value": 5
            },
            {
             "dimension_values": [
@@ -1376,7 +1382,7 @@
             "dimension_values": [
              "Pôrto Velho, Rondônia"
             ],
-            "value": 7
+            "value": 6
            },
            {
             "dimension_values": [
@@ -1416,12 +1422,6 @@
            },
            {
             "dimension_values": [
-             "Ribeirão das Neves, Minas Gerais"
-            ],
-            "value": 5
-           },
-           {
-            "dimension_values": [
              "Maringá, Paraná"
             ],
             "value": 6
@@ -1454,7 +1454,7 @@
             "dimension_values": [
              "Belo Horizonte, Minas Gerais"
             ],
-            "value": 27
+            "value": 28
            },
            {
             "dimension_values": [
@@ -2718,13 +2718,37 @@
   "erros": [
    {
     "pedido": "seguidores_por_dia",
-    "janela": "2026-12-11",
-    "erro": "(#100) since param is not valid. Metrics data is available for the last 2 years"
+    "janela": "2026-12-12",
+    "erro": "(#100) The parameter since cannot be a timestamp greater than the value provided in the parameter until."
    }
   ]
  },
  "comentarios": {
   "porMidia": {
+   "18110304056322733": [
+    {
+     "texto": "☁️ Da próxima vez que olhar pra uma nuvem dessas, lembra: são uns 100 elefantes flutuando. Qual a nuvem mais estranha que você já viu? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-11T21:02:16+0000",
+     "respostas": []
+    }
+   ],
+   "18063631646588842": [
+    {
+     "texto": "⛽ Você dirigiria sem marcador de gasolina? Conta aqui 👇",
+     "curtidas": 0,
+     "quando": "2026-12-11T17:01:15+0000",
+     "respostas": []
+    }
+   ],
+   "17959739856313878": [
+    {
+     "texto": "🔭 Qual dessas fotos do Roman você achou mais bonita: Carina, a Caixinha de Joias ou Órion? 👇",
+     "curtidas": 0,
+     "quando": "2026-12-11T11:01:11+0000",
+     "respostas": []
+    }
+   ],
    "18648129292007867": [
     {
      "texto": "☀️ Dia 21, ao meio-dia, o Sol fica no alto da cabeça de quem mora em São Paulo. Você é de qual cidade? 👇",
@@ -2734,6 +2758,12 @@
     }
    ],
    "17919053133592496": [
+    {
+     "texto": "A alfandega de lá é muito rigorosa",
+     "curtidas": 0,
+     "quando": "2026-12-11T10:09:03+0000",
+     "respostas": []
+    },
     {
      "texto": "🐢 Mais lento que internet discada! Você ainda lembra do barulhinho da conexão? 👇",
      "curtidas": 0,
@@ -6970,25 +7000,91 @@
  "nota": "ig_reels_avg_watch_time vem em milissegundos. Dividir pela duração do Reel dá a retenção média.",
  "itens": [
   {
+   "id": "18110304056322733",
+   "quando": "2026-12-11T21:02:14+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dg0pZdVs9Mg/",
+   "titulo": "Essa nuvem pesa o mesmo que 100 ELEFANTES (e não cai) ☁️",
+   "legenda": "Essa nuvem pesa o mesmo que 100 ELEFANTES (e não cai) ☁️\n\nUma nuvem cúmulo comum, daquelas branquinhas de dia de sol, guarda cerca de 500 toneladas de água: o peso de uns cem elefantes. Ela não cai porque essa água está dividida em bilhões de gotinhas tão pequenas que o ar quente que sobe consegue segurar. Quando as gotas se juntam e ficam pesadas demais, o ar perde a briga e a nuvem vira chuva.\n\n📤 Manda pra quem acha que nuvem é feita de algodão.\n\n📚 Fonte: USGS (Serviço Geológico dos EUA), \"How much does a cloud weigh?\".\n\n#nuvem #curiosidades #ciencia #neuralupdate",
+   "curtidas_campo": 1,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 13,
+   "reach": 9,
+   "likes": 1,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 2,
+   "ig_reels_avg_watch_time": 11289,
+   "ig_reels_video_view_total_time": 112894,
+   "reels_skip_rate": 45.5,
+   "reposts": 0
+  },
+  {
+   "id": "18063631646588842",
+   "quando": "2026-12-11T17:01:09+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/Dg0N1s-BOxu/",
+   "titulo": "A nave que viveu 25 anos em Marte (sem marcador de gasolina) ⛽",
+   "legenda": "A nave que viveu 25 anos em Marte (sem marcador de gasolina) ⛽\n\nA sonda Mars Odyssey chegou a Marte em 2001 e não tinha como medir direto quanto combustível restava. A equipe da NASA fazia a conta de cada gota gasta. Com esse combustível ela mapeou o planeta e achou gelo escondido debaixo do chão. Agora, depois de 25 anos, o combustível acabou, e a conta deu certo até a última gota.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA JPL — 2001 Mars Odyssey.\n\n#marte #nasa #marsodyssey #aula #neuralupdate",
+   "curtidas_campo": 3,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 71,
+   "reach": 61,
+   "likes": 3,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 9499,
+   "ig_reels_video_view_total_time": 588987,
+   "reels_skip_rate": 54.8,
+   "reposts": 0
+  },
+  {
+   "id": "17959739856313878",
+   "quando": "2026-12-11T11:01:05+0000",
+   "tipo": "REELS",
+   "link": "https://www.instagram.com/reel/DgzkoYExRO7/",
+   "titulo": "As primeiras fotos do telescópio Roman saíram (e não cabem na tela) 🔭",
+   "legenda": "As primeiras fotos do telescópio Roman saíram (e não cabem na tela) 🔭\n\nA NASA divulgou as primeiras imagens do telescópio espacial Nancy Grace Roman. A maior mostra a Nebulosa de Carina com milhões de estrelas, e foi montada em só 9 horas de observação. Tem também os Penhascos Cósmicos, onde estrelas novas estão nascendo dentro da poeira, a Caixinha de Joias e a Nebulosa de Órion. As pontas de luz em volta das estrelas mais fortes são a assinatura do Roman.\n\n🔭 Quer ver o céu de perto? O link do telescópio está na bio. #publi\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: NASA — primeiras imagens do telescópio Nancy Grace Roman (dez/2026).\n\n(Link de afiliado: o perfil pode receber comissão pelas compras, sem custo extra pra você.)\n\n#roman #nasa #telescopio #astronomia #neuralupdate",
+   "curtidas_campo": 9,
+   "comentarios_campo": 1,
+   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
+   "views": 91,
+   "reach": 81,
+   "likes": 9,
+   "comments": 1,
+   "shares": 0,
+   "saved": 0,
+   "total_interactions": 10,
+   "ig_reels_avg_watch_time": 9012,
+   "ig_reels_video_view_total_time": 730000,
+   "reels_skip_rate": 60.5,
+   "reposts": 0
+  },
+  {
    "id": "18648129292007867",
    "quando": "2026-12-10T21:01:10+0000",
    "tipo": "REELS",
    "link": "https://www.instagram.com/reel/DgyEglqNAPg/",
    "titulo": "Em São Paulo, a sua SOMBRA some ao meio-dia (e não é todo dia) ☀️",
    "legenda": "Em São Paulo, a sua SOMBRA some ao meio-dia (e não é todo dia) ☀️\n\nA linha do Trópico de Capricórnio passa pela cidade de São Paulo. Em dezembro, o Sol do meio-dia sobe até essa linha. No dia 21/12, por volta do meio-dia, ele chega praticamente no alto da cabeça de quem está em SP, e a sombra fica toda escondida embaixo dos pés. Em junho é o contrário: ao meio-dia a sombra de uma pessoa passa de 1,80 m.\n\n📤 Manda pra alguém de São Paulo.\n\n📚 Fonte: posições do Sol calculadas com o astronomy-engine para São Paulo (21/06 e 21/12/2026).\n\n#saopaulo #sol #curiosidades #neuralupdate",
-   "curtidas_campo": 1,
+   "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 24,
-   "reach": 21,
-   "likes": 1,
+   "views": 118,
+   "reach": 108,
+   "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 2,
-   "ig_reels_avg_watch_time": 4219,
-   "ig_reels_video_view_total_time": 88604,
-   "reels_skip_rate": 71.4,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 5562,
+   "ig_reels_video_view_total_time": 606305,
+   "reels_skip_rate": 60.6,
    "reposts": 0
   },
   {
@@ -6998,20 +7094,20 @@
    "link": "https://www.instagram.com/reel/DgxpH30MrEA/",
    "titulo": "As fotos de Plutão levaram MAIS DE UM ANO pra chegar aqui 🐢",
    "legenda": "As fotos de Plutão levaram MAIS DE UM ANO pra chegar aqui 🐢\n\nEm 14/07/2015, a sonda New Horizons passou voando por Plutão, sem frear, depois de nove anos e meio de viagem. Gravou tudo na memória e foi mandando aos poucos: a quase 5 bilhões de km, o sinal chegava mais lento que internet discada. Cada foto vinha linha por linha, e os últimos dados só chegaram em outubro de 2016. Foi assim que conhecemos o coração de Plutão: uma planície de gelo de uns 1.600 km de largura.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA Science — New Horizons.\n\n#plutao #nasa #astronomia #neuralupdate",
-   "curtidas_campo": 0,
-   "comentarios_campo": 1,
+   "curtidas_campo": 1,
+   "comentarios_campo": 2,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 17,
-   "reach": 7,
-   "likes": 0,
-   "comments": 1,
+   "views": 29,
+   "reach": 11,
+   "likes": 1,
+   "comments": 2,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 1,
-   "ig_reels_avg_watch_time": 17757,
-   "ig_reels_video_view_total_time": 159816,
-   "reels_skip_rate": 66.7,
-   "reposts": 0
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 32012,
+   "ig_reels_video_view_total_time": 448172,
+   "reels_skip_rate": 43.8,
+   "reposts": 1
   },
   {
    "id": "18120731273522328",
@@ -7020,19 +7116,19 @@
    "link": "https://www.instagram.com/reel/Dgw_3HGTLZl/",
    "titulo": "Saiu o maior mapa da nossa galáxia: quase 2 BILHÕES de estrelas 🌌",
    "legenda": "Saiu o maior mapa da nossa galáxia: quase 2 BILHÕES de estrelas 🌌\n\nEm 02/12, a Agência Espacial Europeia publicou o quarto pacote de dados da sonda Gaia: posição, brilho e movimento de quase dois bilhões de estrelas da Via Láctea. Tem até o primeiro mapa 3D direto da Grande Nuvem de Magalhães, aquela manchinha clara que a gente vê aqui do Hemisfério Sul. Hoje, lá pelas 22h, ela fica no céu do sul.\n\n🌌 Quer uma galáxia no teto do quarto? O link do projetor está na bio. #publi\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: ESA — \"Gaia unveils two-billion-star map of our galaxy and beyond\" (02/12/2026).\n\n(Link de afiliado: o perfil pode receber comissão pelas compras, sem custo extra pra você.)\n\n#gaia #vialactea #astronomia #neuralupdate",
-   "curtidas_campo": 8,
+   "curtidas_campo": 9,
    "comentarios_campo": 2,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 159,
-   "reach": 124,
-   "likes": 8,
+   "views": 169,
+   "reach": 133,
+   "likes": 9,
    "comments": 2,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 11,
-   "ig_reels_avg_watch_time": 10997,
-   "ig_reels_video_view_total_time": 1473635,
-   "reels_skip_rate": 59,
+   "total_interactions": 12,
+   "ig_reels_avg_watch_time": 10931,
+   "ig_reels_video_view_total_time": 1574071,
+   "reels_skip_rate": 58.3,
    "reposts": 1
   },
   {
@@ -7045,16 +7141,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 22,
-   "reach": 18,
+   "views": 26,
+   "reach": 21,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 8817,
-   "ig_reels_video_view_total_time": 167524,
-   "reels_skip_rate": 63.2,
+   "ig_reels_avg_watch_time": 12534,
+   "ig_reels_video_view_total_time": 275754,
+   "reels_skip_rate": 54.5,
    "reposts": 0
   },
   {
@@ -7064,19 +7160,19 @@
    "link": "https://www.instagram.com/reel/DgvEWr7zJb5/",
    "titulo": "O Hubble foi lançado MÍOPE (e ganhou óculos no espaço) 👓",
    "legenda": "O Hubble foi lançado MÍOPE (e ganhou óculos no espaço) 👓\n\nO telescópio Hubble subiu em 24/04/1990 e as primeiras fotos chegaram borradas. O espelho principal tinha um errinho na borda, dezenas de vezes mais fino que um fio de cabelo. Não dava pra trocar o espelho lá em cima, então a solução foi a mesma da miopia: óculos. Em dezembro de 1993, astronautas instalaram espelhinhos corretores em pleno espaço. Depois disso vieram as fotos mais famosas do universo, como os Pilares da Criação.\n\n🔭 Quer ver a Lua de perto com um telescópio seu? O link do telescópio está na bio. #publi\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA — Hubble Space Telescope history; NASA/JSC — STS-61 (1993).\n\n(Link de afiliado: o perfil pode receber comissão pelas compras, sem custo extra pra você.)\n\n#hubble #nasa #astronomia #neuralupdate",
-   "curtidas_campo": 6,
+   "curtidas_campo": 7,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 130,
-   "reach": 112,
-   "likes": 6,
+   "views": 132,
+   "reach": 114,
+   "likes": 7,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 7,
-   "ig_reels_avg_watch_time": 8024,
-   "ig_reels_video_view_total_time": 938815,
-   "reels_skip_rate": 59.8,
+   "total_interactions": 8,
+   "ig_reels_avg_watch_time": 8191,
+   "ig_reels_video_view_total_time": 974747,
+   "reels_skip_rate": 59.7,
    "reposts": 0
   },
   {
@@ -7086,19 +7182,19 @@
    "link": "https://www.instagram.com/reel/DgubJlcRlhM/",
    "titulo": "A Amazon vai lançar mais 5 MIL satélites (e o céu vai ficar mais cheio) 🛰️",
    "legenda": "A Amazon vai lançar mais 5 MIL satélites (e o céu vai ficar mais cheio) 🛰️\n\nEm 03/12, a Amazon fechou 120 lançamentos com o foguete New Glenn, da Blue Origin, pra pôr em órbita mais de 5 mil satélites da Amazon Leo, a rede de internet dela, a partir de 2029. Parte deles vai mandar internet direto pro celular. Sabe aquele pontinho que cruza o céu sem piscar, logo depois do pôr do sol? Muitas vezes é satélite. Pros astrônomos, cada um que passa na frente do telescópio pode virar um risco na foto.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: Amazon — \"Amazon Leo and Blue Origin launch agreement\" (03/12/2026).\n\n#satelites #espaco #ceu #neuralupdate",
-   "curtidas_campo": 2,
+   "curtidas_campo": 3,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 44,
-   "reach": 39,
-   "likes": 2,
+   "views": 45,
+   "reach": 40,
+   "likes": 3,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 3,
-   "ig_reels_avg_watch_time": 6819,
-   "ig_reels_video_view_total_time": 286433,
-   "reels_skip_rate": 65.9,
+   "total_interactions": 4,
+   "ig_reels_avg_watch_time": 7523,
+   "ig_reels_video_view_total_time": 323524,
+   "reels_skip_rate": 64.3,
    "reposts": 0
   },
   {
@@ -7111,16 +7207,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 152,
-   "reach": 121,
+   "views": 154,
+   "reach": 122,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 11113,
-   "ig_reels_video_view_total_time": 1422559,
-   "reels_skip_rate": 43.3,
+   "ig_reels_avg_watch_time": 11351,
+   "ig_reels_video_view_total_time": 1464281,
+   "reels_skip_rate": 43,
    "reposts": 0
   },
   {
@@ -7130,19 +7226,19 @@
    "link": "https://www.instagram.com/reel/Dgsfc9whXBm/",
    "titulo": "Como voar em MARTE se lá quase não tem ar? 🚁",
    "legenda": "Como voar em MARTE se lá quase não tem ar? 🚁\n\nEm 19/04/2021, o Ingenuity, um helicóptero da NASA mais leve que um gato, fez o primeiro voo com motor em outro planeta. O ar de Marte é tão ralo que as hélices precisavam girar muito mais rápido que as de um helicóptero daqui. Ele levava até um pedacinho do tecido do avião dos irmãos Wright. Era pra ser só um teste de 5 voos: acabou voando 72 vezes e provou que dá pra voar até onde quase não tem ar.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA Science — Ingenuity Mars Helicopter; NASA/JPL.\n\n#marte #nasa #astronomia #neuralupdate",
-   "curtidas_campo": 10,
+   "curtidas_campo": 11,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 547,
-   "reach": 428,
-   "likes": 10,
+   "views": 548,
+   "reach": 429,
+   "likes": 11,
    "comments": 1,
    "shares": 0,
    "saved": 1,
-   "total_interactions": 12,
-   "ig_reels_avg_watch_time": 15667,
-   "ig_reels_video_view_total_time": 7191493,
-   "reels_skip_rate": 35.6,
+   "total_interactions": 13,
+   "ig_reels_avg_watch_time": 15717,
+   "ig_reels_video_view_total_time": 7230113,
+   "reels_skip_rate": 35.5,
    "reposts": 0
   },
   {
@@ -7152,19 +7248,19 @@
    "link": "https://www.instagram.com/reel/Dgr2QOgttOt/",
    "titulo": "Uma nave da NASA passou a 3 mil km da Terra (e saiu MAIS rápida) 🚀",
    "legenda": "Uma nave da NASA passou a 3 mil km da Terra (e saiu MAIS rápida) 🚀\n\nNo dia 03/12, a Europa Clipper passou raspando na Terra, a uns 3 mil km de altura, sobre o Atlântico. Ela usou a nossa gravidade como estilingue: ganhou velocidade sem gastar combustível e seguiu rumo a Júpiter. O destino é Europa, uma lua coberta de gelo que esconde um oceano de água salgada por baixo, com mais água que todos os mares da Terra juntos. A chegada está prevista para 2030.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: NASA Science — Europa Clipper; Universe Today — \"Slingshot Earth\"; Sky & Telescope (dez/2026).\n\n#nasa #jupiter #europa #neuralupdate",
-   "curtidas_campo": 4,
+   "curtidas_campo": 5,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 142,
-   "reach": 123,
-   "likes": 4,
+   "views": 143,
+   "reach": 124,
+   "likes": 5,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 5,
-   "ig_reels_avg_watch_time": 13060,
-   "ig_reels_video_view_total_time": 1619492,
-   "reels_skip_rate": 46.8,
+   "total_interactions": 6,
+   "ig_reels_avg_watch_time": 12984,
+   "ig_reels_video_view_total_time": 1623050,
+   "reels_skip_rate": 46.4,
    "reposts": 0
   },
   {
@@ -7177,16 +7273,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 326,
-   "reach": 259,
+   "views": 328,
+   "reach": 260,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 10682,
-   "ig_reels_video_view_total_time": 2852349,
-   "reels_skip_rate": 57.7,
+   "ig_reels_avg_watch_time": 10783,
+   "ig_reels_video_view_total_time": 2889990,
+   "reels_skip_rate": 57.5,
    "reposts": 0
   },
   {
@@ -7196,19 +7292,19 @@
    "link": "https://www.instagram.com/reel/Dgp6qoqq7s8/",
    "titulo": "A sonda que pousou no INFERNO de Vênus (e mandou foto de lá) 🌋",
    "legenda": "A sonda que pousou no INFERNO de Vênus (e mandou foto de lá) 🌋\n\nEm 01/03/1982, a sonda soviética Venera 13 pousou em Vênus. Lá embaixo fazia cerca de 457 °C, quente o bastante pra derreter chumbo, e a pressão do ar era quase 90 vezes a da Terra, como estar quase um quilômetro debaixo do mar. Ela foi feita pra durar uns 30 minutos e aguentou 127, mandando as primeiras fotos coloridas do chão de Vênus: placas de pedra achatada até o horizonte. Até hoje, as fotos mais nítidas do chão de Vênus são dessa época.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA NSSDCA — Venera 13 Descent Craft/Lander (1981-106D).\n\n#venus #astronomia #aula #neuralupdate",
-   "curtidas_campo": 3,
+   "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 137,
-   "reach": 116,
-   "likes": 3,
+   "views": 138,
+   "reach": 117,
+   "likes": 4,
    "comments": 1,
    "shares": 1,
    "saved": 0,
-   "total_interactions": 5,
-   "ig_reels_avg_watch_time": 10254,
-   "ig_reels_video_view_total_time": 1230563,
-   "reels_skip_rate": 52.1,
+   "total_interactions": 6,
+   "ig_reels_avg_watch_time": 10438,
+   "ig_reels_video_view_total_time": 1263114,
+   "reels_skip_rate": 51.7,
    "reposts": 0
   },
   {
@@ -7218,19 +7314,19 @@
    "link": "https://www.instagram.com/reel/DgpRdRdMiKu/",
    "titulo": "A próxima Artemis NÃO vai pousar na Lua (vai treinar perto da Terra) 🚀",
    "legenda": "A próxima Artemis NÃO vai pousar na Lua (vai treinar perto da Terra) 🚀\n\nA NASA mudou o plano da Artemis III: em vez de descer na Lua, a missão com astronautas vai ficar em órbita perto da Terra em 2027, treinando o encontro da cápsula Orion com as naves que vão fazer o pouso. A tripulação já foi conhecer a Orion no Centro Espacial Kennedy. Um dos astronautas, Frank Rubio, tem 371 dias seguidos no espaço, o recorde americano. O pouso ficou para a Artemis IV, a partir de 2028.\n\n👉 Segue pra notícia de astronomia todo dia.\n\n📚 Fonte: NASA — \"NASA's Artemis III Mission to Test Future Moon Lander Operations\" e \"Our Artemis III Crew\"; Lockheed Martin Space (02/12/2026); The Planetary Society.\n\n#artemis #nasa #lua #neuralupdate",
-   "curtidas_campo": 6,
+   "curtidas_campo": 7,
    "comentarios_campo": 3,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 237,
-   "reach": 201,
-   "likes": 6,
+   "views": 238,
+   "reach": 202,
+   "likes": 7,
    "comments": 3,
    "shares": 0,
    "saved": 1,
-   "total_interactions": 11,
-   "ig_reels_avg_watch_time": 9931,
-   "ig_reels_video_view_total_time": 2085625,
-   "reels_skip_rate": 62.4,
+   "total_interactions": 12,
+   "ig_reels_avg_watch_time": 10059,
+   "ig_reels_video_view_total_time": 2122482,
+   "reels_skip_rate": 62.6,
    "reposts": 1
   },
   {
@@ -7243,8 +7339,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 38,
-   "reach": 22,
+   "views": 40,
+   "reach": 23,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7262,16 +7358,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 33,
-   "reach": 27,
+   "views": 34,
+   "reach": 28,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 2,
-   "ig_reels_avg_watch_time": 7932,
-   "ig_reels_video_view_total_time": 222109,
-   "reels_skip_rate": 71.4,
+   "ig_reels_avg_watch_time": 8618,
+   "ig_reels_video_view_total_time": 249928,
+   "reels_skip_rate": 69,
    "reposts": 0
   },
   {
@@ -7300,19 +7396,19 @@
    "link": "https://www.instagram.com/reel/DgnY4l0x5NK/",
    "titulo": "A ÚLTIMA vez que alguém pisou na Lua (faz 54 anos nesta madrugada) 🌕",
    "legenda": "A ÚLTIMA vez que alguém pisou na Lua (faz 54 anos nesta madrugada) 🌕\n\nA Apollo 17 decolou em 07/12/1972 às 0h33 da Flórida (2h33 de Brasília), a primeira decolagem noturna de um voo tripulado americano. No caminho, a tripulação fotografou a Terra inteira iluminada, a imagem conhecida como \"Bola de Gude Azul\". Eugene Cernan e Harrison Schmitt ficaram cerca de três dias no vale Taurus-Littrow, rodaram com o jipe lunar e trouxeram 110,5 kg de amostras. Schmitt, geólogo, foi o único cientista de profissão a pisar na Lua. A última caminhada terminou em 14/12/1972, e desde então nenhum ser humano voltou à superfície lunar.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA — Apollo 17 (missão, datas, amostras, tripulação).\n\n#lua #nasa #aula #neuralupdate",
-   "curtidas_campo": 3,
+   "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 144,
-   "reach": 125,
-   "likes": 3,
+   "views": 145,
+   "reach": 126,
+   "likes": 4,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 4,
-   "ig_reels_avg_watch_time": 6774,
-   "ig_reels_video_view_total_time": 873906,
-   "reels_skip_rate": 64.6,
+   "total_interactions": 5,
+   "ig_reels_avg_watch_time": 6999,
+   "ig_reels_video_view_total_time": 909921,
+   "reels_skip_rate": 64.1,
    "reposts": 0
   },
   {
@@ -7344,16 +7440,16 @@
    "curtidas_campo": 15,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 270,
-   "reach": 233,
+   "views": 271,
+   "reach": 234,
    "likes": 15,
    "comments": 1,
    "shares": 5,
    "saved": 1,
    "total_interactions": 22,
-   "ig_reels_avg_watch_time": 6137,
-   "ig_reels_video_view_total_time": 1466762,
-   "reels_skip_rate": 71.6,
+   "ig_reels_avg_watch_time": 6140,
+   "ig_reels_video_view_total_time": 1473638,
+   "reels_skip_rate": 71.3,
    "reposts": 0
   },
   {
@@ -7404,16 +7500,16 @@
    "curtidas_campo": 1,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 129,
-   "reach": 105,
+   "views": 130,
+   "reach": 106,
    "likes": 1,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 3,
-   "ig_reels_avg_watch_time": 4718,
-   "ig_reels_video_view_total_time": 523713,
-   "reels_skip_rate": 82.7,
+   "ig_reels_avg_watch_time": 4686,
+   "ig_reels_video_view_total_time": 524929,
+   "reels_skip_rate": 82.9,
    "reposts": 1
   },
   {
@@ -7426,7 +7522,7 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 21,
+   "views": 22,
    "reach": 11,
    "likes": 0,
    "comments": 1,
@@ -7442,19 +7538,19 @@
    "link": "https://www.instagram.com/reel/DgkyRuruEru/",
    "titulo": "O robô que era pra durar 90 DIAS (e trabalhou 14 anos em Marte) 🤖",
    "legenda": "O robô que era pra durar 90 DIAS (e trabalhou 14 anos em Marte) 🤖\n\nO robô Opportunity, da NASA, pousou em Marte em 25/01/2004 (horário universal) projetado para durar 90 sols, os dias marcianos, cerca de três meses. Rajadas de vento limparam a poeira dos painéis solares várias vezes e ele seguiu trabalhando por mais de 14 anos, rodando 45,16 km, recorde que só foi superado pelo Perseverance em outubro de 2026. Em 2018, uma tempestade de poeira cobriu o planeta inteiro e escureceu o céu; o último sinal chegou em 10/06/2018, e a NASA encerrou a missão em 13/02/2019.\n\n🔖 Salva essa aula.\n👉 Segue pra aula de astronomia todo dia.\n\n📚 Fonte: NASA Science — Mars Exploration Rover Opportunity (datas, 90 sols, 45,16 km, último contato 10/06/2018, fim da missão 13/02/2019).\n\n#marte #nasa #aula #neuralupdate",
-   "curtidas_campo": 1,
+   "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 139,
-   "reach": 121,
-   "likes": 1,
+   "views": 140,
+   "reach": 122,
+   "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 0,
-   "total_interactions": 2,
-   "ig_reels_avg_watch_time": 11276,
-   "ig_reels_video_view_total_time": 1409500,
-   "reels_skip_rate": 45.6,
+   "total_interactions": 3,
+   "ig_reels_avg_watch_time": 11487,
+   "ig_reels_video_view_total_time": 1447457,
+   "reels_skip_rate": 45.2,
    "reposts": 0
   },
   {
@@ -7486,16 +7582,16 @@
    "curtidas_campo": 2,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 127,
-   "reach": 109,
+   "views": 128,
+   "reach": 110,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 4,
-   "ig_reels_avg_watch_time": 8788,
-   "ig_reels_video_view_total_time": 993129,
-   "reels_skip_rate": 64,
+   "ig_reels_avg_watch_time": 8847,
+   "ig_reels_video_view_total_time": 1008565,
+   "reels_skip_rate": 63.4,
    "reposts": 0
   },
   {
@@ -7546,16 +7642,16 @@
    "curtidas_campo": 4,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 132,
-   "reach": 108,
+   "views": 134,
+   "reach": 109,
    "likes": 4,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 5,
-   "ig_reels_avg_watch_time": 10205,
-   "ig_reels_video_view_total_time": 1143025,
-   "reels_skip_rate": 63.1,
+   "ig_reels_avg_watch_time": 10139,
+   "ig_reels_video_view_total_time": 1145808,
+   "reels_skip_rate": 63.4,
    "reposts": 0
   },
   {
@@ -7587,16 +7683,16 @@
    "curtidas_campo": 7,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 275,
-   "reach": 231,
+   "views": 276,
+   "reach": 232,
    "likes": 7,
    "comments": 1,
    "shares": 0,
    "saved": 0,
    "total_interactions": 9,
-   "ig_reels_avg_watch_time": 11594,
-   "ig_reels_video_view_total_time": 2852198,
-   "reels_skip_rate": 55.7,
+   "ig_reels_avg_watch_time": 11562,
+   "ig_reels_video_view_total_time": 2855975,
+   "reels_skip_rate": 55.5,
    "reposts": 1
   },
   {
@@ -7628,16 +7724,16 @@
    "curtidas_campo": 9,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 319,
-   "reach": 246,
+   "views": 320,
+   "reach": 247,
    "likes": 9,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 11,
-   "ig_reels_avg_watch_time": 12470,
-   "ig_reels_video_view_total_time": 3279667,
-   "reels_skip_rate": 53.1,
+   "ig_reels_avg_watch_time": 12434,
+   "ig_reels_video_view_total_time": 3282678,
+   "reels_skip_rate": 52.9,
    "reposts": 0
   },
   {
@@ -7950,8 +8046,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 31,
-   "reach": 17,
+   "views": 33,
+   "reach": 18,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -7969,8 +8065,8 @@
    "curtidas_campo": 0,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,reposts",
-   "views": 32,
-   "reach": 16,
+   "views": 33,
+   "reach": 17,
    "likes": 0,
    "comments": 1,
    "shares": 0,
@@ -9036,15 +9132,15 @@
    "curtidas_campo": 66,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 2013,
-   "reach": 1729,
+   "views": 2014,
+   "reach": 1730,
    "likes": 66,
    "comments": 1,
    "shares": 0,
    "saved": 2,
    "total_interactions": 69,
-   "ig_reels_avg_watch_time": 18981,
-   "ig_reels_video_view_total_time": 33824439,
+   "ig_reels_avg_watch_time": 18971,
+   "ig_reels_video_view_total_time": 33825844,
    "reels_skip_rate": 35.2,
    "reposts": 0
   },
@@ -9859,16 +9955,16 @@
    "curtidas_campo": 6,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 289,
-   "reach": 260,
+   "views": 290,
+   "reach": 261,
    "likes": 6,
    "comments": 1,
    "shares": 0,
    "saved": 1,
    "total_interactions": 8,
-   "ig_reels_avg_watch_time": 10060,
-   "ig_reels_video_view_total_time": 2716445,
-   "reels_skip_rate": 50.4,
+   "ig_reels_avg_watch_time": 10028,
+   "ig_reels_video_view_total_time": 2717813,
+   "reels_skip_rate": 50.6,
    "reposts": 0
   },
   {
@@ -12147,16 +12243,16 @@
    "curtidas_campo": 11,
    "comentarios_campo": 1,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 409,
-   "reach": 356,
+   "views": 410,
+   "reach": 357,
    "likes": 11,
    "comments": 1,
    "shares": 3,
    "saved": 1,
    "total_interactions": 16,
-   "ig_reels_avg_watch_time": 9486,
-   "ig_reels_video_view_total_time": 3405514,
-   "reels_skip_rate": 59.9,
+   "ig_reels_avg_watch_time": 9461,
+   "ig_reels_video_view_total_time": 3406246,
+   "reels_skip_rate": 60.1,
    "reposts": 0
   },
   {
@@ -14333,18 +14429,7 @@
    "legenda": "A sonda Lunar Reconnaissance Orbiter da NASA fotografou em 11 e 12 de agosto de 2026 uma cratera nova na Lua, aberta seis dias antes pelo estágio superior de um foguete Falcon 9. A cratera tem cerca de 18 metros de largura e menos de 3 metros de profundidade. As imagens mostram raios escuros de poeira e rochas alteradas por radiação e impactos por muito tempo, e riscos claros de material fresco retirado de camadas mais profundas. Para registrar o local, os engenheiros inclinaram a sonda a cada passagem; dez segundos de diferença tirariam a cratera do centro da imagem.\n\n🌌 Quer levar uma experiência do universo para o seu quarto? Veja o projetor astronauta que selecionamos.\n🔗 Link na bio. #publi\n\n#lua #astronomia #neuralupdate",
    "curtidas_campo": 50,
    "comentarios_campo": 1,
-   "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
-   "views": 1672,
-   "reach": 1410,
-   "likes": 50,
-   "comments": 1,
-   "shares": 0,
-   "saved": 3,
-   "total_interactions": 54,
-   "ig_reels_avg_watch_time": 18757,
-   "ig_reels_video_view_total_time": 27011019,
-   "reels_skip_rate": 22.4,
-   "reposts": 0
+   "_erro": "Please reduce the amount of data you're asking for, then retry your request"
   },
   {
    "id": "18093322520446000",
@@ -16839,16 +16924,16 @@
    "link": "https://www.instagram.com/reel/DboetYhFEvB/",
    "titulo": "A Terra gira a 1.600 km/h, orbita o Sol a 107 mil, o Sol orbita a galáxia a 828 mil, e a galáxia cai em direção a Laniakea a mais de 2 milhõ",
    "legenda": "A Terra gira a 1.600 km/h, orbita o Sol a 107 mil, o Sol orbita a galáxia a 828 mil, e a galáxia cai em direção a Laniakea a mais de 2 milhões. Você nunca esteve parado.\n\n🔭 Segue o @neuralupdate — ciência de verdade, sem enrolação.\n\n#laniakea #velocidadedaterra #grandeatrator #curiosidade #astronomia #neuralupdate",
-   "curtidas_campo": 32,
+   "curtidas_campo": 31,
    "comentarios_campo": 0,
    "_metricas": "views,reach,likes,comments,shares,saved,total_interactions,ig_reels_avg_watch_time,ig_reels_video_view_total_time,reels_skip_rate,reposts",
    "views": 717,
    "reach": 569,
-   "likes": 32,
+   "likes": 31,
    "comments": 0,
    "shares": 2,
    "saved": 1,
-   "total_interactions": 36,
+   "total_interactions": 35,
    "ig_reels_avg_watch_time": 23358,
    "ig_reels_video_view_total_time": 13571497,
    "reels_skip_rate": 41.8,
