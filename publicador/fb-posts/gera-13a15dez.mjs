@@ -78,7 +78,7 @@ A pedra que fez esse estrago era um meteorito de ferro com uns 50 metros de larg
 
 É uma das crateras de impacto mais bem conservadas do mundo, porque o deserto seco quase não apaga as marcas. Foi estudando ela que os cientistas entenderam como as crateras da Lua foram formadas. 🌑
 
-📷 NASA/GSFC/METI/ERSDAC/JAROS e equipe ASTER EUA/Japão
+📷 NASA (foto tirada da Estação Espacial Internacional em janeiro de 2026)
 `, 'cratera-do-meteoro-arizona.jpg');
 
 add('2026-12-16T18:30:00Z', 'foto', '16dez-io-a-lua-dos-vulcoes', `
